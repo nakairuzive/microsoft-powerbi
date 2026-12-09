@@ -1,0 +1,2270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Microsoft Power BI Curriculum Hub &amp; Tracker</title>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            pbi: {
+              gold: '#F2C811',
+              amber: '#D97706',
+              darkamber: '#92400E',
+              slate: '#0F172A',
+            },
+            msgreen: {
+              50: '#f0f7f2',
+              100: '#dceddf',
+              200: '#badbc2',
+              300: '#8cc19a',
+              400: '#5ba26f',
+              500: '#37854f',
+              600: '#25693b',
+              700: '#1c532f',
+              800: '#164226',
+              900: '#10331d',
+              950: '#091f11',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #f4f8f5;
+      color: #091f11;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* High-contrast accessible focus ring */
+    *:focus-visible {
+      outline: 3px solid #164226;
+      outline-offset: 2px;
+    }
+
+    /* Custom accessible tri-state checkbox */
+    .pbi-checkbox {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 1.25rem;
+      height: 1.25rem;
+      border: 2px solid #37854f;
+      border-radius: 0.375rem;
+      background-color: #ffffff;
+      cursor: pointer;
+      display: inline-grid;
+      place-content: center;
+      flex-shrink: 0;
+      transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .pbi-checkbox:hover {
+      border-color: #10331d;
+      background-color: #f0f7f2;
+    }
+
+    .pbi-checkbox:checked {
+      background-color: #10331d;
+      border-color: #10331d;
+    }
+
+    .pbi-checkbox:checked::before {
+      content: "";
+      width: 0.75rem;
+      height: 0.75rem;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='%23F2C811'%3E%3Cpath fill-rule='evenodd' d='M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z' clip-rule='evenodd'/%3E%3C/svg%3E");
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center;
+    }
+
+    .pbi-checkbox:indeterminate {
+      background-color: #25693b;
+      border-color: #164226;
+    }
+
+    .pbi-checkbox:indeterminate::before {
+      content: "";
+      width: 0.65rem;
+      height: 0.16rem;
+      background-color: #ffffff;
+      border-radius: 1px;
+    }
+
+    .progress-fill {
+      transition: width 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    /* Hide scrollbar on horizontal mobile tab bar while preserving scroll */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Sticky Top Command Header -->
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-msgreen-200 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-4 pb-3.5">
+
+      <!-- Top Title & External Hub Links -->
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3 mb-3.5">
+        <div class="flex items-start sm:items-center gap-3">
+          <!-- Power BI Accent Icon Badge -->
+          <div class="w-10 h-10 rounded-xl bg-msgreen-900 flex items-center justify-center shrink-0 shadow-xs border border-msgreen-800" aria-hidden="true">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none">
+              <rect x="4" y="12" width="3.5" height="8" rx="1.2" fill="#D97706" />
+              <rect x="10.25" y="8" width="3.5" height="12" rx="1.2" fill="#F2C811" />
+              <rect x="16.5" y="4" width="3.5" height="16" rx="1.2" fill="#FDE047" />
+            </svg>
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-extrabold uppercase tracking-wider bg-msgreen-100 text-msgreen-900 border border-msgreen-300">
+                DP-605T00 + PL-300 Unified Hub
+              </span>
+              <span class="text-xs font-semibold text-msgreen-700">
+                Cross-Track Unit Sync Active
+              </span>
+            </div>
+            <h1 class="text-lg sm:text-2xl font-extrabold text-msgreen-950 tracking-tight mt-0.5">
+              Microsoft Power BI Curriculum Hub &amp; Tracker
+            </h1>
+          </div>
+        </div>
+
+        <!-- Direct Links to Official Microsoft Learn Hubs -->
+        <div class="flex flex-wrap items-center gap-2">
+          <a
+            href="https://learn.microsoft.com/en-us/training/paths/prepare-visualize-data-power-bi/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-bold text-msgreen-950 bg-msgreen-50 hover:bg-msgreen-100 border border-msgreen-300 transition-colors"
+          >
+            <span>DP-605T00 Beginner Path</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a
+            href="https://learn.microsoft.com/en-us/training/powerplatform/power-bi"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-bold text-white bg-msgreen-900 hover:bg-msgreen-800 transition-colors shadow-xs"
+          >
+            <span>Power BI Learn Hub (PL-300)</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <button
+            type="button"
+            id="toggle-header-btn"
+            aria-expanded="true"
+            aria-controls="header-collapsible-body"
+            class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-bold text-msgreen-950 bg-msgreen-100 hover:bg-msgreen-200 border border-msgreen-300 transition-colors"
+            title="Collapse or expand KPI dashboard and controls"
+          >
+            <svg id="header-toggle-chevron" class="w-4 h-4 text-msgreen-900 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5" />
+            </svg>
+            <span id="header-toggle-label">Hide KPIs</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Compact Mini KPI Strip (Shown when header is collapsed) -->
+      <div id="header-collapsed-strip" class="hidden flex flex-wrap items-center justify-between gap-2 bg-msgreen-50 border border-msgreen-200 rounded-xl px-3.5 py-2 text-xs">
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+          <span class="font-extrabold text-msgreen-950 tabular-nums">
+            Progress: <span id="mini-stat-percent" class="text-msgreen-700">0%</span>
+          </span>
+          <span class="text-slate-600 tabular-nums">
+            <strong id="mini-stat-units" class="text-msgreen-950">0/0</strong> units
+          </span>
+          <span class="text-slate-600 tabular-nums hidden sm:inline">
+            <strong id="mini-stat-modules" class="text-msgreen-950">0/0</strong> modules
+          </span>
+          <span class="text-amber-800 font-bold tabular-nums hidden md:inline">
+            <span id="mini-stat-xp">0</span> / 6,900 XP
+          </span>
+          <span class="text-slate-600 tabular-nums">
+            Remaining: <strong id="mini-stat-time" class="text-msgreen-950">19h 52m</strong>
+          </span>
+        </div>
+        <div class="flex items-center gap-2 flex-1 max-w-[160px] min-w-[90px]">
+          <div class="w-full h-2 bg-msgreen-200 rounded-full overflow-hidden">
+            <div id="mini-progress-fill" class="h-full bg-msgreen-700 rounded-full progress-fill" style="width: 0%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Collapsible KPI & Controls Container -->
+      <div id="header-collapsible-body">
+        <!-- Cloud Sync & Account Status Bar -->
+        <div class="bg-msgreen-900 text-white rounded-xl px-3.5 py-2.5 mb-3.5 flex flex-col md:flex-row md:items-center justify-between gap-2.5 border border-msgreen-800 shadow-xs">
+          <div class="flex flex-wrap items-center gap-2.5">
+            <span id="cloud-status-badge" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-msgreen-800 text-msgreen-100 border border-msgreen-700">
+              <span class="w-2 h-2 rounded-full bg-msgreen-300"></span>
+              <span>Connecting Cloud...</span>
+            </span>
+            <div class="text-xs text-msgreen-100 flex flex-wrap items-center gap-x-2 gap-y-0.5">
+              <span id="user-display-label" class="font-semibold text-white">Initializing session...</span>
+              <span class="text-msgreen-500" aria-hidden="true">•</span>
+              <span id="last-synced-label" class="text-msgreen-200">Not synced yet</span>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              id="force-sync-btn"
+              class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-bold bg-msgreen-800 hover:bg-msgreen-700 text-white border border-msgreen-700 transition-colors"
+              title="Force sync progress with Cloud Storage now"
+            >
+              <svg class="w-3.5 h-3.5 text-amber-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
+              </svg>
+              <span>Sync Now</span>
+            </button>
+
+            <button
+              type="button"
+              id="google-signin-btn"
+              class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-bold bg-white hover:bg-msgreen-50 text-msgreen-950 transition-colors shadow-xs"
+            >
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24">
+                <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+                <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.22 1.18-3.25 0-6-2.19-6.98-5.14H1.01v3.14C3.05 21.2 7.24 24 12 24z"/>
+                <path fill="#FBBC05" d="M5.02 14.03c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.17H1.01C.37 7.45 0 8.88 0 10.37s.37 2.92 1.01 4.2l4.01-3.14z"/>
+                <path fill="#EA4335" d="M12 4.75c1.79 0 3.41.62 4.68 1.82l3.51-3.51C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.8 1.01 6.83l4.01 3.14c.98-2.95 3.73-5.22 6.98-5.22z"/>
+              </svg>
+              <span>Sign In with Google</span>
+            </button>
+
+            <button
+              type="button"
+              id="email-auth-open-btn"
+              class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-bold bg-msgreen-800 hover:bg-msgreen-700 text-msgreen-100 border border-msgreen-700 transition-colors"
+            >
+              <span>Email Sign In</span>
+            </button>
+
+            <button
+              type="button"
+              id="signout-btn"
+              class="hidden inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-bold bg-rose-950/70 hover:bg-rose-900 text-rose-200 border border-rose-800 transition-colors"
+            >
+              <span>Sign Out</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Live KPI Summary Dashboard -->
+        <div class="bg-msgreen-50/90 border border-msgreen-200 rounded-xl p-3.5 mb-3.5">
+          <div class="grid grid-cols-2 lg:grid-cols-5 gap-2.5 mb-3">
+            <!-- Overall Completion -->
+            <div class="bg-white border border-msgreen-200 rounded-lg px-3 py-2">
+              <div class="flex items-center justify-between gap-1">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Completion</span>
+                <span id="stat-scope-badge" class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-amber-100 text-amber-900 border border-amber-300">Deduplicated</span>
+              </div>
+              <div id="stat-percent" class="text-lg sm:text-xl font-extrabold text-msgreen-900 mt-0.5 tabular-nums">0%</div>
+            </div>
+
+            <!-- Units Completed -->
+            <div class="bg-white border border-msgreen-200 rounded-lg px-3 py-2">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Units Done</div>
+              <div class="text-lg sm:text-xl font-extrabold text-msgreen-950 mt-0.5 tabular-nums">
+                <span id="stat-units-done">0</span> <span class="text-slate-400 font-semibold text-sm">/ <span id="stat-units-total">0</span></span>
+              </div>
+            </div>
+
+            <!-- Modules Completed -->
+            <div class="bg-white border border-msgreen-200 rounded-lg px-3 py-2">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Modules Done</div>
+              <div class="text-lg sm:text-xl font-extrabold text-msgreen-950 mt-0.5 tabular-nums">
+                <span id="stat-modules-done">0</span> <span class="text-slate-400 font-semibold text-sm">/ <span id="stat-modules-total">0</span></span>
+              </div>
+            </div>
+
+            <!-- DP-605T00 XP Earned -->
+            <div class="bg-white border border-msgreen-200 rounded-lg px-3 py-2">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-slate-500">DP-605 XP</div>
+              <div class="text-lg sm:text-xl font-extrabold text-amber-700 mt-0.5 tabular-nums">
+                <span id="stat-xp-done">0</span> <span class="text-slate-500 font-semibold text-xs">/ 6,900</span>
+              </div>
+            </div>
+
+            <!-- Remaining Study Time -->
+            <div class="col-span-2 lg:col-span-1 bg-white border border-msgreen-200 rounded-lg px-3 py-2">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Remaining Time</div>
+              <div class="text-lg sm:text-xl font-extrabold text-msgreen-800 mt-0.5 tabular-nums">
+                <span id="stat-time-remaining">19h 52m</span> <span class="text-slate-500 font-semibold text-xs">/ <span id="stat-time-total">19h 52m</span></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Overall Progress Bar -->
+          <div
+            id="overall-progressbar"
+            role="progressbar"
+            aria-label="Overall Power BI curriculum progress"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="0"
+            class="w-full h-2.5 bg-msgreen-200 rounded-full overflow-hidden"
+          >
+            <div id="overall-progress-fill" class="h-full bg-msgreen-700 rounded-full progress-fill" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <!-- Track Switcher Tabs -->
+        <div class="flex items-center gap-1.5 bg-msgreen-100/80 p-1 rounded-xl border border-msgreen-200 mb-3 overflow-x-auto no-scrollbar" role="tablist" aria-label="Curriculum track views">
+          <button type="button" role="tab" aria-selected="true" data-tab="combined" class="track-tab flex-1 min-w-fit px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all bg-msgreen-900 text-white shadow-xs flex items-center justify-center gap-2">
+            <span>All Tracks (Combined)</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-tab="dp605" class="track-tab flex-1 min-w-fit px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all text-msgreen-900 hover:text-msgreen-950 hover:bg-white/80 flex items-center justify-center gap-2">
+            <span>Beginner: DP-605T00 (7 Modules)</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-tab="pl300" class="track-tab flex-1 min-w-fit px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all text-msgreen-900 hover:text-msgreen-950 hover:bg-white/80 flex items-center justify-center gap-2">
+            <span>Full Track: PL-300 (22 Modules)</span>
+          </button>
+        </div>
+
+        <!-- Search, Filter Pills & Bulk Controls -->
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-2.5">
+          <!-- Search Box -->
+          <div class="relative flex-1 min-w-0">
+            <label for="search-input" class="sr-only">Search paths, modules, or units</label>
+            <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
+              <svg class="h-4 w-4 text-msgreen-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 103.5 10.5a7.5 7.5 0 0013.15 6.15z" />
+              </svg>
+            </div>
+            <input
+              type="search"
+              id="search-input"
+              placeholder="Search DAX, Power Query, Copilot, Fabric, labs..."
+              class="block w-full rounded-lg border border-msgreen-300 bg-white pl-9 pr-8 py-1.5 text-xs sm:text-sm text-msgreen-950 placeholder-slate-400 focus:border-msgreen-800"
+            />
+            <button
+              type="button"
+              id="clear-search-btn"
+              aria-label="Clear search"
+              class="hidden absolute inset-y-0 right-0 flex items-center pr-2.5 text-slate-400 hover:text-msgreen-900"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            </button>
+          </div>
+
+          <!-- Filter Pills & Utility Actions -->
+          <div class="flex flex-wrap items-center gap-1.5">
+            <div class="inline-flex flex-wrap items-center gap-1" role="group" aria-label="Filter curriculum items">
+              <button type="button" data-filter="all" class="filter-pill px-2.5 py-1.5 rounded-lg text-xs font-bold transition-colors bg-msgreen-900 text-white shadow-xs">
+                All
+              </button>
+              <button type="button" data-filter="incomplete" class="filter-pill px-2.5 py-1.5 rounded-lg text-xs font-bold transition-colors bg-msgreen-50 text-msgreen-900 hover:bg-msgreen-100 border border-msgreen-200">
+                Incomplete
+              </button>
+              <button type="button" data-filter="completed" class="filter-pill px-2.5 py-1.5 rounded-lg text-xs font-bold transition-colors bg-msgreen-50 text-msgreen-900 hover:bg-msgreen-100 border border-msgreen-200">
+                Completed
+              </button>
+              <button type="button" data-filter="labs" class="filter-pill px-2.5 py-1.5 rounded-lg text-xs font-bold transition-colors bg-msgreen-50 text-msgreen-900 hover:bg-msgreen-100 border border-msgreen-200">
+                Hands-On Labs
+              </button>
+              <button type="button" data-filter="shared" class="filter-pill px-2.5 py-1.5 rounded-lg text-xs font-bold transition-colors bg-msgreen-50 text-msgreen-900 hover:bg-msgreen-100 border border-msgreen-200">
+                Shared Only
+              </button>
+            </div>
+
+            <div class="h-4 w-px bg-msgreen-200 hidden sm:block mx-0.5" aria-hidden="true"></div>
+
+            <div class="inline-flex items-center gap-1">
+              <button
+                type="button"
+                id="expand-all-btn"
+                class="px-2.5 py-1.5 rounded-lg text-xs font-bold text-msgreen-950 bg-white border border-msgreen-300 hover:bg-msgreen-50 transition-colors"
+              >
+                Expand All
+              </button>
+              <button
+                type="button"
+                id="collapse-all-btn"
+                class="px-2.5 py-1.5 rounded-lg text-xs font-bold text-msgreen-950 bg-white border border-msgreen-300 hover:bg-msgreen-50 transition-colors"
+              >
+                Collapse All
+              </button>
+              <button
+                type="button"
+                id="reset-progress-btn"
+                class="px-2.5 py-1.5 rounded-lg text-xs font-bold text-rose-800 bg-rose-50 border border-rose-300 hover:bg-rose-100 transition-colors"
+              >
+                Reset
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Interactive Curriculum Area -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
+    <!-- Screen Reader Live Status -->
+    <div id="sr-live" class="sr-only" aria-live="polite"></div>
+
+    <!-- Contextual Cross-Track Sync Banner -->
+    <div id="sync-banner" class="mb-6 bg-msgreen-50 border border-msgreen-300 rounded-xl p-3.5 sm:px-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs sm:text-sm text-msgreen-950">
+      <div class="flex items-start sm:items-center gap-2.5">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-msgreen-800 text-amber-300 font-extrabold shrink-0" aria-hidden="true">⇄</span>
+        <p id="sync-banner-text" class="leading-snug">
+          <strong>Smart Cross-Track Sync:</strong> All <strong>7 modules</strong> (62 units, 8h 12m) in the Beginner <strong>DP-605T00</strong> path also count directly toward the <strong>PL-300 Data Analyst</strong> certification curriculum. Checking a unit in either track updates both automatically.
+        </p>
+      </div>
+      <span id="shared-progress-pill" class="inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-extrabold bg-white text-msgreen-900 border border-msgreen-300 shrink-0 self-start sm:self-center tabular-nums">
+        Shared Progress: 0 / 62 units
+      </span>
+    </div>
+
+    <!-- Empty Filter State -->
+    <div id="empty-state" class="hidden bg-white border border-msgreen-200 rounded-2xl p-10 text-center shadow-xs">
+      <div class="w-12 h-12 rounded-full bg-msgreen-100 text-msgreen-800 flex items-center justify-center mx-auto mb-3">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 103.5 10.5a7.5 7.5 0 0013.15 6.15z" />
+        </svg>
+      </div>
+      <h2 class="text-base font-bold text-msgreen-950">No matching paths, modules, or units found</h2>
+      <p class="text-sm text-slate-600 mt-1 max-w-md mx-auto">
+        No items match your active search query or filter pill in this tab. Clear your filters to restore the full curriculum view.
+      </p>
+      <button
+        type="button"
+        id="empty-reset-btn"
+        class="mt-4 inline-flex items-center px-4 py-2 rounded-lg text-sm font-bold text-white bg-msgreen-900 hover:bg-msgreen-800 transition-colors"
+      >
+        Clear Search &amp; Filters
+      </button>
+    </div>
+
+    <!-- Rendered Curriculum Sections Container -->
+    <div id="curriculum-root" class="space-y-8"></div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-msgreen-200 bg-white py-5 mt-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-600">
+      <p id="footer-storage-note">Cloud sync active with automatic offline fallback.</p>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="https://learn.microsoft.com/en-us/training/paths/prepare-visualize-data-power-bi/" target="_blank" rel="noopener noreferrer" class="font-bold text-msgreen-800 hover:underline">
+          DP-605T00 Learning Path ↗
+        </a>
+        <a href="https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/" target="_blank" rel="noopener noreferrer" class="font-bold text-msgreen-950 hover:underline">
+          PL-300 Certification Page ↗
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Email / Password Sign-In & Registration Modal -->
+  <div
+    id="email-auth-modal"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-msgreen-950/60 backdrop-blur-xs"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="email-auth-title"
+  >
+    <div class="bg-white border border-msgreen-300 rounded-2xl max-w-md w-full p-6 shadow-2xl">
+      <div class="flex items-center justify-between mb-4">
+        <h2 id="email-auth-title" class="text-lg font-extrabold text-msgreen-950">Sync Progress via Email</h2>
+        <button type="button" id="email-auth-close-btn" aria-label="Close modal" class="p-1.5 rounded-lg text-slate-400 hover:text-msgreen-900 hover:bg-msgreen-50">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <p class="text-xs text-slate-600 mb-4">
+        Sign in or create an account to sync your completed modules and units across desktop and mobile devices. Any existing progress in this browser will be merged automatically.
+      </p>
+
+      <div id="email-auth-error" class="hidden mb-3 p-2.5 rounded-lg bg-rose-50 border border-rose-300 text-xs font-semibold text-rose-800"></div>
+
+      <form id="email-auth-form" class="space-y-3">
+        <div>
+          <label for="auth-email-input" class="block text-xs font-bold text-msgreen-950 mb-1">Email Address</label>
+          <input type="email" id="auth-email-input" required placeholder="you@example.com" class="w-full rounded-lg border border-msgreen-300 px-3 py-2 text-sm text-msgreen-950 focus:border-msgreen-800" />
+        </div>
+        <div>
+          <label for="auth-password-input" class="block text-xs font-bold text-msgreen-950 mb-1">Password (min 6 characters)</label>
+          <input type="password" id="auth-password-input" required minlength="6" placeholder="••••••••" class="w-full rounded-lg border border-msgreen-300 px-3 py-2 text-sm text-msgreen-950 focus:border-msgreen-800" />
+        </div>
+        <div class="flex items-center justify-end gap-2 pt-2">
+          <button
+            type="button"
+            id="email-register-btn"
+            class="px-3.5 py-2 rounded-lg text-xs font-bold text-msgreen-950 bg-msgreen-50 hover:bg-msgreen-100 border border-msgreen-300 transition-colors"
+          >
+            Create Account
+          </button>
+          <button
+            type="submit"
+            id="email-login-btn"
+            class="px-4 py-2 rounded-lg text-xs font-bold text-white bg-msgreen-900 hover:bg-msgreen-800 transition-colors"
+          >
+            Sign In
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Custom Reset Confirmation Modal (No browser alert/confirm) -->
+  <div
+    id="reset-modal"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-msgreen-950/60 backdrop-blur-xs"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="reset-modal-title"
+    aria-describedby="reset-modal-desc"
+  >
+    <div class="bg-white border border-msgreen-300 rounded-2xl max-w-md w-full p-6 shadow-2xl">
+      <div class="flex items-start gap-3.5">
+        <div class="w-10 h-10 rounded-full bg-rose-100 text-rose-700 flex items-center justify-center shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z" />
+          </svg>
+        </div>
+        <div>
+          <h2 id="reset-modal-title" class="text-lg font-extrabold text-msgreen-950">Reset All Curriculum Progress?</h2>
+          <p id="reset-modal-desc" class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+            This will uncheck all completed units in both your <strong>Cloud Storage</strong> and this browser across the Beginner <strong>DP-605T00</strong> track and the full <strong>PL-300</strong> track.
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-end gap-2.5 mt-6">
+        <button
+          type="button"
+          id="cancel-reset-btn"
+          class="px-4 py-2 rounded-lg text-sm font-bold text-msgreen-950 bg-msgreen-50 hover:bg-msgreen-100 border border-msgreen-300 transition-colors"
+        >
+          Cancel
+        </button>
+        <button
+          type="button"
+          id="confirm-reset-btn"
+          class="px-4 py-2 rounded-lg text-sm font-bold text-white bg-rose-600 hover:bg-rose-700 transition-colors"
+        >
+          Yes, Reset Everything
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import {
+      getAuth,
+      signInAnonymously,
+      signInWithCustomToken,
+      GoogleAuthProvider,
+      signInWithPopup,
+      signInWithEmailAndPassword,
+      createUserWithEmailAndPassword,
+      signOut,
+      onAuthStateChanged
+    } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import {
+      getFirestore,
+      doc,
+      getDoc,
+      setDoc,
+      onSnapshot,
+      serverTimestamp
+    } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    /**
+     * Unified Canonical Module & Unit Catalog
+     * All 22 unique modules across DP-605T00 (7 modules, 62 units, 492m, 6,900 XP)
+     * and PL-300 (5 learning paths, 22 modules, 1,192m / 19h 52m).
+     * Shared modules use identical module IDs and unit IDs so progress syncs 1:1 across tabs.
+     */
+    const MODULES_CATALOG = {
+      "mod-analytics-process": {
+        id: "mod-analytics-process",
+        title: "Explore the analytics process that turns data into insights",
+        durationText: "18 min",
+        minutes: 18,
+        xp: 700,
+        isShared: false,
+        url: "https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/",
+        units: [
+          { id: "u-ap-1", num: 1, title: "Introduction", minutes: 2, url: "https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/" },
+          { id: "u-ap-2", num: 2, title: "Types of data analytics", minutes: 5, url: "https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/" },
+          { id: "u-ap-3", num: 3, title: "Roles in data analytics", minutes: 4, url: "https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/" },
+          { id: "u-ap-4", num: 4, title: "Core analytics tasks", minutes: 3, url: "https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/" },
+          { id: "u-ap-5", num: 5, title: "Check your knowledge", minutes: 3, url: "https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/" },
+          { id: "u-ap-6", num: 6, title: "Summary", minutes: 1, url: "https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/" }
+        ]
+      },
+      "mod-get-started-pbi": {
+        id: "mod-get-started-pbi",
+        title: "Get started building with Power BI",
+        durationText: "21 min",
+        minutes: 21,
+        xp: 700,
+        isShared: true,
+        url: "https://learn.microsoft.com/en-us/training/modules/get-started-with-power-bi/",
+        units: [
+          { id: "u-gs-1", num: 1, title: "Introduction", minutes: 1, url: "https://learn.microsoft.com/en-us/training/modules/get-started-with-power-bi/1-introduction" },
+          { id: "u-gs-2", num: 2, title: "Use Power BI", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/get-started-with-power-bi/2-use-power-bi" },
+          { id: "u-gs-3", num: 3, title: "Building blocks of Power BI", minutes: 8, url: "https://learn.microsoft.com/en-us/training/modules/get-started-with-power-bi/3-building-blocks-power-bi" },
+          { id: "u-gs-4", num: 4, title: "Tour and use the Power BI service", minutes: 5, url: "https://learn.microsoft.com/en-us/training/modules/get-started-with-power-bi/4-tour-use-power-bi-service" },
+          { id: "u-gs-5", num: 5, title: "Knowledge check", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/get-started-with-power-bi/5-knowledge-check" },
+          { id: "u-gs-6", num: 6, title: "Summary", minutes: 1, url: "https://learn.microsoft.com/en-us/training/modules/get-started-with-power-bi/6-summary" }
+        ]
+      },
+      "mod-intro-fabric": {
+        id: "mod-intro-fabric",
+        title: "Introduction to end-to-end analytics using Microsoft Fabric",
+        durationText: "22 min",
+        minutes: 22,
+        xp: 700,
+        isShared: true,
+        url: "https://learn.microsoft.com/en-us/training/modules/introduction-end-analytics-use-microsoft-fabric/",
+        units: [
+          { id: "u-fb-1", num: 1, title: "Introduction", minutes: 2, url: "https://learn.microsoft.com/en-us/training/modules/introduction-end-analytics-use-microsoft-fabric/1-introduction" },
+          { id: "u-fb-2", num: 2, title: "Explore end-to-end analytics with Microsoft Fabric", minutes: 5, url: "https://learn.microsoft.com/en-us/training/modules/introduction-end-analytics-use-microsoft-fabric/2-explore-end-analytics-microsoft-fabric" },
+          { id: "u-fb-3", num: 3, title: "Explore data teams and Microsoft Fabric", minutes: 4, url: "https://learn.microsoft.com/en-us/training/modules/introduction-end-analytics-use-microsoft-fabric/3-explore-data-teams-microsoft-fabric" },
+          { id: "u-fb-4", num: 4, title: "Enable and use Microsoft Fabric", minutes: 7, url: "https://learn.microsoft.com/en-us/training/modules/introduction-end-analytics-use-microsoft-fabric/4-enable-use-microsoft-fabric" },
+          { id: "u-fb-5", num: 5, title: "Module assessment", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/introduction-end-analytics-use-microsoft-fabric/5-module-assessment" },
+          { id: "u-fb-6", num: 6, title: "Summary", minutes: 1, url: "https://learn.microsoft.com/en-us/training/modules/introduction-end-analytics-use-microsoft-fabric/6-summary" }
+        ]
+      },
+      "mod-copilot-pbi": {
+        id: "mod-copilot-pbi",
+        title: "Get started with Copilot in Power BI",
+        durationText: "27 min",
+        minutes: 27,
+        xp: 700,
+        isShared: true,
+        url: "https://learn.microsoft.com/en-us/training/modules/power-bi-copilot/",
+        units: [
+          { id: "u-cp-1", num: 1, title: "Introduction", minutes: 1, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-copilot/1-introduction" },
+          { id: "u-cp-2", num: 2, title: "Use Copilot in Power BI to prepare and model data", minutes: 7, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-copilot/2-use-copilot-prepare-model-data" },
+          { id: "u-cp-3", num: 3, title: "Create reports with Copilot in Power BI", minutes: 7, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-copilot/3-create-reports-copilot" },
+          { id: "u-cp-4", num: 4, title: "Get your data ready for AI usage in Power BI", minutes: 7, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-copilot/4-get-data-ready-ai-usage" },
+          { id: "u-cp-5", num: 5, title: "Module assessment", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-copilot/5-module-assessment" },
+          { id: "u-cp-6", num: 6, title: "Summary", minutes: 2, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-copilot/6-summary" }
+        ]
+      },
+      "mod-get-data": {
+        id: "mod-get-data",
+        title: "Get data in Power BI",
+        durationText: "1 hr 46 min",
+        minutes: 106,
+        xp: 1400,
+        isShared: true,
+        url: "https://learn.microsoft.com/en-us/training/modules/get-data/",
+        units: [
+          { id: "u-gd-1", num: 1, title: "Introduction", minutes: 2, url: "https://learn.microsoft.com/en-us/training/modules/get-data/1-introduction" },
+          { id: "u-gd-2", num: 2, title: "Get data from files", minutes: 10, url: "https://learn.microsoft.com/en-us/training/modules/get-data/2-data-files" },
+          { id: "u-gd-3", num: 3, title: "Get data from relational data sources", minutes: 14, url: "https://learn.microsoft.com/en-us/training/modules/get-data/3-relational-data-sources" },
+          { id: "u-gd-4", num: 4, title: "Create dynamic reports with parameters", minutes: 6, url: "https://learn.microsoft.com/en-us/training/modules/get-data/4-create-dynamic-reports-parameters" },
+          { id: "u-gd-5", num: 5, title: "Get data from a NoSQL database", minutes: 5, url: "https://learn.microsoft.com/en-us/training/modules/get-data/5-nosql-database" },
+          { id: "u-gd-6", num: 6, title: "Get data from online services", minutes: 5, url: "https://learn.microsoft.com/en-us/training/modules/get-data/6-online-services" },
+          { id: "u-gd-7", num: 7, title: "Select a storage mode", minutes: 6, url: "https://learn.microsoft.com/en-us/training/modules/get-data/7-storage-mode" },
+          { id: "u-gd-8", num: 8, title: "Get data from Azure Analysis Services", minutes: 5, url: "https://learn.microsoft.com/en-us/training/modules/get-data/8-azure-analysis-services" },
+          { id: "u-gd-9", num: 9, title: "Fix performance issues", minutes: 10, url: "https://learn.microsoft.com/en-us/training/modules/get-data/9-performance-issues" },
+          { id: "u-gd-10", num: 10, title: "Resolve data import errors", minutes: 7, url: "https://learn.microsoft.com/en-us/training/modules/get-data/10-import-errors" },
+          { id: "u-gd-11", num: 11, title: "Exercise - Get data in Power BI", minutes: 30, url: "https://learn.microsoft.com/en-us/training/modules/get-data/11-exercise-get-data" },
+          { id: "u-gd-12", num: 12, title: "Check your knowledge", minutes: 5, url: "https://learn.microsoft.com/en-us/training/modules/get-data/12-knowledge-check" },
+          { id: "u-gd-13", num: 13, title: "Summary", minutes: 1, url: "https://learn.microsoft.com/en-us/training/modules/get-data/13-summary" }
+        ]
+      },
+      "mod-clean-data": {
+        id: "mod-clean-data",
+        title: "Clean, transform, and load data in Power BI",
+        durationText: "2 hr 1 min",
+        minutes: 121,
+        xp: 1100,
+        isShared: true,
+        url: "https://learn.microsoft.com/en-us/training/modules/clean-data-power-bi/",
+        units: [
+          { id: "u-cd-1", num: 1, title: "Introduction", minutes: 2, url: "https://learn.microsoft.com/en-us/training/modules/clean-data-power-bi/1-introduction" },
+          { id: "u-cd-2", num: 2, title: "Shape the initial data", minutes: 18, url: "https://learn.microsoft.com/en-us/training/modules/clean-data-power-bi/2-shape-initial-data" },
+          { id: "u-cd-3", num: 3, title: "Simplify the data structure", minutes: 8, url: "https://learn.microsoft.com/en-us/training/modules/clean-data-power-bi/3-simplify-data-structure" },
+          { id: "u-cd-4", num: 4, title: "Evaluate and change column data types", minutes: 10, url: "https://learn.microsoft.com/en-us/training/modules/clean-data-power-bi/4-evaluate-change-column-data-types" },
+          { id: "u-cd-5", num: 5, title: "Combine multiple tables into a single table", minutes: 8, url: "https://learn.microsoft.com/en-us/training/modules/clean-data-power-bi/5-combine-multiple-tables" },
+          { id: "u-cd-6", num: 6, title: "Profile data in Power BI", minutes: 20, url: "https://learn.microsoft.com/en-us/training/modules/clean-data-power-bi/6-profile-data" },
+          { id: "u-cd-7", num: 7, title: "Use Advanced Editor to modify M code", minutes: 4, url: "https://learn.microsoft.com/en-us/training/modules/clean-data-power-bi/7-use-advanced-editor" },
+          { id: "u-cd-8", num: 8, title: "Exercise - Load data in Power BI Desktop", minutes: 45, url: "https://learn.microsoft.com/en-us/training/modules/clean-data-power-bi/8-exercise-load-data" },
+          { id: "u-cd-9", num: 9, title: "Check your knowledge", minutes: 5, url: "https://learn.microsoft.com/en-us/training/modules/clean-data-power-bi/9-knowledge-check" },
+          { id: "u-cd-10", num: 10, title: "Summary", minutes: 1, url: "https://learn.microsoft.com/en-us/training/modules/clean-data-power-bi/10-summary" }
+        ]
+      },
+      "mod-model-framework": {
+        id: "mod-model-framework",
+        title: "Choose a Power BI model framework",
+        durationText: "46 min",
+        minutes: 46,
+        xp: 900,
+        isShared: false,
+        url: "https://learn.microsoft.com/en-us/training/modules/choose-power-bi-model-framework/",
+        units: [
+          { id: "u-mf-1", num: 1, title: "Introduction", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/choose-power-bi-model-framework/1-introduction" },
+          { id: "u-mf-2", num: 2, title: "Describe Power BI model fundamentals", minutes: 9, url: "https://learn.microsoft.com/en-us/training/modules/choose-power-bi-model-framework/2-describe-power-bi-model-fundamentals" },
+          { id: "u-mf-3", num: 3, title: "Determine when to develop an import model", minutes: 7, url: "https://learn.microsoft.com/en-us/training/modules/choose-power-bi-model-framework/3-determine-when-develop-import-model" },
+          { id: "u-mf-4", num: 4, title: "Determine when to develop a DirectQuery model", minutes: 9, url: "https://learn.microsoft.com/en-us/training/modules/choose-power-bi-model-framework/4-determine-when-develop-directquery-model" },
+          { id: "u-mf-5", num: 5, title: "Determine when to develop a composite model", minutes: 7, url: "https://learn.microsoft.com/en-us/training/modules/choose-power-bi-model-framework/5-determine-when-develop-composite-model" },
+          { id: "u-mf-6", num: 6, title: "Choose a model framework", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/choose-power-bi-model-framework/6-choose-model-framework" },
+          { id: "u-mf-7", num: 7, title: "Module assessment", minutes: 5, url: "https://learn.microsoft.com/en-us/training/modules/choose-power-bi-model-framework/7-module-assessment" },
+          { id: "u-mf-8", num: 8, title: "Summary", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/choose-power-bi-model-framework/8-summary" }
+        ]
+      },
+      "mod-configure-semantic": {
+        id: "mod-configure-semantic",
+        title: "Configure a semantic model",
+        durationText: "1 hr 20 min",
+        minutes: 80,
+        xp: 1100,
+        isShared: true,
+        url: "https://learn.microsoft.com/en-us/training/modules/configure-semantic-model-power-bi/",
+        units: [
+          { id: "u-cs-1", num: 1, title: "Introduction", minutes: 2, url: "https://learn.microsoft.com/en-us/training/modules/configure-semantic-model-power-bi/1-introduction" },
+          { id: "u-cs-2", num: 2, title: "Configure relationships", minutes: 12, url: "https://learn.microsoft.com/en-us/training/modules/configure-semantic-model-power-bi/2-configure-relationships" },
+          { id: "u-cs-3", num: 3, title: "Configure tables", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/configure-semantic-model-power-bi/3-configure-tables" },
+          { id: "u-cs-4", num: 4, title: "Configure columns", minutes: 5, url: "https://learn.microsoft.com/en-us/training/modules/configure-semantic-model-power-bi/4-configure-columns" },
+          { id: "u-cs-5", num: 5, title: "Configure hierarchies", minutes: 1, url: "https://learn.microsoft.com/en-us/training/modules/configure-semantic-model-power-bi/5-configure-hierarchies" },
+          { id: "u-cs-6", num: 6, title: "Configure measures", minutes: 5, url: "https://learn.microsoft.com/en-us/training/modules/configure-semantic-model-power-bi/6-configure-measures" },
+          { id: "u-cs-7", num: 7, title: "Configure parameters", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/configure-semantic-model-power-bi/7-configure-parameters" },
+          { id: "u-cs-8", num: 8, title: "Exercise - Configure a semantic model in Power BI Desktop", minutes: 45, url: "https://learn.microsoft.com/en-us/training/modules/configure-semantic-model-power-bi/8-exercise-configure-semantic-model" },
+          { id: "u-cs-9", num: 9, title: "Check your knowledge", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/configure-semantic-model-power-bi/9-knowledge-check" },
+          { id: "u-cs-10", num: 10, title: "Summary", minutes: 1, url: "https://learn.microsoft.com/en-us/training/modules/configure-semantic-model-power-bi/10-summary" }
+        ]
+      },
+      "mod-dax-write": {
+        id: "mod-dax-write",
+        title: "Write DAX formulas for semantic models",
+        durationText: "30 min",
+        minutes: 30,
+        xp: 1000,
+        isShared: false,
+        url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-write-formulas/",
+        units: [
+          { id: "u-dw-1", num: 1, title: "Introduction", minutes: 1, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-write-formulas/1-introduction" },
+          { id: "u-dw-2", num: 2, title: "Understand DAX calculation types", minutes: 5, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-write-formulas/2-understand-dax-calculation-types" },
+          { id: "u-dw-3", num: 3, title: "Write DAX formulas", minutes: 8, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-write-formulas/3-write-dax-formulas" },
+          { id: "u-dw-4", num: 4, title: "DAX data types", minutes: 2, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-write-formulas/4-dax-data-types" },
+          { id: "u-dw-5", num: 5, title: "Work with DAX functions", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-write-formulas/5-work-with-dax-functions" },
+          { id: "u-dw-6", num: 6, title: "Use DAX operators", minutes: 5, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-write-formulas/6-use-dax-operators" },
+          { id: "u-dw-7", num: 7, title: "Use DAX variables", minutes: 1, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-write-formulas/7-use-dax-variables" },
+          { id: "u-dw-8", num: 8, title: "Check your knowledge", minutes: 4, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-write-formulas/8-knowledge-check" },
+          { id: "u-dw-9", num: 9, title: "Summary", minutes: 1, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-write-formulas/9-summary" }
+        ]
+      },
+      "mod-dax-create": {
+        id: "mod-dax-create",
+        title: "Create DAX calculations in semantic models",
+        durationText: "1 hr 25 min",
+        minutes: 85,
+        xp: 1000,
+        isShared: false,
+        url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-create-calculations/",
+        units: [
+          { id: "u-dc-1", num: 1, title: "Introduction", minutes: 2, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-create-calculations/1-introduction" },
+          { id: "u-dc-2", num: 2, title: "Create calculated tables", minutes: 8, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-create-calculations/2-create-calculated-tables" },
+          { id: "u-dc-3", num: 3, title: "Create calculated columns", minutes: 6, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-create-calculations/3-create-calculated-columns" },
+          { id: "u-dc-4", num: 4, title: "Understand implicit measures", minutes: 6, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-create-calculations/4-understand-implicit-measures" },
+          { id: "u-dc-5", num: 5, title: "Create explicit measures", minutes: 7, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-create-calculations/5-create-explicit-measures" },
+          { id: "u-dc-6", num: 6, title: "Use iterator functions", minutes: 7, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-create-calculations/6-use-iterator-functions" },
+          { id: "u-dc-7", num: 7, title: "Exercise - Create DAX calculations", minutes: 45, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-create-calculations/7-exercise-create-dax-calculations" },
+          { id: "u-dc-8", num: 8, title: "Check your knowledge", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-create-calculations/8-knowledge-check" },
+          { id: "u-dc-9", num: 9, title: "Summary", minutes: 1, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-create-calculations/9-summary" }
+        ]
+      },
+      "mod-dax-filter": {
+        id: "mod-dax-filter",
+        title: "Modify DAX filter context in semantic models",
+        durationText: "1 hr 7 min",
+        minutes: 67,
+        xp: 1000,
+        isShared: false,
+        url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-modify-filter/",
+        units: [
+          { id: "u-df-1", num: 1, title: "Introduction", minutes: 2, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-modify-filter/1-introduction" },
+          { id: "u-df-2", num: 2, title: "Understand filter context", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-modify-filter/2-understand-filter-context" },
+          { id: "u-df-3", num: 3, title: "Modify filter context", minutes: 7, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-modify-filter/3-modify-filter-context" },
+          { id: "u-df-4", num: 4, title: "Use filter modifier functions", minutes: 9, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-modify-filter/4-use-filter-modifier-functions" },
+          { id: "u-df-5", num: 5, title: "Examine filter context", minutes: 4, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-modify-filter/5-examine-filter-context" },
+          { id: "u-df-6", num: 6, title: "Perform context transition", minutes: 5, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-modify-filter/6-perform-context-transition" },
+          { id: "u-df-7", num: 7, title: "Exercise - Modify DAX filter context", minutes: 30, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-modify-filter/7-exercise-modify-dax-filter-context" },
+          { id: "u-df-8", num: 8, title: "Check your knowledge", minutes: 6, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-modify-filter/8-knowledge-check" },
+          { id: "u-df-9", num: 9, title: "Summary", minutes: 1, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-modify-filter/9-summary" }
+        ]
+      },
+      "mod-dax-time": {
+        id: "mod-dax-time",
+        title: "Use DAX time intelligence functions in semantic models",
+        durationText: "34 min",
+        minutes: 34,
+        xp: 700,
+        isShared: false,
+        url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-time-intelligence/",
+        units: [
+          { id: "u-dt-1", num: 1, title: "Introduction", minutes: 1, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-time-intelligence/1-introduction" },
+          { id: "u-dt-2", num: 2, title: "Use DAX time intelligence functions", minutes: 5, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-time-intelligence/2-use-dax-time-intelligence-functions" },
+          { id: "u-dt-3", num: 3, title: "Additional time intelligence calculations", minutes: 5, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-time-intelligence/3-additional-time-intelligence-calculations" },
+          { id: "u-dt-4", num: 4, title: "Exercise - Use time intelligence functions", minutes: 15, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-time-intelligence/4-exercise-use-time-intelligence-functions" },
+          { id: "u-dt-5", num: 5, title: "Check your knowledge", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-time-intelligence/5-knowledge-check" },
+          { id: "u-dt-6", num: 6, title: "Summary", minutes: 5, url: "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-time-intelligence/6-summary" }
+        ]
+      },
+      "mod-visual-calcs": {
+        id: "mod-visual-calcs",
+        title: "Create visual calculations in Power BI Desktop",
+        durationText: "54 min",
+        minutes: 54,
+        xp: 800,
+        isShared: false,
+        url: "https://learn.microsoft.com/en-us/training/modules/power-bi-visual-calculations/",
+        units: [
+          { id: "u-vc-1", num: 1, title: "Introduction", minutes: 2, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-visual-calculations/1-introduction" },
+          { id: "u-vc-2", num: 2, title: "Understand visual calculations", minutes: 4, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-visual-calculations/2-understand-visual-calculations" },
+          { id: "u-vc-3", num: 3, title: "Create visual calculations", minutes: 7, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-visual-calculations/3-create-visual-calculations" },
+          { id: "u-vc-4", num: 4, title: "Use parameters in visual calculations", minutes: 5, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-visual-calculations/4-use-parameters-visual-calculations" },
+          { id: "u-vc-5", num: 5, title: "Exercise - Create visual calculations in Power BI Desktop", minutes: 30, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-visual-calculations/5-exercise-create-visual-calculations" },
+          { id: "u-vc-6", num: 6, title: "Module assessment", minutes: 4, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-visual-calculations/6-module-assessment" },
+          { id: "u-vc-7", num: 7, title: "Summary", minutes: 2, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-visual-calculations/7-summary" }
+        ]
+      },
+      "mod-scope-report": {
+        id: "mod-scope-report",
+        title: "Scope report design requirements",
+        durationText: "29 min",
+        minutes: 29,
+        xp: 900,
+        isShared: false,
+        url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-requirements/",
+        units: [
+          { id: "u-sr-1", num: 1, title: "Introduction", minutes: 2, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-requirements/1-introduction" },
+          { id: "u-sr-2", num: 2, title: "Identify the audience", minutes: 2, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-requirements/2-identify-audience" },
+          { id: "u-sr-3", num: 3, title: "Determine report types", minutes: 7, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-requirements/3-determine-report-types" },
+          { id: "u-sr-4", num: 4, title: "Define user interface requirements", minutes: 6, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-requirements/4-define-user-interface-requirements" },
+          { id: "u-sr-5", num: 5, title: "Define user experience requirements", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-requirements/5-define-user-experience-requirements" },
+          { id: "u-sr-6", num: 6, title: "Explore designs in a Power BI report", minutes: 5, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-requirements/6-explore-designs-power-bi-report" },
+          { id: "u-sr-7", num: 7, title: "Check your knowledge", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-requirements/7-knowledge-check" },
+          { id: "u-sr-8", num: 8, title: "Summary", minutes: 1, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-requirements/8-summary" }
+        ]
+      },
+      "mod-design-reports": {
+        id: "mod-design-reports",
+        title: "Design Power BI reports",
+        durationText: "1 hr 55 min",
+        minutes: 115,
+        xp: 1200,
+        isShared: true,
+        url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-reports/",
+        units: [
+          { id: "u-dr-1", num: 1, title: "Introduction", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-reports/1-introduction" },
+          { id: "u-dr-2", num: 2, title: "Design the analytical report layout", minutes: 7, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-reports/2-design-analytical-report-layout" },
+          { id: "u-dr-3", num: 3, title: "Design visually appealing reports", minutes: 10, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-reports/3-design-visually-appealing-reports" },
+          { id: "u-dr-4", num: 4, title: "Use report objects", minutes: 7, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-reports/4-use-report-objects" },
+          { id: "u-dr-5", num: 5, title: "Select report visuals", minutes: 14, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-reports/5-select-report-visuals" },
+          { id: "u-dr-6", num: 6, title: "Apply filters and slicers to reports", minutes: 10, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-reports/6-apply-filters-slicers" },
+          { id: "u-dr-7", num: 7, title: "Understand filtering techniques and considerations", minutes: 10, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-reports/7-understand-filtering-techniques" },
+          { id: "u-dr-8", num: 8, title: "Case study - Configure report filters based on feedback", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-reports/8-case-study-configure-report-filters" },
+          { id: "u-dr-9", num: 9, title: "Exercise - Design Power BI reports", minutes: 45, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-reports/9-exercise-design-power-bi-reports" },
+          { id: "u-dr-10", num: 10, title: "Check your knowledge", minutes: 5, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-reports/10-knowledge-check" },
+          { id: "u-dr-11", num: 11, title: "Summary", minutes: 1, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-reports/11-summary" }
+        ]
+      },
+      "mod-enhance-ux": {
+        id: "mod-enhance-ux",
+        title: "Enhance Power BI report designs for the user experience",
+        durationText: "1 hr 36 min",
+        minutes: 96,
+        xp: 1400,
+        isShared: false,
+        url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/",
+        units: [
+          { id: "u-ux-1", num: 1, title: "Introduction", minutes: 1, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/1-introduction" },
+          { id: "u-ux-2", num: 2, title: "Design reports to show details", minutes: 7, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/2-design-reports-show-details" },
+          { id: "u-ux-3", num: 3, title: "Design reports to highlight values", minutes: 4, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/3-design-reports-highlight-values" },
+          { id: "u-ux-4", num: 4, title: "Design reports that behave like apps", minutes: 4, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/4-design-reports-behave-like-apps" },
+          { id: "u-ux-5", num: 5, title: "Work with bookmarks", minutes: 11, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/5-work-bookmarks" },
+          { id: "u-ux-6", num: 6, title: "Design reports for navigation", minutes: 5, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/6-design-reports-navigation" },
+          { id: "u-ux-7", num: 7, title: "Work with visual headers", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/7-work-visual-headers" },
+          { id: "u-ux-8", num: 8, title: "Design reports with built-in assistance", minutes: 2, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/8-design-reports-built-assistance" },
+          { id: "u-ux-9", num: 9, title: "Tune report performance", minutes: 6, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/9-tune-report-performance" },
+          { id: "u-ux-10", num: 10, title: "Optimize reports for mobile use", minutes: 4, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/10-optimize-reports-mobile-use" },
+          { id: "u-ux-11", num: 11, title: "Exercise - Enhance Power BI reports", minutes: 45, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/11-exercise-enhance-power-bi-reports" },
+          { id: "u-ux-12", num: 12, title: "Check your knowledge", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/12-knowledge-check" },
+          { id: "u-ux-13", num: 13, title: "Summary", minutes: 1, url: "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/13-summary" }
+        ]
+      },
+      "mod-perform-analytics": {
+        id: "mod-perform-analytics",
+        title: "Perform analytics in Power BI",
+        durationText: "1 hr 7 min",
+        minutes: 67,
+        xp: 1300,
+        isShared: false,
+        url: "https://learn.microsoft.com/en-us/training/modules/perform-analytics-power-bi/",
+        units: [
+          { id: "u-pa-1", num: 1, title: "Introduction to analytics", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/perform-analytics-power-bi/1-introduction" },
+          { id: "u-pa-2", num: 2, title: "Explore statistical summary", minutes: 9, url: "https://learn.microsoft.com/en-us/training/modules/perform-analytics-power-bi/2-explore-statistical-summary" },
+          { id: "u-pa-3", num: 3, title: "Identify outliers with Power BI visuals", minutes: 4, url: "https://learn.microsoft.com/en-us/training/modules/perform-analytics-power-bi/3-identify-outliers-power-bi-visuals" },
+          { id: "u-pa-4", num: 4, title: "Group and bin data for analysis", minutes: 6, url: "https://learn.microsoft.com/en-us/training/modules/perform-analytics-power-bi/4-group-bin-data-analysis" },
+          { id: "u-pa-5", num: 5, title: "Apply clustering techniques", minutes: 4, url: "https://learn.microsoft.com/en-us/training/modules/perform-analytics-power-bi/5-apply-clustering-techniques" },
+          { id: "u-pa-6", num: 6, title: "Conduct time series analysis", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/perform-analytics-power-bi/6-conduct-time-series-analysis" },
+          { id: "u-pa-7", num: 7, title: "Use the Analyze feature", minutes: 2, url: "https://learn.microsoft.com/en-us/training/modules/perform-analytics-power-bi/7-use-analyze-feature" },
+          { id: "u-pa-8", num: 8, title: "Create what-if parameters", minutes: 6, url: "https://learn.microsoft.com/en-us/training/modules/perform-analytics-power-bi/8-create-what-if-parameters" },
+          { id: "u-pa-9", num: 9, title: "Use specialized visuals", minutes: 5, url: "https://learn.microsoft.com/en-us/training/modules/perform-analytics-power-bi/9-use-specialized-visuals" },
+          { id: "u-pa-10", num: 10, title: "Exercise - Perform analytics in Power BI", minutes: 20, url: "https://learn.microsoft.com/en-us/training/modules/perform-analytics-power-bi/10-exercise-perform-analytics-power-bi" },
+          { id: "u-pa-11", num: 11, title: "Check your knowledge", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/perform-analytics-power-bi/11-knowledge-check" },
+          { id: "u-pa-12", num: 12, title: "Summary", minutes: 2, url: "https://learn.microsoft.com/en-us/training/modules/perform-analytics-power-bi/12-summary" }
+        ]
+      },
+      "mod-manage-workspaces": {
+        id: "mod-manage-workspaces",
+        title: "Manage workspaces in Power BI service",
+        durationText: "20 min",
+        minutes: 20,
+        xp: 600,
+        isShared: false,
+        url: "https://learn.microsoft.com/en-us/training/modules/manage-workspaces-power-bi-service/",
+        units: [
+          { id: "u-mw-1", num: 1, title: "Introduction", minutes: 2, url: "https://learn.microsoft.com/en-us/training/modules/manage-workspaces-power-bi-service/1-introduction" },
+          { id: "u-mw-2", num: 2, title: "Understand Power BI service", minutes: 6, url: "https://learn.microsoft.com/en-us/training/modules/manage-workspaces-power-bi-service/2-understand-power-bi-service" },
+          { id: "u-mw-3", num: 3, title: "Understand workspaces", minutes: 4, url: "https://learn.microsoft.com/en-us/training/modules/manage-workspaces-power-bi-service/3-understand-workspaces" },
+          { id: "u-mw-4", num: 4, title: "Publish to Power BI service", minutes: 4, url: "https://learn.microsoft.com/en-us/training/modules/manage-workspaces-power-bi-service/4-publish-power-bi-service" },
+          { id: "u-mw-5", num: 5, title: "Check your knowledge", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/manage-workspaces-power-bi-service/5-knowledge-check" },
+          { id: "u-mw-6", num: 6, title: "Summary", minutes: 1, url: "https://learn.microsoft.com/en-us/training/modules/manage-workspaces-power-bi-service/6-summary" }
+        ]
+      },
+      "mod-manage-semantic": {
+        id: "mod-manage-semantic",
+        title: "Manage semantic models in Power BI",
+        durationText: "36 min",
+        minutes: 36,
+        xp: 1000,
+        isShared: false,
+        url: "https://learn.microsoft.com/en-us/training/modules/manage-datasets-power-bi/",
+        units: [
+          { id: "u-ms-1", num: 1, title: "Introduction", minutes: 2, url: "https://learn.microsoft.com/en-us/training/modules/manage-datasets-power-bi/1-introduction" },
+          { id: "u-ms-2", num: 2, title: "Use a Power BI gateway to connect to on-premises data sources", minutes: 4, url: "https://learn.microsoft.com/en-us/training/modules/manage-datasets-power-bi/2-gateway-connect-premises-data-sources" },
+          { id: "u-ms-3", num: 3, title: "Configure a semantic model scheduled refresh", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/manage-datasets-power-bi/3-configure-dataset-scheduled-refresh" },
+          { id: "u-ms-4", num: 4, title: "Configure incremental refresh settings", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/manage-datasets-power-bi/4-configure-incremental-refresh-settings" },
+          { id: "u-ms-5", num: 5, title: "Manage and promote semantic models", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/manage-datasets-power-bi/5-manage-promote-datasets" },
+          { id: "u-ms-6", num: 6, title: "Troubleshoot service connectivity", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/manage-datasets-power-bi/6-troubleshoot-service-connectivity" },
+          { id: "u-ms-7", num: 7, title: "Boost performance with query caching", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/manage-datasets-power-bi/7-boost-performance-query-caching" },
+          { id: "u-ms-8", num: 8, title: "Exercise - Configure a semantic model scheduled refresh", minutes: 10, url: "https://learn.microsoft.com/en-us/training/modules/manage-datasets-power-bi/8-exercise-configure-dataset-scheduled-refresh" },
+          { id: "u-ms-9", num: 9, title: "Check your knowledge", minutes: 4, url: "https://learn.microsoft.com/en-us/training/modules/manage-datasets-power-bi/9-knowledge-check" },
+          { id: "u-ms-10", num: 10, title: "Summary", minutes: 1, url: "https://learn.microsoft.com/en-us/training/modules/manage-datasets-power-bi/10-summary" }
+        ]
+      },
+      "mod-distribution": {
+        id: "mod-distribution",
+        title: "Choose a content distribution method",
+        durationText: "31 min",
+        minutes: 31,
+        xp: 800,
+        isShared: false,
+        url: "https://learn.microsoft.com/en-us/training/modules/choose-content-distribution-method/",
+        units: [
+          { id: "u-cdm-1", num: 1, title: "Introduction", minutes: 2, url: "https://learn.microsoft.com/en-us/training/modules/choose-content-distribution-method/1-introduction" },
+          { id: "u-cdm-2", num: 2, title: "Understand sharing models", minutes: 6, url: "https://learn.microsoft.com/en-us/training/modules/choose-content-distribution-method/2-understand-sharing-models" },
+          { id: "u-cdm-3", num: 3, title: "Create a Power BI app", minutes: 5, url: "https://learn.microsoft.com/en-us/training/modules/choose-content-distribution-method/3-create-power-bi-app" },
+          { id: "u-cdm-4", num: 4, title: "Create and manage org apps", minutes: 6, url: "https://learn.microsoft.com/en-us/training/modules/choose-content-distribution-method/4-create-manage-org-apps" },
+          { id: "u-cdm-5", num: 5, title: "Apply data governance principles", minutes: 4, url: "https://learn.microsoft.com/en-us/training/modules/choose-content-distribution-method/5-apply-data-governance-principles" },
+          { id: "u-cdm-6", num: 6, title: "Track report or dashboard usage", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/choose-content-distribution-method/6-track-report-dashboard-usage" },
+          { id: "u-cdm-7", num: 7, title: "Check your knowledge", minutes: 3, url: "https://learn.microsoft.com/en-us/training/modules/choose-content-distribution-method/7-knowledge-check" },
+          { id: "u-cdm-8", num: 8, title: "Summary", minutes: 2, url: "https://learn.microsoft.com/en-us/training/modules/choose-content-distribution-method/8-summary" }
+        ]
+      },
+      "mod-create-dashboards": {
+        id: "mod-create-dashboards",
+        title: "Create dashboards in Power BI",
+        durationText: "40 min",
+        minutes: 40,
+        xp: 1100,
+        isShared: false,
+        url: "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/",
+        units: [
+          { id: "u-db-1", num: 1, title: "Introduction", minutes: 2, url: "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/" },
+          { id: "u-db-2", num: 2, title: "Configure data alerts", minutes: 3, url: "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/" },
+          { id: "u-db-3", num: 3, title: "Explore data by asking questions (Q&A)", minutes: 3, url: "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/" },
+          { id: "u-db-4", num: 4, title: "Review Quick insights", minutes: 3, url: "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/" },
+          { id: "u-db-5", num: 5, title: "Add a dashboard theme", minutes: 3, url: "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/" },
+          { id: "u-db-6", num: 6, title: "Pin a live report page to a dashboard", minutes: 3, url: "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/" },
+          { id: "u-db-7", num: 7, title: "Configure a real-time dashboard", minutes: 3, url: "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/" },
+          { id: "u-db-8", num: 8, title: "Set mobile view", minutes: 2, url: "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/" },
+          { id: "u-db-9", num: 9, title: "Exercise - Create a Power BI dashboard", minutes: 14, url: "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/" },
+          { id: "u-db-10", num: 10, title: "Check your knowledge", minutes: 3, url: "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/" },
+          { id: "u-db-11", num: 11, title: "Summary", minutes: 1, url: "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/" }
+        ]
+      },
+      "mod-secure-data": {
+        id: "mod-secure-data",
+        title: "Secure data access in Power BI",
+        durationText: "47 min",
+        minutes: 47,
+        xp: 900,
+        isShared: false,
+        url: "https://learn.microsoft.com/en-us/training/modules/row-level-security-power-bi/",
+        units: [
+          { id: "u-sd-1", num: 1, title: "Introduction", minutes: 2, url: "https://learn.microsoft.com/en-us/training/modules/row-level-security-power-bi/1-introduction" },
+          { id: "u-sd-2", num: 2, title: "Configure row-level security with the static method", minutes: 6, url: "https://learn.microsoft.com/en-us/training/modules/row-level-security-power-bi/2-configure-row-level-security-static-method" },
+          { id: "u-sd-3", num: 3, title: "Configure row-level security with the dynamic method", minutes: 6, url: "https://learn.microsoft.com/en-us/training/modules/row-level-security-power-bi/3-configure-row-level-security-dynamic-method" },
+          { id: "u-sd-4", num: 4, title: "Use single sign-on (SSO) for DirectQuery sources", minutes: 4, url: "https://learn.microsoft.com/en-us/training/modules/row-level-security-power-bi/4-use-single-sign-on-directquery-sources" },
+          { id: "u-sd-5", num: 5, title: "Restrict access to Power BI model objects", minutes: 4, url: "https://learn.microsoft.com/en-us/training/modules/row-level-security-power-bi/5-restrict-access-power-bi-model-objects" },
+          { id: "u-sd-6", num: 6, title: "Exercise - Enforce row-level security in Power BI", minutes: 20, url: "https://learn.microsoft.com/en-us/training/modules/row-level-security-power-bi/6-exercise-enforce-row-level-security" },
+          { id: "u-sd-7", num: 7, title: "Check your knowledge", minutes: 4, url: "https://learn.microsoft.com/en-us/training/modules/row-level-security-power-bi/7-knowledge-check" },
+          { id: "u-sd-8", num: 8, title: "Summary", minutes: 1, url: "https://learn.microsoft.com/en-us/training/modules/row-level-security-power-bi/8-summary" }
+        ]
+      }
+    };
+
+    const DP605_PATH = {
+      id: "path-dp605",
+      track: "dp605",
+      badge: "Beginner Path • DP-605T00",
+      title: "Prepare and visualize data with Microsoft Power BI",
+      durationText: "8 hr 12 min",
+      xp: 6900,
+      url: "https://learn.microsoft.com/en-us/training/paths/prepare-visualize-data-power-bi/",
+      moduleIds: [
+        "mod-get-started-pbi",
+        "mod-get-data",
+        "mod-clean-data",
+        "mod-configure-semantic",
+        "mod-design-reports",
+        "mod-copilot-pbi",
+        "mod-intro-fabric"
+      ]
+    };
+
+    const PL300_PATHS = [
+      {
+        id: "path-pl300-1",
+        track: "pl300",
+        badge: "PL-300 Path 1",
+        title: "Get started with Microsoft data analytics",
+        durationText: "1 hr 28 min",
+        url: "https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/",
+        moduleIds: [
+          "mod-analytics-process",
+          "mod-get-started-pbi",
+          "mod-intro-fabric",
+          "mod-copilot-pbi"
+        ]
+      },
+      {
+        id: "path-pl300-2",
+        track: "pl300",
+        badge: "PL-300 Path 2",
+        title: "Prepare data for analysis with Power BI",
+        durationText: "4 hr 33 min",
+        url: "https://learn.microsoft.com/en-us/training/paths/prepare-data-power-bi/",
+        moduleIds: [
+          "mod-get-data",
+          "mod-clean-data",
+          "mod-model-framework"
+        ]
+      },
+      {
+        id: "path-pl300-3",
+        track: "pl300",
+        badge: "PL-300 Path 3",
+        title: "Model data with Power BI",
+        durationText: "5 hr 50 min",
+        url: "https://learn.microsoft.com/en-us/training/paths/model-data-power-bi/",
+        moduleIds: [
+          "mod-configure-semantic",
+          "mod-dax-write",
+          "mod-dax-create",
+          "mod-dax-filter",
+          "mod-dax-time",
+          "mod-visual-calcs"
+        ]
+      },
+      {
+        id: "path-pl300-4",
+        track: "pl300",
+        badge: "PL-300 Path 4",
+        title: "Design effective reports in Power BI",
+        durationText: "5 hr 7 min",
+        url: "https://learn.microsoft.com/en-us/training/paths/power-bi-effective/",
+        moduleIds: [
+          "mod-scope-report",
+          "mod-design-reports",
+          "mod-enhance-ux",
+          "mod-perform-analytics"
+        ]
+      },
+      {
+        id: "path-pl300-5",
+        track: "pl300",
+        badge: "PL-300 Path 5",
+        title: "Manage and secure Power BI",
+        durationText: "2 hr 54 min",
+        url: "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/",
+        moduleIds: [
+          "mod-manage-workspaces",
+          "mod-manage-semantic",
+          "mod-distribution",
+          "mod-create-dashboards",
+          "mod-secure-data"
+        ]
+      }
+    ];
+
+    const ALL_PATHS = [DP605_PATH, ...PL300_PATHS];
+    const STORAGE_KEY = "powerbi_combined_tracker_v1";
+
+    // Application State
+    let state = {
+      activeTab: "combined", // 'combined' | 'dp605' | 'pl300'
+      completedUnitIds: [],
+      expandedPathIds: ALL_PATHS.map(p => p.id),
+      expandedModuleKeys: [], // Format: "${pathId}::${moduleId}"
+      headerCollapsed: false
+    };
+
+    let activeFilter = "all"; // 'all' | 'incomplete' | 'completed' | 'labs' | 'shared'
+    let searchQuery = "";
+
+    // Cloud Storage & Auth State
+    let app = null;
+    let auth = null;
+    let db = null;
+    let currentUser = null;
+    let unsubscribeSnapshot = null;
+    let isApplyingRemoteSnapshot = false;
+    let lastSyncedTime = null;
+    const appId = typeof __app_id !== "undefined" ? __app_id : "default-app-id";
+
+    // DOM Elements
+    const curriculumRoot = document.getElementById("curriculum-root");
+    const emptyState = document.getElementById("empty-state");
+    const searchInput = document.getElementById("search-input");
+    const clearSearchBtn = document.getElementById("clear-search-btn");
+    const filterPills = document.querySelectorAll(".filter-pill");
+    const trackTabs = document.querySelectorAll(".track-tab");
+    const expandAllBtn = document.getElementById("expand-all-btn");
+    const collapseAllBtn = document.getElementById("collapse-all-btn");
+    const resetProgressBtn = document.getElementById("reset-progress-btn");
+    const emptyResetBtn = document.getElementById("empty-reset-btn");
+    const resetModal = document.getElementById("reset-modal");
+    const cancelResetBtn = document.getElementById("cancel-reset-btn");
+    const confirmResetBtn = document.getElementById("confirm-reset-btn");
+    const srLive = document.getElementById("sr-live");
+    const toggleHeaderBtn = document.getElementById("toggle-header-btn");
+    const headerToggleChevron = document.getElementById("header-toggle-chevron");
+    const headerToggleLabel = document.getElementById("header-toggle-label");
+    const headerCollapsibleBody = document.getElementById("header-collapsible-body");
+    const headerCollapsedStrip = document.getElementById("header-collapsed-strip");
+    const cloudStatusBadge = document.getElementById("cloud-status-badge");
+    const userDisplayLabel = document.getElementById("user-display-label");
+    const lastSyncedLabel = document.getElementById("last-synced-label");
+    const forceSyncBtn = document.getElementById("force-sync-btn");
+    const googleSignInBtn = document.getElementById("google-signin-btn");
+    const emailAuthOpenBtn = document.getElementById("email-auth-open-btn");
+    const signOutBtn = document.getElementById("signout-btn");
+    const emailAuthModal = document.getElementById("email-auth-modal");
+    const emailAuthCloseBtn = document.getElementById("email-auth-close-btn");
+    const emailAuthForm = document.getElementById("email-auth-form");
+    const emailRegisterBtn = document.getElementById("email-register-btn");
+    const emailAuthError = document.getElementById("email-auth-error");
+    const authEmailInput = document.getElementById("auth-email-input");
+    const authPasswordInput = document.getElementById("auth-password-input");
+
+    // Update Cloud Status Badge UI
+    function setCloudStatus(status, message) {
+      if (status === "synced") {
+        cloudStatusBadge.className = "inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-msgreen-950/90 text-emerald-300 border border-msgreen-600";
+        cloudStatusBadge.innerHTML = `
+          <svg class="w-3.5 h-3.5 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+          </svg>
+          <span>${escapeHtml(message || "Cloud Synced")}</span>
+        `;
+        lastSyncedTime = new Date();
+        lastSyncedLabel.textContent = `Last synced ${lastSyncedTime.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" })}`;
+      } else if (status === "syncing") {
+        cloudStatusBadge.className = "inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-amber-950/80 text-amber-300 border border-amber-700";
+        cloudStatusBadge.innerHTML = `
+          <svg class="w-3.5 h-3.5 text-amber-400 animate-spin" fill="none" viewBox="0 0 24 24">
+            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"></path>
+          </svg>
+          <span>${escapeHtml(message || "Syncing...")}</span>
+        `;
+      } else if (status === "local") {
+        cloudStatusBadge.className = "inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-msgreen-800 text-msgreen-100 border border-msgreen-700";
+        cloudStatusBadge.innerHTML = `
+          <span class="w-2 h-2 rounded-full bg-msgreen-300"></span>
+          <span>${escapeHtml(message || "Local Guest Mode")}</span>
+        `;
+      } else if (status === "error") {
+        cloudStatusBadge.className = "inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-rose-950/90 text-rose-300 border border-rose-700";
+        cloudStatusBadge.innerHTML = `
+          <span class="w-2 h-2 rounded-full bg-rose-400"></span>
+          <span>${escapeHtml(message || "Offline / Sync Error")}</span>
+        `;
+      }
+    }
+
+    // Update Account Controls in Header
+    function updateAuthUI(user) {
+      if (!user) {
+        userDisplayLabel.textContent = "Not signed in (Local Browser Only)";
+        googleSignInBtn.classList.remove("hidden");
+        emailAuthOpenBtn.classList.remove("hidden");
+        signOutBtn.classList.add("hidden");
+        setCloudStatus("local", "Local Guest Mode");
+        return;
+      }
+
+      if (user.isAnonymous) {
+        userDisplayLabel.textContent = `Cloud Session ID: ${user.uid}`;
+        googleSignInBtn.classList.remove("hidden");
+        emailAuthOpenBtn.classList.remove("hidden");
+        signOutBtn.classList.add("hidden");
+      } else {
+        const label = user.displayName ? `${user.displayName} (${user.email})` : user.email || user.uid;
+        userDisplayLabel.textContent = label;
+        googleSignInBtn.classList.add("hidden");
+        emailAuthOpenBtn.classList.add("hidden");
+        signOutBtn.classList.remove("hidden");
+      }
+    }
+
+    // Strict Firestore Path Helper: /artifacts/{appId}/users/{userId}/progress/powerbi_hub
+    function getUserProgressDocRef(uid) {
+      return doc(db, "artifacts", appId, "users", uid, "progress", "powerbi_hub");
+    }
+
+    // LocalStorage Fallback Read/Write
+    function loadLocalState() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (parsed && typeof parsed === "object") {
+            if (["combined", "dp605", "pl300"].includes(parsed.activeTab)) {
+              state.activeTab = parsed.activeTab;
+            }
+            if (Array.isArray(parsed.completedUnitIds)) {
+              state.completedUnitIds = parsed.completedUnitIds;
+            }
+            if (Array.isArray(parsed.expandedPathIds)) {
+              state.expandedPathIds = parsed.expandedPathIds;
+            }
+            if (Array.isArray(parsed.expandedModuleKeys)) {
+              state.expandedModuleKeys = parsed.expandedModuleKeys;
+            }
+            if (typeof parsed.headerCollapsed === "boolean") {
+              state.headerCollapsed = parsed.headerCollapsed;
+            }
+          }
+        }
+      } catch (err) {
+        console.warn("Unable to read LocalStorage:", err);
+      }
+    }
+
+    function saveLocalState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (err) {
+        console.warn("Unable to write LocalStorage:", err);
+      }
+    }
+
+    // Save State to LocalStorage AND Cloud Firestore
+    async function saveState(forcePush = false) {
+      saveLocalState();
+
+      if (isApplyingRemoteSnapshot && !forcePush) return;
+      if (!db || !currentUser) {
+        setCloudStatus("local", "Local Guest Mode");
+        return;
+      }
+
+      try {
+        setCloudStatus("syncing", "Syncing...");
+        const docRef = getUserProgressDocRef(currentUser.uid);
+        await setDoc(
+          docRef,
+          {
+            activeTab: state.activeTab,
+            completedUnitIds: state.completedUnitIds,
+            expandedPathIds: state.expandedPathIds,
+            expandedModuleKeys: state.expandedModuleKeys,
+            updatedAt: serverTimestamp()
+          },
+          { merge: true }
+        );
+        setCloudStatus("synced", "Cloud Synced");
+      } catch (err) {
+        console.error("Firestore sync error:", err);
+        setCloudStatus("error", "Sync Error (Saved Locally)");
+      }
+    }
+
+    // Merge Local Progress into Cloud Document & Attach Real-Time onSnapshot Listener
+    async function attachCloudSyncForUser(user) {
+      if (unsubscribeSnapshot) {
+        unsubscribeSnapshot();
+        unsubscribeSnapshot = null;
+      }
+
+      if (!db || !user) return;
+
+      const docRef = getUserProgressDocRef(user.uid);
+      setCloudStatus("syncing", "Merging & Syncing...");
+
+      try {
+        // 1. Initial read to merge any pre-existing local progress into cloud without losing items
+        const initialSnap = await getDoc(docRef);
+        const localCompleted = new Set(state.completedUnitIds);
+
+        if (initialSnap.exists()) {
+          const cloudData = initialSnap.data();
+          const cloudCompleted = Array.isArray(cloudData.completedUnitIds) ? cloudData.completedUnitIds : [];
+          const mergedSet = new Set([...localCompleted, ...cloudCompleted]);
+          const hasLocalAdditions = mergedSet.size > cloudCompleted.length;
+
+          isApplyingRemoteSnapshot = true;
+          state.completedUnitIds = [...mergedSet];
+          if (["combined", "dp605", "pl300"].includes(cloudData.activeTab)) {
+            state.activeTab = cloudData.activeTab;
+          }
+          if (Array.isArray(cloudData.expandedPathIds) && cloudData.expandedPathIds.length > 0) {
+            state.expandedPathIds = cloudData.expandedPathIds;
+          }
+          if (Array.isArray(cloudData.expandedModuleKeys)) {
+            state.expandedModuleKeys = cloudData.expandedModuleKeys;
+          }
+          saveLocalState();
+          render();
+          isApplyingRemoteSnapshot = false;
+
+          if (hasLocalAdditions) {
+            await saveState(true);
+          } else {
+            setCloudStatus("synced", "Cloud Synced");
+          }
+        } else {
+          // First-time cloud document creation with current local progress
+          await saveState(true);
+        }
+
+        // 2. Real-time onSnapshot listener for live cross-device/cross-tab updates
+        unsubscribeSnapshot = onSnapshot(
+          docRef,
+          snapshot => {
+            if (!snapshot.exists() || snapshot.metadata.hasPendingWrites) return;
+            const data = snapshot.data();
+            isApplyingRemoteSnapshot = true;
+            if (Array.isArray(data.completedUnitIds)) {
+              state.completedUnitIds = data.completedUnitIds;
+            }
+            if (["combined", "dp605", "pl300"].includes(data.activeTab)) {
+              state.activeTab = data.activeTab;
+            }
+            if (Array.isArray(data.expandedPathIds)) {
+              state.expandedPathIds = data.expandedPathIds;
+            }
+            if (Array.isArray(data.expandedModuleKeys)) {
+              state.expandedModuleKeys = data.expandedModuleKeys;
+            }
+            saveLocalState();
+            render();
+            isApplyingRemoteSnapshot = false;
+            setCloudStatus("synced", "Cloud Synced");
+          },
+          error => {
+            console.error("Real-time snapshot listener error:", error);
+            setCloudStatus("error", "Live Sync Interrupted");
+          }
+        );
+      } catch (err) {
+        console.error("Failed to initialize cloud document:", err);
+        setCloudStatus("error", "Cloud Unavailable (Local Mode)");
+      }
+    }
+
+    // Initialize Firebase App, Auth, and Firestore following Auth-First Rule
+    async function initFirebaseCloud() {
+      loadLocalState();
+      render();
+
+      if (typeof __firebase_config === "undefined") {
+        updateAuthUI(null);
+        return;
+      }
+
+      try {
+        const firebaseConfig = JSON.parse(__firebase_config);
+        app = initializeApp(firebaseConfig);
+        auth = getAuth(app);
+        db = getFirestore(app);
+
+        // Authenticate FIRST before attaching any Firestore queries
+        if (typeof __initial_auth_token !== "undefined" && __initial_auth_token) {
+          await signInWithCustomToken(auth, __initial_auth_token);
+        } else if (!auth.currentUser) {
+          await signInAnonymously(auth);
+        }
+
+        onAuthStateChanged(auth, async user => {
+          currentUser = user;
+          updateAuthUI(user);
+          if (user) {
+            await attachCloudSyncForUser(user);
+          } else if (unsubscribeSnapshot) {
+            unsubscribeSnapshot();
+            unsubscribeSnapshot = null;
+          }
+        });
+      } catch (err) {
+        console.error("Firebase initialization failed:", err);
+        updateAuthUI(null);
+        setCloudStatus("error", "Local Fallback Active");
+      }
+    }
+
+    // Utility Helpers
+    function formatMinutes(totalMins) {
+      const safe = Math.max(0, Math.round(totalMins));
+      const h = Math.floor(safe / 60);
+      const m = safe % 60;
+      if (h === 0) return `${m}m`;
+      return `${h}h ${m}m`;
+    }
+
+    function isLabUnit(title) {
+      const lower = title.trim().toLowerCase();
+      return lower.startsWith("exercise -") || lower.startsWith("case study -");
+    }
+
+    function isAssessmentUnit(title) {
+      const lower = title.trim().toLowerCase();
+      return lower === "knowledge check" || lower === "check your knowledge" || lower === "module assessment";
+    }
+
+    function escapeHtml(str) {
+      return str
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+
+    // Deduplicated Metrics Calculation per Active Tab
+    function calculateTabStats(tab, completedSet) {
+      let targetModuleIds = [];
+      if (tab === "dp605") {
+        targetModuleIds = [...DP605_PATH.moduleIds];
+      } else if (tab === "pl300") {
+        targetModuleIds = PL300_PATHS.flatMap(p => p.moduleIds);
+      } else {
+        // 'combined': deduplicate across DP-605T00 and PL-300 (all 22 unique modules)
+        targetModuleIds = Object.keys(MODULES_CATALOG);
+      }
+
+      const uniqueModules = targetModuleIds.map(id => MODULES_CATALOG[id]).filter(Boolean);
+      let totalUnits = 0;
+      let doneUnits = 0;
+      let doneModules = 0;
+      let totalMinutes = 0;
+      let doneMinutes = 0;
+
+      uniqueModules.forEach(mod => {
+        totalMinutes += mod.minutes;
+        totalUnits += mod.units.length;
+        const modDoneUnits = mod.units.filter(u => completedSet.has(u.id));
+        doneUnits += modDoneUnits.length;
+        doneMinutes += modDoneUnits.reduce((acc, u) => acc + u.minutes, 0);
+        if (modDoneUnits.length === mod.units.length && mod.units.length > 0) {
+          doneModules++;
+        }
+      });
+
+      // DP-605T00 XP Calculation (always computed across the 7 DP-605T00 modules)
+      let dp605XpEarned = 0;
+      let sharedUnitsDone = 0;
+      DP605_PATH.moduleIds.forEach(modId => {
+        const mod = MODULES_CATALOG[modId];
+        const doneInMod = mod.units.filter(u => completedSet.has(u.id));
+        sharedUnitsDone += doneInMod.length;
+        if (doneInMod.length === mod.units.length) {
+          dp605XpEarned += mod.xp;
+        } else if (doneInMod.length > 0) {
+          const minsInMod = doneInMod.reduce((acc, u) => acc + u.minutes, 0);
+          dp605XpEarned += Math.round((minsInMod / mod.minutes) * mod.xp);
+        }
+      });
+
+      const pct = totalUnits > 0 ? Math.round((doneUnits / totalUnits) * 100) : 0;
+      const remainingMinutes = Math.max(0, totalMinutes - doneMinutes);
+
+      return {
+        pct,
+        doneUnits,
+        totalUnits,
+        doneModules,
+        totalModules: uniqueModules.length,
+        dp605XpEarned,
+        sharedUnitsDone,
+        remainingMinutes,
+        totalMinutes
+      };
+    }
+
+    // Update Top Dashboard & Sync Banner
+    function updateDashboard() {
+      const completedSet = new Set(state.completedUnitIds);
+      const stats = calculateTabStats(state.activeTab, completedSet);
+
+      document.getElementById("stat-percent").textContent = `${stats.pct}%`;
+      document.getElementById("stat-units-done").textContent = stats.doneUnits;
+      document.getElementById("stat-units-total").textContent = stats.totalUnits;
+      document.getElementById("stat-modules-done").textContent = stats.doneModules;
+      document.getElementById("stat-modules-total").textContent = stats.totalModules;
+      document.getElementById("stat-xp-done").textContent = stats.dp605XpEarned.toLocaleString();
+      document.getElementById("stat-time-remaining").textContent = formatMinutes(stats.remainingMinutes);
+      document.getElementById("stat-time-total").textContent = formatMinutes(stats.totalMinutes);
+
+      const scopeBadge = document.getElementById("stat-scope-badge");
+      if (state.activeTab === "combined") {
+        scopeBadge.textContent = "Deduplicated";
+        scopeBadge.className = "text-[10px] font-bold px-1.5 py-0.5 rounded bg-amber-100 text-amber-900 border border-amber-300";
+      } else if (state.activeTab === "dp605") {
+        scopeBadge.textContent = "DP-605T00";
+        scopeBadge.className = "text-[10px] font-bold px-1.5 py-0.5 rounded bg-msgreen-100 text-msgreen-900 border border-msgreen-300";
+      } else {
+        scopeBadge.textContent = "PL-300";
+        scopeBadge.className = "text-[10px] font-bold px-1.5 py-0.5 rounded bg-msgreen-200 text-msgreen-950";
+      }
+
+      const progressBar = document.getElementById("overall-progressbar");
+      const progressFill = document.getElementById("overall-progress-fill");
+      progressBar.setAttribute("aria-valuenow", stats.pct);
+      progressFill.style.width = `${stats.pct}%`;
+
+      // Sync compact collapsed header strip KPIs
+      document.getElementById("mini-stat-percent").textContent = `${stats.pct}%`;
+      document.getElementById("mini-stat-units").textContent = `${stats.doneUnits}/${stats.totalUnits}`;
+      document.getElementById("mini-stat-modules").textContent = `${stats.doneModules}/${stats.totalModules}`;
+      document.getElementById("mini-stat-xp").textContent = stats.dp605XpEarned.toLocaleString();
+      document.getElementById("mini-stat-time").textContent = formatMinutes(stats.remainingMinutes);
+      document.getElementById("mini-progress-fill").style.width = `${stats.pct}%`;
+
+      // Sync collapsible header visibility
+      toggleHeaderBtn.setAttribute("aria-expanded", String(!state.headerCollapsed));
+      if (state.headerCollapsed) {
+        headerCollapsibleBody.classList.add("hidden");
+        headerCollapsedStrip.classList.remove("hidden");
+        headerToggleChevron.classList.add("rotate-180");
+        headerToggleLabel.textContent = "Show KPIs";
+      } else {
+        headerCollapsibleBody.classList.remove("hidden");
+        headerCollapsedStrip.classList.add("hidden");
+        headerToggleChevron.classList.remove("rotate-180");
+        headerToggleLabel.textContent = "Hide KPIs";
+      }
+
+      document.getElementById("shared-progress-pill").textContent = `Shared Progress: ${stats.sharedUnitsDone} / 62 units`;
+
+      // Update Tab Active Styles
+      trackTabs.forEach(tabBtn => {
+        const isSelected = tabBtn.getAttribute("data-tab") === state.activeTab;
+        tabBtn.setAttribute("aria-selected", String(isSelected));
+        if (isSelected) {
+          tabBtn.className = "track-tab flex-1 min-w-fit px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all bg-msgreen-900 text-white shadow-xs flex items-center justify-center gap-2";
+        } else {
+          tabBtn.className = "track-tab flex-1 min-w-fit px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all text-msgreen-900 hover:text-msgreen-950 hover:bg-white/80 flex items-center justify-center gap-2";
+        }
+      });
+    }
+
+    // Check if unit matches active search and filter pills
+    function unitMatchesFilters(unit, mod, path, completedSet) {
+      const isDone = completedSet.has(unit.id);
+
+      if (activeFilter === "incomplete" && isDone) return false;
+      if (activeFilter === "completed" && !isDone) return false;
+      if (activeFilter === "labs" && !isLabUnit(unit.title)) return false;
+      if (activeFilter === "shared" && !mod.isShared) return false;
+
+      if (searchQuery.trim() !== "") {
+        const q = searchQuery.trim().toLowerCase();
+        const haystack = `${path.badge} ${path.title} ${mod.title} ${unit.num}. ${unit.title}`.toLowerCase();
+        if (!haystack.includes(q)) return false;
+      }
+
+      return true;
+    }
+
+    // Render a single Learning Path Card (used in both DP-605T00 and PL-300 sections)
+    function renderPathCard(path, completedSet, expandedPathsSet, expandedModulesSet, isFiltering) {
+      let pathTotalUnits = 0;
+      let pathDoneUnits = 0;
+      let pathDoneModules = 0;
+
+      path.moduleIds.forEach(modId => {
+        const mod = MODULES_CATALOG[modId];
+        const doneInMod = mod.units.filter(u => completedSet.has(u.id)).length;
+        pathTotalUnits += mod.units.length;
+        pathDoneUnits += doneInMod;
+        if (doneInMod === mod.units.length) pathDoneModules++;
+      });
+
+      const pathPct = pathTotalUnits > 0 ? Math.round((pathDoneUnits / pathTotalUnits) * 100) : 0;
+      const isPathComplete = pathDoneUnits === pathTotalUnits && pathTotalUnits > 0;
+
+      // Filter modules & units inside this path
+      const filteredModules = path.moduleIds
+        .map(modId => {
+          const mod = MODULES_CATALOG[modId];
+          const matchingUnits = mod.units.filter(u => unitMatchesFilters(u, mod, path, completedSet));
+          return { mod, matchingUnits };
+        })
+        .filter(item => item.matchingUnits.length > 0);
+
+      if (filteredModules.length === 0) return "";
+
+      const isPathExpanded = isFiltering ? true : expandedPathsSet.has(path.id);
+      const isBeginnerTrack = path.track === "dp605";
+
+      let html = `
+        <section
+          aria-labelledby="${path.id}-heading"
+          class="bg-white border ${isPathComplete ? "border-msgreen-500" : "border-msgreen-200"} rounded-2xl shadow-xs overflow-hidden transition-colors"
+        >
+          <!-- Learning Path Header -->
+          <div class="p-4 sm:p-5 ${isBeginnerTrack ? "bg-msgreen-900 text-white" : isPathComplete ? "bg-msgreen-50" : "bg-white"} border-b ${isBeginnerTrack ? "border-msgreen-800" : "border-msgreen-200"}">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+              <div class="flex items-start gap-3">
+                <button
+                  type="button"
+                  data-toggle-path="${path.id}"
+                  aria-expanded="${isPathExpanded}"
+                  aria-controls="${path.id}-body"
+                  aria-label="${isPathExpanded ? "Collapse" : "Expand"} ${escapeHtml(path.title)}"
+                  class="mt-0.5 p-1.5 rounded-lg ${isBeginnerTrack ? "bg-msgreen-800 text-msgreen-100 hover:bg-msgreen-700" : "bg-msgreen-50 text-msgreen-900 hover:bg-msgreen-100"} transition-colors shrink-0"
+                >
+                  <svg class="w-5 h-5 transition-transform duration-200 ${isPathExpanded ? "rotate-90" : ""}" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
+                  </svg>
+                </button>
+
+                <div>
+                  <div class="flex flex-wrap items-center gap-2 mb-1">
+                    <span class="text-xs font-extrabold uppercase tracking-wider ${isBeginnerTrack ? "text-amber-300" : "text-msgreen-800"}">
+                      ${escapeHtml(path.badge)}
+                    </span>
+                    <span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-bold ${isBeginnerTrack ? "bg-msgreen-800 text-msgreen-100 border border-msgreen-700" : "bg-msgreen-50 text-msgreen-900 border border-msgreen-300"}">
+                      ${escapeHtml(path.durationText)}
+                    </span>
+                    ${
+                      path.xp
+                        ? `<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-bold bg-amber-400 text-msgreen-950">
+                            ${path.xp.toLocaleString()} XP
+                          </span>`
+                        : ""
+                    }
+                    ${
+                      isPathComplete
+                        ? `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-xs font-bold bg-msgreen-700 text-white">
+                            ✓ Path Completed
+                          </span>`
+                        : ""
+                    }
+                  </div>
+                  <h3 id="${path.id}-heading" class="text-base sm:text-lg font-extrabold ${isBeginnerTrack ? "text-white" : "text-msgreen-950"} leading-snug">
+                    <button type="button" data-toggle-path="${path.id}" class="text-left hover:underline">
+                      ${escapeHtml(path.title)}
+                    </button>
+                  </h3>
+                </div>
+              </div>
+
+              <div class="pl-10 md:pl-0 shrink-0">
+                <a
+                  href="${escapeHtml(path.url)}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold ${isBeginnerTrack ? "bg-white text-msgreen-950 hover:bg-msgreen-50" : "bg-msgreen-900 text-white hover:bg-msgreen-800"} transition-colors"
+                >
+                  <span>Open Learning Path</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Path Progress Bar -->
+            <div class="mt-3.5 pl-10">
+              <div class="flex items-center justify-between text-xs font-semibold ${isBeginnerTrack ? "text-msgreen-200" : "text-slate-600"} mb-1.5">
+                <span>
+                  <strong class="${isBeginnerTrack ? "text-white" : "text-msgreen-950"}">${pathDoneUnits}</strong> / ${pathTotalUnits} units
+                  (<strong class="${isBeginnerTrack ? "text-white" : "text-msgreen-950"}">${pathDoneModules}</strong>/${path.moduleIds.length} modules)
+                </span>
+                <span class="font-extrabold ${isBeginnerTrack ? "text-amber-300" : "text-msgreen-800"} tabular-nums">${pathPct}%</span>
+              </div>
+              <div class="w-full h-2 ${isBeginnerTrack ? "bg-msgreen-800" : "bg-msgreen-200"} rounded-full overflow-hidden">
+                <div class="h-full ${isBeginnerTrack ? "bg-amber-400" : "bg-msgreen-700"} rounded-full progress-fill" style="width: ${pathPct}%"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Modules Container -->
+          <div id="${path.id}-body" class="${isPathExpanded ? "block" : "hidden"} divide-y divide-msgreen-100">
+      `;
+
+      filteredModules.forEach(({ mod, matchingUnits }, idx) => {
+        const modTotalUnits = mod.units.length;
+        const modDoneUnits = mod.units.filter(u => completedSet.has(u.id)).length;
+        const isModComplete = modDoneUnits === modTotalUnits;
+        const isModIndeterminate = modDoneUnits > 0 && modDoneUnits < modTotalUnits;
+        const modPct = Math.round((modDoneUnits / modTotalUnits) * 100);
+        const modKey = `${path.id}::${mod.id}`;
+        const isModExpanded = isFiltering ? true : expandedModulesSet.has(modKey);
+
+        html += `
+          <article class="transition-colors ${isModComplete ? "bg-msgreen-50/50" : "bg-white"}">
+            <!-- Module Row -->
+            <div class="px-4 sm:px-6 py-3.5 flex flex-col md:flex-row md:items-center justify-between gap-3">
+              <div class="flex items-start gap-3 min-w-0 flex-1">
+                <!-- Tri-State Bulk Module Checkbox -->
+                <input
+                  type="checkbox"
+                  id="chk-${modKey}"
+                  data-module-id="${mod.id}"
+                  data-indeterminate="${isModIndeterminate}"
+                  ${isModComplete ? "checked" : ""}
+                  aria-label="Mark entire module '${escapeHtml(mod.title)}' as completed"
+                  class="pbi-checkbox mt-1"
+                />
+
+                <!-- Expand/Collapse Subtopics Trigger -->
+                <button
+                  type="button"
+                  data-toggle-module="${modKey}"
+                  aria-expanded="${isModExpanded}"
+                  aria-controls="units-${modKey}"
+                  class="flex items-start gap-2.5 text-left group min-w-0 flex-1"
+                >
+                  <svg class="w-4 h-4 text-msgreen-700 group-hover:text-msgreen-950 transition-transform duration-200 shrink-0 mt-1.5 ${isModExpanded ? "rotate-90" : ""}" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
+                  </svg>
+
+                  <div class="min-w-0 flex-1">
+                    <div class="flex flex-wrap items-center gap-2 mb-1">
+                      <span class="text-xs font-extrabold text-msgreen-700">Module ${idx + 1}</span>
+                      <span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-bold bg-msgreen-50 text-msgreen-900 border border-msgreen-200">
+                        ${escapeHtml(mod.durationText)}
+                      </span>
+                      ${
+                        mod.xp
+                          ? `<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-bold bg-amber-50 text-amber-900 border border-amber-300">
+                              ${mod.xp.toLocaleString()} XP
+                            </span>`
+                          : ""
+                      }
+                      ${
+                        mod.isShared
+                          ? `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[11px] font-extrabold bg-teal-50 text-teal-950 border border-teal-300" title="Counts toward both DP-605T00 and PL-300">
+                              ⇄ Shared Module
+                            </span>`
+                          : ""
+                      }
+                      ${
+                        isModComplete
+                          ? `<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-bold bg-msgreen-700 text-white">
+                              Completed
+                            </span>`
+                          : ""
+                      }
+                    </div>
+
+                    <h4 class="text-sm sm:text-base font-bold leading-snug ${isModComplete ? "line-through text-slate-500" : "text-msgreen-950 group-hover:text-msgreen-700"} transition-colors">
+                      ${escapeHtml(mod.title)}
+                    </h4>
+
+                    <div class="flex items-center gap-3 mt-1.5 max-w-sm">
+                      <div class="flex-1 h-1.5 bg-msgreen-100 rounded-full overflow-hidden">
+                        <div class="h-full ${isModComplete ? "bg-msgreen-600" : "bg-msgreen-700"} rounded-full progress-fill" style="width: ${modPct}%"></div>
+                      </div>
+                      <span class="text-xs font-bold text-slate-600 tabular-nums shrink-0">
+                        ${modDoneUnits}/${modTotalUnits} units
+                      </span>
+                    </div>
+                  </div>
+                </button>
+              </div>
+
+              <!-- Direct Hyperlink to Module -->
+              <div class="pl-8 md:pl-0 shrink-0 self-start md:self-center">
+                <a
+                  href="${escapeHtml(mod.url)}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold text-msgreen-950 bg-msgreen-50 hover:bg-msgreen-100 border border-msgreen-300 transition-colors"
+                >
+                  <span>Open Module</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Subtopics (Units) List -->
+            <ul
+              id="units-${modKey}"
+              class="${isModExpanded ? "block" : "hidden"} border-t border-msgreen-100 bg-msgreen-50/40 px-4 sm:px-6 py-2.5 divide-y divide-msgreen-100"
+            >
+        `;
+
+        matchingUnits.forEach(unit => {
+          const isUnitDone = completedSet.has(unit.id);
+          const lab = isLabUnit(unit.title);
+          const quiz = isAssessmentUnit(unit.title);
+
+          html += `
+            <li class="py-2.5 pl-4 sm:pl-8 pr-1 flex flex-col sm:flex-row sm:items-center justify-between gap-2 rounded-lg hover:bg-white transition-colors">
+              <div class="flex items-start sm:items-center gap-3 min-w-0 flex-1">
+                <input
+                  type="checkbox"
+                  id="chk-${modKey}-${unit.id}"
+                  data-unit-id="${unit.id}"
+                  ${isUnitDone ? "checked" : ""}
+                  aria-label="Mark unit ${unit.num}. ${escapeHtml(unit.title)} as completed"
+                  class="pbi-checkbox mt-0.5 sm:mt-0"
+                />
+                <label for="chk-${modKey}-${unit.id}" class="cursor-pointer text-sm leading-snug ${isUnitDone ? "line-through text-slate-500" : "text-msgreen-950 font-semibold"}">
+                  <span class="text-msgreen-700 font-bold mr-1 tabular-nums">${unit.num}.</span>${escapeHtml(unit.title)}
+                </label>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2 pl-8 sm:pl-0 shrink-0">
+                ${
+                  lab
+                    ? `<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-extrabold uppercase tracking-wide bg-amber-100 text-amber-950 border border-amber-400">
+                        LAB
+                      </span>`
+                    : ""
+                }
+                ${
+                  quiz
+                    ? `<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-bold bg-msgreen-100 text-msgreen-950 border border-msgreen-300">
+                        Quiz
+                      </span>`
+                    : ""
+                }
+                <span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-bold bg-white text-msgreen-900 border border-msgreen-200 tabular-nums">
+                  ${unit.minutes} min
+                </span>
+                <a
+                  href="${escapeHtml(unit.url)}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Start unit ${unit.num}. ${escapeHtml(unit.title)} on Microsoft Learn"
+                  class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-xs font-bold text-msgreen-950 bg-white hover:bg-msgreen-900 hover:text-white border border-msgreen-300 hover:border-msgreen-900 transition-colors"
+                >
+                  <span>Start Unit</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </li>
+          `;
+        });
+
+        html += `
+            </ul>
+          </article>
+        `;
+      });
+
+      html += `
+          </div>
+        </section>
+      `;
+
+      return html;
+    }
+
+    // Master Render Function
+    function render() {
+      updateDashboard();
+
+      const completedSet = new Set(state.completedUnitIds);
+      const expandedPathsSet = new Set(state.expandedPathIds);
+      const expandedModulesSet = new Set(state.expandedModuleKeys);
+      const isFiltering = activeFilter !== "all" || searchQuery.trim() !== "";
+
+      let htmlOutput = "";
+
+      if (state.activeTab === "dp605" || state.activeTab === "combined") {
+        const dp605Html = renderPathCard(DP605_PATH, completedSet, expandedPathsSet, expandedModulesSet, isFiltering);
+        if (dp605Html) {
+          if (state.activeTab === "combined") {
+            htmlOutput += `
+              <div class="space-y-4">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 border-b border-msgreen-200 pb-2">
+                  <div>
+                    <h2 class="text-base sm:text-lg font-extrabold text-msgreen-950">Track 1: Beginner Foundation — Prepare &amp; Visualize Data (DP-605T00)</h2>
+                    <p class="text-xs text-slate-600">7 Beginner Modules • 62 Units • 8h 12m • 6,900 XP (100% overlaps with PL-300 below)</p>
+                  </div>
+                </div>
+                ${dp605Html}
+              </div>
+            `;
+          } else {
+            htmlOutput += dp605Html;
+          }
+        }
+      }
+
+      if (state.activeTab === "pl300" || state.activeTab === "combined") {
+        const pl300Cards = PL300_PATHS
+          .map(p => renderPathCard(p, completedSet, expandedPathsSet, expandedModulesSet, isFiltering))
+          .filter(Boolean)
+          .join("");
+
+        if (pl300Cards) {
+          if (state.activeTab === "combined") {
+            htmlOutput += `
+              <div class="space-y-4 pt-2">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 border-b border-msgreen-200 pb-2">
+                  <div>
+                    <h2 class="text-base sm:text-lg font-extrabold text-msgreen-950">Track 2: Full Role-Based Curriculum — PL-300 Power BI Data Analyst Associate</h2>
+                    <p class="text-xs text-slate-600">5 Learning Paths • 22 Modules • 19h 52m Total</p>
+                  </div>
+                </div>
+                <div class="space-y-5">
+                  ${pl300Cards}
+                </div>
+              </div>
+            `;
+          } else {
+            htmlOutput += `<div class="space-y-5">${pl300Cards}</div>`;
+          }
+        }
+      }
+
+      if (htmlOutput.trim() === "") {
+        curriculumRoot.innerHTML = "";
+        emptyState.classList.remove("hidden");
+      } else {
+        emptyState.classList.add("hidden");
+        curriculumRoot.innerHTML = htmlOutput;
+
+        // Apply indeterminate property on partially completed module checkboxes
+        curriculumRoot.querySelectorAll('input[data-indeterminate="true"]').forEach(cb => {
+          cb.indeterminate = true;
+        });
+      }
+    }
+
+    // Event Listeners: Track Navigation Tabs
+    trackTabs.forEach(tabBtn => {
+      tabBtn.addEventListener("click", () => {
+        state.activeTab = tabBtn.getAttribute("data-tab");
+        saveState();
+        render();
+      });
+    });
+
+    // Event Delegation: Checkboxes (Unit & Bulk Module)
+    curriculumRoot.addEventListener("change", e => {
+      const target = e.target;
+
+      if (target.matches("input[data-unit-id]")) {
+        const unitId = target.getAttribute("data-unit-id");
+        const set = new Set(state.completedUnitIds);
+        if (target.checked) {
+          set.add(unitId);
+          srLive.textContent = "Unit marked completed across synced tracks.";
+        } else {
+          set.delete(unitId);
+          srLive.textContent = "Unit marked incomplete across synced tracks.";
+        }
+        state.completedUnitIds = [...set];
+        saveState();
+        render();
+        return;
+      }
+
+      if (target.matches("input[data-module-id]")) {
+        const modId = target.getAttribute("data-module-id");
+        const mod = MODULES_CATALOG[modId];
+        if (!mod) return;
+
+        const set = new Set(state.completedUnitIds);
+        if (target.checked) {
+          mod.units.forEach(u => set.add(u.id));
+          srLive.textContent = `Module '${mod.title}' marked completed.`;
+        } else {
+          mod.units.forEach(u => set.delete(u.id));
+          srLive.textContent = `Module '${mod.title}' marked incomplete.`;
+        }
+        state.completedUnitIds = [...set];
+        saveState();
+        render();
+      }
+    });
+
+    // Event Delegation: Expand / Collapse Path & Module Accordions
+    curriculumRoot.addEventListener("click", e => {
+      const pathBtn = e.target.closest("[data-toggle-path]");
+      if (pathBtn) {
+        const pathId = pathBtn.getAttribute("data-toggle-path");
+        const set = new Set(state.expandedPathIds);
+        if (set.has(pathId)) {
+          set.delete(pathId);
+        } else {
+          set.add(pathId);
+        }
+        state.expandedPathIds = [...set];
+        saveState();
+        render();
+        return;
+      }
+
+      const modBtn = e.target.closest("[data-toggle-module]");
+      if (modBtn) {
+        const modKey = modBtn.getAttribute("data-toggle-module");
+        const set = new Set(state.expandedModuleKeys);
+        if (set.has(modKey)) {
+          set.delete(modKey);
+        } else {
+          set.add(modKey);
+        }
+        state.expandedModuleKeys = [...set];
+        saveState();
+        render();
+      }
+    });
+
+    // Search Input Handlers
+    searchInput.addEventListener("input", e => {
+      searchQuery = e.target.value;
+      clearSearchBtn.classList.toggle("hidden", searchQuery.length === 0);
+      render();
+    });
+
+    clearSearchBtn.addEventListener("click", () => {
+      searchQuery = "";
+      searchInput.value = "";
+      clearSearchBtn.classList.add("hidden");
+      searchInput.focus();
+      render();
+    });
+
+    // Filter Pills Handlers
+    filterPills.forEach(pill => {
+      pill.addEventListener("click", () => {
+        activeFilter = pill.getAttribute("data-filter");
+        filterPills.forEach(p => {
+          const isSelected = p === pill;
+          p.className = isSelected
+            ? "filter-pill px-2.5 py-1.5 rounded-lg text-xs font-bold transition-colors bg-msgreen-900 text-white shadow-xs"
+            : "filter-pill px-2.5 py-1.5 rounded-lg text-xs font-bold transition-colors bg-msgreen-50 text-msgreen-900 hover:bg-msgreen-100 border border-msgreen-200";
+        });
+        render();
+      });
+    });
+
+    // Reset Filters from Empty State
+    emptyResetBtn.addEventListener("click", () => {
+      searchQuery = "";
+      searchInput.value = "";
+      clearSearchBtn.classList.add("hidden");
+      activeFilter = "all";
+      filterPills.forEach(p => {
+        const isAll = p.getAttribute("data-filter") === "all";
+        p.className = isAll
+          ? "filter-pill px-2.5 py-1.5 rounded-lg text-xs font-bold transition-colors bg-msgreen-900 text-white shadow-xs"
+          : "filter-pill px-2.5 py-1.5 rounded-lg text-xs font-bold transition-colors bg-msgreen-50 text-msgreen-900 hover:bg-msgreen-100 border border-msgreen-200";
+      });
+      render();
+    });
+
+    // Expand All & Collapse All Buttons
+    toggleHeaderBtn.addEventListener("click", () => {
+      state.headerCollapsed = !state.headerCollapsed;
+      saveLocalState();
+      updateDashboard();
+    });
+
+    expandAllBtn.addEventListener("click", () => {
+      state.expandedPathIds = ALL_PATHS.map(p => p.id);
+      const allModuleKeys = [];
+      ALL_PATHS.forEach(p => {
+        p.moduleIds.forEach(modId => {
+          allModuleKeys.push(`${p.id}::${modId}`);
+        });
+      });
+      state.expandedModuleKeys = allModuleKeys;
+      saveState();
+      render();
+    });
+
+    collapseAllBtn.addEventListener("click", () => {
+      state.expandedPathIds = [];
+      state.expandedModuleKeys = [];
+      saveState();
+      render();
+    });
+
+    // Reset Progress Confirmation Modal
+    resetProgressBtn.addEventListener("click", () => {
+      resetModal.classList.remove("hidden");
+      cancelResetBtn.focus();
+    });
+
+    cancelResetBtn.addEventListener("click", () => {
+      resetModal.classList.add("hidden");
+      resetProgressBtn.focus();
+    });
+
+    confirmResetBtn.addEventListener("click", async () => {
+      state.completedUnitIds = [];
+      resetModal.classList.add("hidden");
+      srLive.textContent = "All progress across DP-605T00 and PL-300 has been reset.";
+      render();
+      await saveState(true);
+    });
+
+    // Cloud Sync & Auth Button Handlers
+    forceSyncBtn.addEventListener("click", async () => {
+      if (!currentUser && auth) {
+        try {
+          setCloudStatus("syncing", "Connecting...");
+          await signInAnonymously(auth);
+        } catch (err) {
+          setCloudStatus("error", "Could not connect");
+        }
+        return;
+      }
+      await saveState(true);
+    });
+
+    googleSignInBtn.addEventListener("click", async () => {
+      if (!auth) return;
+      try {
+        setCloudStatus("syncing", "Signing in...");
+        const provider = new GoogleAuthProvider();
+        await signInWithPopup(auth, provider);
+      } catch (err) {
+        console.error("Google sign-in error:", err);
+        setCloudStatus("error", "Sign-in cancelled or blocked");
+      }
+    });
+
+    emailAuthOpenBtn.addEventListener("click", () => {
+      emailAuthError.classList.add("hidden");
+      emailAuthModal.classList.remove("hidden");
+      authEmailInput.focus();
+    });
+
+    emailAuthCloseBtn.addEventListener("click", () => {
+      emailAuthModal.classList.add("hidden");
+    });
+
+    emailAuthForm.addEventListener("submit", async e => {
+      e.preventDefault();
+      if (!auth) return;
+      emailAuthError.classList.add("hidden");
+      try {
+        setCloudStatus("syncing", "Signing in...");
+        await signInWithEmailAndPassword(auth, authEmailInput.value.trim(), authPasswordInput.value);
+        emailAuthModal.classList.add("hidden");
+        emailAuthForm.reset();
+      } catch (err) {
+        emailAuthError.textContent = err.message || "Unable to sign in with email and password.";
+        emailAuthError.classList.remove("hidden");
+        setCloudStatus("local", "Sign-In Failed");
+      }
+    });
+
+    emailRegisterBtn.addEventListener("click", async () => {
+      if (!auth) return;
+      emailAuthError.classList.add("hidden");
+      if (!authEmailInput.value.trim() || authPasswordInput.value.length < 6) {
+        emailAuthError.textContent = "Please enter a valid email and a password of at least 6 characters.";
+        emailAuthError.classList.remove("hidden");
+        return;
+      }
+      try {
+        setCloudStatus("syncing", "Creating account...");
+        await createUserWithEmailAndPassword(auth, authEmailInput.value.trim(), authPasswordInput.value);
+        emailAuthModal.classList.add("hidden");
+        emailAuthForm.reset();
+      } catch (err) {
+        emailAuthError.textContent = err.message || "Unable to create account.";
+        emailAuthError.classList.remove("hidden");
+        setCloudStatus("local", "Registration Failed");
+      }
+    });
+
+    signOutBtn.addEventListener("click", async () => {
+      if (!auth) return;
+      try {
+        await signOut(auth);
+        await signInAnonymously(auth);
+      } catch (err) {
+        console.error("Sign out error:", err);
+      }
+    });
+
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") {
+        if (!resetModal.classList.contains("hidden")) {
+          resetModal.classList.add("hidden");
+          resetProgressBtn.focus();
+        }
+        if (!emailAuthModal.classList.contains("hidden")) {
+          emailAuthModal.classList.add("hidden");
+        }
+      }
+    });
+
+    resetModal.addEventListener("click", e => {
+      if (e.target === resetModal) {
+        resetModal.classList.add("hidden");
+        resetProgressBtn.focus();
+      }
+    });
+
+    emailAuthModal.addEventListener("click", e => {
+      if (e.target === emailAuthModal) {
+        emailAuthModal.classList.add("hidden");
+      }
+    });
+
+    // Initialize App with Cloud Storage
+    initFirebaseCloud();
+  </script>
+</body>
+</html>
