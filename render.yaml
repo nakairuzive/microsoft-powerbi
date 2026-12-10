@@ -1,0 +1,24 @@
+# Render Blueprint for Microsoft Power BI Curriculum Hub & Tracker
+# Docs: https://render.com/docs/blueprint-spec
+
+services:
+  - type: web
+    name: powerbi-curriculum-tracker
+    runtime: node
+    plan: free
+    buildCommand: npm run init-db
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: NODE_VERSION
+        value: "22"
+      # Uncomment below (and change `plan: free` to `plan: starter`) to persist
+      # SQLite data across restarts and redeploys on a Render Persistent Disk:
+      # - key: DB_PATH
+      #   value: /var/data/powerbi_tracker.db
+    # disk:
+    #   name: sqlite-data
+    #   mountPath: /var/data
+    #   sizeGB: 1
