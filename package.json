@@ -1,0 +1,13 @@
+{
+  "name": "microsoft-powerbi-curriculum-tracker",
+  "version": "1.0.0",
+  "description": "Microsoft Power BI Curriculum Hub & Tracker (DP-605T00 + PL-300) with built-in Node.js SQLite backend",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "init-db": "node db.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

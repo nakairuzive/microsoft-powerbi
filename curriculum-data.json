@@ -1,0 +1,1682 @@
+{
+  "modules": {
+    "mod-analytics-process": {
+      "id": "mod-analytics-process",
+      "title": "Explore the analytics process that turns data into insights",
+      "durationText": "18 min",
+      "minutes": 18,
+      "xp": 700,
+      "isShared": false,
+      "url": "https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/",
+      "units": [
+        {
+          "id": "u-ap-1",
+          "num": 1,
+          "title": "Introduction",
+          "minutes": 2,
+          "url": "https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/"
+        },
+        {
+          "id": "u-ap-2",
+          "num": 2,
+          "title": "Types of data analytics",
+          "minutes": 5,
+          "url": "https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/"
+        },
+        {
+          "id": "u-ap-3",
+          "num": 3,
+          "title": "Roles in data analytics",
+          "minutes": 4,
+          "url": "https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/"
+        },
+        {
+          "id": "u-ap-4",
+          "num": 4,
+          "title": "Core analytics tasks",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/"
+        },
+        {
+          "id": "u-ap-5",
+          "num": 5,
+          "title": "Check your knowledge",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/"
+        },
+        {
+          "id": "u-ap-6",
+          "num": 6,
+          "title": "Summary",
+          "minutes": 1,
+          "url": "https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/"
+        }
+      ]
+    },
+    "mod-get-started-pbi": {
+      "id": "mod-get-started-pbi",
+      "title": "Get started building with Power BI",
+      "durationText": "21 min",
+      "minutes": 21,
+      "xp": 700,
+      "isShared": true,
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-power-bi/",
+      "units": [
+        {
+          "id": "u-gs-1",
+          "num": 1,
+          "title": "Introduction",
+          "minutes": 1,
+          "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-power-bi/1-introduction"
+        },
+        {
+          "id": "u-gs-2",
+          "num": 2,
+          "title": "Use Power BI",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-power-bi/2-use-power-bi"
+        },
+        {
+          "id": "u-gs-3",
+          "num": 3,
+          "title": "Building blocks of Power BI",
+          "minutes": 8,
+          "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-power-bi/3-building-blocks-power-bi"
+        },
+        {
+          "id": "u-gs-4",
+          "num": 4,
+          "title": "Tour and use the Power BI service",
+          "minutes": 5,
+          "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-power-bi/4-tour-use-power-bi-service"
+        },
+        {
+          "id": "u-gs-5",
+          "num": 5,
+          "title": "Knowledge check",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-power-bi/5-knowledge-check"
+        },
+        {
+          "id": "u-gs-6",
+          "num": 6,
+          "title": "Summary",
+          "minutes": 1,
+          "url": "https://learn.microsoft.com/en-us/training/modules/get-started-with-power-bi/6-summary"
+        }
+      ]
+    },
+    "mod-intro-fabric": {
+      "id": "mod-intro-fabric",
+      "title": "Introduction to end-to-end analytics using Microsoft Fabric",
+      "durationText": "22 min",
+      "minutes": 22,
+      "xp": 700,
+      "isShared": true,
+      "url": "https://learn.microsoft.com/en-us/training/modules/introduction-end-analytics-use-microsoft-fabric/",
+      "units": [
+        {
+          "id": "u-fb-1",
+          "num": 1,
+          "title": "Introduction",
+          "minutes": 2,
+          "url": "https://learn.microsoft.com/en-us/training/modules/introduction-end-analytics-use-microsoft-fabric/1-introduction"
+        },
+        {
+          "id": "u-fb-2",
+          "num": 2,
+          "title": "Explore end-to-end analytics with Microsoft Fabric",
+          "minutes": 5,
+          "url": "https://learn.microsoft.com/en-us/training/modules/introduction-end-analytics-use-microsoft-fabric/2-explore-end-analytics-microsoft-fabric"
+        },
+        {
+          "id": "u-fb-3",
+          "num": 3,
+          "title": "Explore data teams and Microsoft Fabric",
+          "minutes": 4,
+          "url": "https://learn.microsoft.com/en-us/training/modules/introduction-end-analytics-use-microsoft-fabric/3-explore-data-teams-microsoft-fabric"
+        },
+        {
+          "id": "u-fb-4",
+          "num": 4,
+          "title": "Enable and use Microsoft Fabric",
+          "minutes": 7,
+          "url": "https://learn.microsoft.com/en-us/training/modules/introduction-end-analytics-use-microsoft-fabric/4-enable-use-microsoft-fabric"
+        },
+        {
+          "id": "u-fb-5",
+          "num": 5,
+          "title": "Module assessment",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/introduction-end-analytics-use-microsoft-fabric/5-module-assessment"
+        },
+        {
+          "id": "u-fb-6",
+          "num": 6,
+          "title": "Summary",
+          "minutes": 1,
+          "url": "https://learn.microsoft.com/en-us/training/modules/introduction-end-analytics-use-microsoft-fabric/6-summary"
+        }
+      ]
+    },
+    "mod-copilot-pbi": {
+      "id": "mod-copilot-pbi",
+      "title": "Get started with Copilot in Power BI",
+      "durationText": "27 min",
+      "minutes": 27,
+      "xp": 700,
+      "isShared": true,
+      "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-copilot/",
+      "units": [
+        {
+          "id": "u-cp-1",
+          "num": 1,
+          "title": "Introduction",
+          "minutes": 1,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-copilot/1-introduction"
+        },
+        {
+          "id": "u-cp-2",
+          "num": 2,
+          "title": "Use Copilot in Power BI to prepare and model data",
+          "minutes": 7,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-copilot/2-use-copilot-prepare-model-data"
+        },
+        {
+          "id": "u-cp-3",
+          "num": 3,
+          "title": "Create reports with Copilot in Power BI",
+          "minutes": 7,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-copilot/3-create-reports-copilot"
+        },
+        {
+          "id": "u-cp-4",
+          "num": 4,
+          "title": "Get your data ready for AI usage in Power BI",
+          "minutes": 7,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-copilot/4-get-data-ready-ai-usage"
+        },
+        {
+          "id": "u-cp-5",
+          "num": 5,
+          "title": "Module assessment",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-copilot/5-module-assessment"
+        },
+        {
+          "id": "u-cp-6",
+          "num": 6,
+          "title": "Summary",
+          "minutes": 2,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-copilot/6-summary"
+        }
+      ]
+    },
+    "mod-get-data": {
+      "id": "mod-get-data",
+      "title": "Get data in Power BI",
+      "durationText": "1 hr 46 min",
+      "minutes": 106,
+      "xp": 1400,
+      "isShared": true,
+      "url": "https://learn.microsoft.com/en-us/training/modules/get-data/",
+      "units": [
+        {
+          "id": "u-gd-1",
+          "num": 1,
+          "title": "Introduction",
+          "minutes": 2,
+          "url": "https://learn.microsoft.com/en-us/training/modules/get-data/1-introduction"
+        },
+        {
+          "id": "u-gd-2",
+          "num": 2,
+          "title": "Get data from files",
+          "minutes": 10,
+          "url": "https://learn.microsoft.com/en-us/training/modules/get-data/2-data-files"
+        },
+        {
+          "id": "u-gd-3",
+          "num": 3,
+          "title": "Get data from relational data sources",
+          "minutes": 14,
+          "url": "https://learn.microsoft.com/en-us/training/modules/get-data/3-relational-data-sources"
+        },
+        {
+          "id": "u-gd-4",
+          "num": 4,
+          "title": "Create dynamic reports with parameters",
+          "minutes": 6,
+          "url": "https://learn.microsoft.com/en-us/training/modules/get-data/4-create-dynamic-reports-parameters"
+        },
+        {
+          "id": "u-gd-5",
+          "num": 5,
+          "title": "Get data from a NoSQL database",
+          "minutes": 5,
+          "url": "https://learn.microsoft.com/en-us/training/modules/get-data/5-nosql-database"
+        },
+        {
+          "id": "u-gd-6",
+          "num": 6,
+          "title": "Get data from online services",
+          "minutes": 5,
+          "url": "https://learn.microsoft.com/en-us/training/modules/get-data/6-online-services"
+        },
+        {
+          "id": "u-gd-7",
+          "num": 7,
+          "title": "Select a storage mode",
+          "minutes": 6,
+          "url": "https://learn.microsoft.com/en-us/training/modules/get-data/7-storage-mode"
+        },
+        {
+          "id": "u-gd-8",
+          "num": 8,
+          "title": "Get data from Azure Analysis Services",
+          "minutes": 5,
+          "url": "https://learn.microsoft.com/en-us/training/modules/get-data/8-azure-analysis-services"
+        },
+        {
+          "id": "u-gd-9",
+          "num": 9,
+          "title": "Fix performance issues",
+          "minutes": 10,
+          "url": "https://learn.microsoft.com/en-us/training/modules/get-data/9-performance-issues"
+        },
+        {
+          "id": "u-gd-10",
+          "num": 10,
+          "title": "Resolve data import errors",
+          "minutes": 7,
+          "url": "https://learn.microsoft.com/en-us/training/modules/get-data/10-import-errors"
+        },
+        {
+          "id": "u-gd-11",
+          "num": 11,
+          "title": "Exercise - Get data in Power BI",
+          "minutes": 30,
+          "url": "https://learn.microsoft.com/en-us/training/modules/get-data/11-exercise-get-data"
+        },
+        {
+          "id": "u-gd-12",
+          "num": 12,
+          "title": "Check your knowledge",
+          "minutes": 5,
+          "url": "https://learn.microsoft.com/en-us/training/modules/get-data/12-knowledge-check"
+        },
+        {
+          "id": "u-gd-13",
+          "num": 13,
+          "title": "Summary",
+          "minutes": 1,
+          "url": "https://learn.microsoft.com/en-us/training/modules/get-data/13-summary"
+        }
+      ]
+    },
+    "mod-clean-data": {
+      "id": "mod-clean-data",
+      "title": "Clean, transform, and load data in Power BI",
+      "durationText": "2 hr 1 min",
+      "minutes": 121,
+      "xp": 1100,
+      "isShared": true,
+      "url": "https://learn.microsoft.com/en-us/training/modules/clean-data-power-bi/",
+      "units": [
+        {
+          "id": "u-cd-1",
+          "num": 1,
+          "title": "Introduction",
+          "minutes": 2,
+          "url": "https://learn.microsoft.com/en-us/training/modules/clean-data-power-bi/1-introduction"
+        },
+        {
+          "id": "u-cd-2",
+          "num": 2,
+          "title": "Shape the initial data",
+          "minutes": 18,
+          "url": "https://learn.microsoft.com/en-us/training/modules/clean-data-power-bi/2-shape-initial-data"
+        },
+        {
+          "id": "u-cd-3",
+          "num": 3,
+          "title": "Simplify the data structure",
+          "minutes": 8,
+          "url": "https://learn.microsoft.com/en-us/training/modules/clean-data-power-bi/3-simplify-data-structure"
+        },
+        {
+          "id": "u-cd-4",
+          "num": 4,
+          "title": "Evaluate and change column data types",
+          "minutes": 10,
+          "url": "https://learn.microsoft.com/en-us/training/modules/clean-data-power-bi/4-evaluate-change-column-data-types"
+        },
+        {
+          "id": "u-cd-5",
+          "num": 5,
+          "title": "Combine multiple tables into a single table",
+          "minutes": 8,
+          "url": "https://learn.microsoft.com/en-us/training/modules/clean-data-power-bi/5-combine-multiple-tables"
+        },
+        {
+          "id": "u-cd-6",
+          "num": 6,
+          "title": "Profile data in Power BI",
+          "minutes": 20,
+          "url": "https://learn.microsoft.com/en-us/training/modules/clean-data-power-bi/6-profile-data"
+        },
+        {
+          "id": "u-cd-7",
+          "num": 7,
+          "title": "Use Advanced Editor to modify M code",
+          "minutes": 4,
+          "url": "https://learn.microsoft.com/en-us/training/modules/clean-data-power-bi/7-use-advanced-editor"
+        },
+        {
+          "id": "u-cd-8",
+          "num": 8,
+          "title": "Exercise - Load data in Power BI Desktop",
+          "minutes": 45,
+          "url": "https://learn.microsoft.com/en-us/training/modules/clean-data-power-bi/8-exercise-load-data"
+        },
+        {
+          "id": "u-cd-9",
+          "num": 9,
+          "title": "Check your knowledge",
+          "minutes": 5,
+          "url": "https://learn.microsoft.com/en-us/training/modules/clean-data-power-bi/9-knowledge-check"
+        },
+        {
+          "id": "u-cd-10",
+          "num": 10,
+          "title": "Summary",
+          "minutes": 1,
+          "url": "https://learn.microsoft.com/en-us/training/modules/clean-data-power-bi/10-summary"
+        }
+      ]
+    },
+    "mod-model-framework": {
+      "id": "mod-model-framework",
+      "title": "Choose a Power BI model framework",
+      "durationText": "46 min",
+      "minutes": 46,
+      "xp": 900,
+      "isShared": false,
+      "url": "https://learn.microsoft.com/en-us/training/modules/choose-power-bi-model-framework/",
+      "units": [
+        {
+          "id": "u-mf-1",
+          "num": 1,
+          "title": "Introduction",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/choose-power-bi-model-framework/1-introduction"
+        },
+        {
+          "id": "u-mf-2",
+          "num": 2,
+          "title": "Describe Power BI model fundamentals",
+          "minutes": 9,
+          "url": "https://learn.microsoft.com/en-us/training/modules/choose-power-bi-model-framework/2-describe-power-bi-model-fundamentals"
+        },
+        {
+          "id": "u-mf-3",
+          "num": 3,
+          "title": "Determine when to develop an import model",
+          "minutes": 7,
+          "url": "https://learn.microsoft.com/en-us/training/modules/choose-power-bi-model-framework/3-determine-when-develop-import-model"
+        },
+        {
+          "id": "u-mf-4",
+          "num": 4,
+          "title": "Determine when to develop a DirectQuery model",
+          "minutes": 9,
+          "url": "https://learn.microsoft.com/en-us/training/modules/choose-power-bi-model-framework/4-determine-when-develop-directquery-model"
+        },
+        {
+          "id": "u-mf-5",
+          "num": 5,
+          "title": "Determine when to develop a composite model",
+          "minutes": 7,
+          "url": "https://learn.microsoft.com/en-us/training/modules/choose-power-bi-model-framework/5-determine-when-develop-composite-model"
+        },
+        {
+          "id": "u-mf-6",
+          "num": 6,
+          "title": "Choose a model framework",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/choose-power-bi-model-framework/6-choose-model-framework"
+        },
+        {
+          "id": "u-mf-7",
+          "num": 7,
+          "title": "Module assessment",
+          "minutes": 5,
+          "url": "https://learn.microsoft.com/en-us/training/modules/choose-power-bi-model-framework/7-module-assessment"
+        },
+        {
+          "id": "u-mf-8",
+          "num": 8,
+          "title": "Summary",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/choose-power-bi-model-framework/8-summary"
+        }
+      ]
+    },
+    "mod-configure-semantic": {
+      "id": "mod-configure-semantic",
+      "title": "Configure a semantic model",
+      "durationText": "1 hr 20 min",
+      "minutes": 80,
+      "xp": 1100,
+      "isShared": true,
+      "url": "https://learn.microsoft.com/en-us/training/modules/configure-semantic-model-power-bi/",
+      "units": [
+        {
+          "id": "u-cs-1",
+          "num": 1,
+          "title": "Introduction",
+          "minutes": 2,
+          "url": "https://learn.microsoft.com/en-us/training/modules/configure-semantic-model-power-bi/1-introduction"
+        },
+        {
+          "id": "u-cs-2",
+          "num": 2,
+          "title": "Configure relationships",
+          "minutes": 12,
+          "url": "https://learn.microsoft.com/en-us/training/modules/configure-semantic-model-power-bi/2-configure-relationships"
+        },
+        {
+          "id": "u-cs-3",
+          "num": 3,
+          "title": "Configure tables",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/configure-semantic-model-power-bi/3-configure-tables"
+        },
+        {
+          "id": "u-cs-4",
+          "num": 4,
+          "title": "Configure columns",
+          "minutes": 5,
+          "url": "https://learn.microsoft.com/en-us/training/modules/configure-semantic-model-power-bi/4-configure-columns"
+        },
+        {
+          "id": "u-cs-5",
+          "num": 5,
+          "title": "Configure hierarchies",
+          "minutes": 1,
+          "url": "https://learn.microsoft.com/en-us/training/modules/configure-semantic-model-power-bi/5-configure-hierarchies"
+        },
+        {
+          "id": "u-cs-6",
+          "num": 6,
+          "title": "Configure measures",
+          "minutes": 5,
+          "url": "https://learn.microsoft.com/en-us/training/modules/configure-semantic-model-power-bi/6-configure-measures"
+        },
+        {
+          "id": "u-cs-7",
+          "num": 7,
+          "title": "Configure parameters",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/configure-semantic-model-power-bi/7-configure-parameters"
+        },
+        {
+          "id": "u-cs-8",
+          "num": 8,
+          "title": "Exercise - Configure a semantic model in Power BI Desktop",
+          "minutes": 45,
+          "url": "https://learn.microsoft.com/en-us/training/modules/configure-semantic-model-power-bi/8-exercise-configure-semantic-model"
+        },
+        {
+          "id": "u-cs-9",
+          "num": 9,
+          "title": "Check your knowledge",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/configure-semantic-model-power-bi/9-knowledge-check"
+        },
+        {
+          "id": "u-cs-10",
+          "num": 10,
+          "title": "Summary",
+          "minutes": 1,
+          "url": "https://learn.microsoft.com/en-us/training/modules/configure-semantic-model-power-bi/10-summary"
+        }
+      ]
+    },
+    "mod-dax-write": {
+      "id": "mod-dax-write",
+      "title": "Write DAX formulas for semantic models",
+      "durationText": "30 min",
+      "minutes": 30,
+      "xp": 1000,
+      "isShared": false,
+      "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-write-formulas/",
+      "units": [
+        {
+          "id": "u-dw-1",
+          "num": 1,
+          "title": "Introduction",
+          "minutes": 1,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-write-formulas/1-introduction"
+        },
+        {
+          "id": "u-dw-2",
+          "num": 2,
+          "title": "Understand DAX calculation types",
+          "minutes": 5,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-write-formulas/2-understand-dax-calculation-types"
+        },
+        {
+          "id": "u-dw-3",
+          "num": 3,
+          "title": "Write DAX formulas",
+          "minutes": 8,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-write-formulas/3-write-dax-formulas"
+        },
+        {
+          "id": "u-dw-4",
+          "num": 4,
+          "title": "DAX data types",
+          "minutes": 2,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-write-formulas/4-dax-data-types"
+        },
+        {
+          "id": "u-dw-5",
+          "num": 5,
+          "title": "Work with DAX functions",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-write-formulas/5-work-with-dax-functions"
+        },
+        {
+          "id": "u-dw-6",
+          "num": 6,
+          "title": "Use DAX operators",
+          "minutes": 5,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-write-formulas/6-use-dax-operators"
+        },
+        {
+          "id": "u-dw-7",
+          "num": 7,
+          "title": "Use DAX variables",
+          "minutes": 1,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-write-formulas/7-use-dax-variables"
+        },
+        {
+          "id": "u-dw-8",
+          "num": 8,
+          "title": "Check your knowledge",
+          "minutes": 4,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-write-formulas/8-knowledge-check"
+        },
+        {
+          "id": "u-dw-9",
+          "num": 9,
+          "title": "Summary",
+          "minutes": 1,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-write-formulas/9-summary"
+        }
+      ]
+    },
+    "mod-dax-create": {
+      "id": "mod-dax-create",
+      "title": "Create DAX calculations in semantic models",
+      "durationText": "1 hr 25 min",
+      "minutes": 85,
+      "xp": 1000,
+      "isShared": false,
+      "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-create-calculations/",
+      "units": [
+        {
+          "id": "u-dc-1",
+          "num": 1,
+          "title": "Introduction",
+          "minutes": 2,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-create-calculations/1-introduction"
+        },
+        {
+          "id": "u-dc-2",
+          "num": 2,
+          "title": "Create calculated tables",
+          "minutes": 8,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-create-calculations/2-create-calculated-tables"
+        },
+        {
+          "id": "u-dc-3",
+          "num": 3,
+          "title": "Create calculated columns",
+          "minutes": 6,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-create-calculations/3-create-calculated-columns"
+        },
+        {
+          "id": "u-dc-4",
+          "num": 4,
+          "title": "Understand implicit measures",
+          "minutes": 6,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-create-calculations/4-understand-implicit-measures"
+        },
+        {
+          "id": "u-dc-5",
+          "num": 5,
+          "title": "Create explicit measures",
+          "minutes": 7,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-create-calculations/5-create-explicit-measures"
+        },
+        {
+          "id": "u-dc-6",
+          "num": 6,
+          "title": "Use iterator functions",
+          "minutes": 7,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-create-calculations/6-use-iterator-functions"
+        },
+        {
+          "id": "u-dc-7",
+          "num": 7,
+          "title": "Exercise - Create DAX calculations",
+          "minutes": 45,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-create-calculations/7-exercise-create-dax-calculations"
+        },
+        {
+          "id": "u-dc-8",
+          "num": 8,
+          "title": "Check your knowledge",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-create-calculations/8-knowledge-check"
+        },
+        {
+          "id": "u-dc-9",
+          "num": 9,
+          "title": "Summary",
+          "minutes": 1,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-create-calculations/9-summary"
+        }
+      ]
+    },
+    "mod-dax-filter": {
+      "id": "mod-dax-filter",
+      "title": "Modify DAX filter context in semantic models",
+      "durationText": "1 hr 7 min",
+      "minutes": 67,
+      "xp": 1000,
+      "isShared": false,
+      "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-modify-filter/",
+      "units": [
+        {
+          "id": "u-df-1",
+          "num": 1,
+          "title": "Introduction",
+          "minutes": 2,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-modify-filter/1-introduction"
+        },
+        {
+          "id": "u-df-2",
+          "num": 2,
+          "title": "Understand filter context",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-modify-filter/2-understand-filter-context"
+        },
+        {
+          "id": "u-df-3",
+          "num": 3,
+          "title": "Modify filter context",
+          "minutes": 7,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-modify-filter/3-modify-filter-context"
+        },
+        {
+          "id": "u-df-4",
+          "num": 4,
+          "title": "Use filter modifier functions",
+          "minutes": 9,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-modify-filter/4-use-filter-modifier-functions"
+        },
+        {
+          "id": "u-df-5",
+          "num": 5,
+          "title": "Examine filter context",
+          "minutes": 4,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-modify-filter/5-examine-filter-context"
+        },
+        {
+          "id": "u-df-6",
+          "num": 6,
+          "title": "Perform context transition",
+          "minutes": 5,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-modify-filter/6-perform-context-transition"
+        },
+        {
+          "id": "u-df-7",
+          "num": 7,
+          "title": "Exercise - Modify DAX filter context",
+          "minutes": 30,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-modify-filter/7-exercise-modify-dax-filter-context"
+        },
+        {
+          "id": "u-df-8",
+          "num": 8,
+          "title": "Check your knowledge",
+          "minutes": 6,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-modify-filter/8-knowledge-check"
+        },
+        {
+          "id": "u-df-9",
+          "num": 9,
+          "title": "Summary",
+          "minutes": 1,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-modify-filter/9-summary"
+        }
+      ]
+    },
+    "mod-dax-time": {
+      "id": "mod-dax-time",
+      "title": "Use DAX time intelligence functions in semantic models",
+      "durationText": "34 min",
+      "minutes": 34,
+      "xp": 700,
+      "isShared": false,
+      "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-time-intelligence/",
+      "units": [
+        {
+          "id": "u-dt-1",
+          "num": 1,
+          "title": "Introduction",
+          "minutes": 1,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-time-intelligence/1-introduction"
+        },
+        {
+          "id": "u-dt-2",
+          "num": 2,
+          "title": "Use DAX time intelligence functions",
+          "minutes": 5,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-time-intelligence/2-use-dax-time-intelligence-functions"
+        },
+        {
+          "id": "u-dt-3",
+          "num": 3,
+          "title": "Additional time intelligence calculations",
+          "minutes": 5,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-time-intelligence/3-additional-time-intelligence-calculations"
+        },
+        {
+          "id": "u-dt-4",
+          "num": 4,
+          "title": "Exercise - Use time intelligence functions",
+          "minutes": 15,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-time-intelligence/4-exercise-use-time-intelligence-functions"
+        },
+        {
+          "id": "u-dt-5",
+          "num": 5,
+          "title": "Check your knowledge",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-time-intelligence/5-knowledge-check"
+        },
+        {
+          "id": "u-dt-6",
+          "num": 6,
+          "title": "Summary",
+          "minutes": 5,
+          "url": "https://learn.microsoft.com/en-us/training/modules/dax-power-bi-time-intelligence/6-summary"
+        }
+      ]
+    },
+    "mod-visual-calcs": {
+      "id": "mod-visual-calcs",
+      "title": "Create visual calculations in Power BI Desktop",
+      "durationText": "54 min",
+      "minutes": 54,
+      "xp": 800,
+      "isShared": false,
+      "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-visual-calculations/",
+      "units": [
+        {
+          "id": "u-vc-1",
+          "num": 1,
+          "title": "Introduction",
+          "minutes": 2,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-visual-calculations/1-introduction"
+        },
+        {
+          "id": "u-vc-2",
+          "num": 2,
+          "title": "Understand visual calculations",
+          "minutes": 4,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-visual-calculations/2-understand-visual-calculations"
+        },
+        {
+          "id": "u-vc-3",
+          "num": 3,
+          "title": "Create visual calculations",
+          "minutes": 7,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-visual-calculations/3-create-visual-calculations"
+        },
+        {
+          "id": "u-vc-4",
+          "num": 4,
+          "title": "Use parameters in visual calculations",
+          "minutes": 5,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-visual-calculations/4-use-parameters-visual-calculations"
+        },
+        {
+          "id": "u-vc-5",
+          "num": 5,
+          "title": "Exercise - Create visual calculations in Power BI Desktop",
+          "minutes": 30,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-visual-calculations/5-exercise-create-visual-calculations"
+        },
+        {
+          "id": "u-vc-6",
+          "num": 6,
+          "title": "Module assessment",
+          "minutes": 4,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-visual-calculations/6-module-assessment"
+        },
+        {
+          "id": "u-vc-7",
+          "num": 7,
+          "title": "Summary",
+          "minutes": 2,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-visual-calculations/7-summary"
+        }
+      ]
+    },
+    "mod-scope-report": {
+      "id": "mod-scope-report",
+      "title": "Scope report design requirements",
+      "durationText": "29 min",
+      "minutes": 29,
+      "xp": 900,
+      "isShared": false,
+      "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-requirements/",
+      "units": [
+        {
+          "id": "u-sr-1",
+          "num": 1,
+          "title": "Introduction",
+          "minutes": 2,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-requirements/1-introduction"
+        },
+        {
+          "id": "u-sr-2",
+          "num": 2,
+          "title": "Identify the audience",
+          "minutes": 2,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-requirements/2-identify-audience"
+        },
+        {
+          "id": "u-sr-3",
+          "num": 3,
+          "title": "Determine report types",
+          "minutes": 7,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-requirements/3-determine-report-types"
+        },
+        {
+          "id": "u-sr-4",
+          "num": 4,
+          "title": "Define user interface requirements",
+          "minutes": 6,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-requirements/4-define-user-interface-requirements"
+        },
+        {
+          "id": "u-sr-5",
+          "num": 5,
+          "title": "Define user experience requirements",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-requirements/5-define-user-experience-requirements"
+        },
+        {
+          "id": "u-sr-6",
+          "num": 6,
+          "title": "Explore designs in a Power BI report",
+          "minutes": 5,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-requirements/6-explore-designs-power-bi-report"
+        },
+        {
+          "id": "u-sr-7",
+          "num": 7,
+          "title": "Check your knowledge",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-requirements/7-knowledge-check"
+        },
+        {
+          "id": "u-sr-8",
+          "num": 8,
+          "title": "Summary",
+          "minutes": 1,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-requirements/8-summary"
+        }
+      ]
+    },
+    "mod-design-reports": {
+      "id": "mod-design-reports",
+      "title": "Design Power BI reports",
+      "durationText": "1 hr 55 min",
+      "minutes": 115,
+      "xp": 1200,
+      "isShared": true,
+      "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-reports/",
+      "units": [
+        {
+          "id": "u-dr-1",
+          "num": 1,
+          "title": "Introduction",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-reports/1-introduction"
+        },
+        {
+          "id": "u-dr-2",
+          "num": 2,
+          "title": "Design the analytical report layout",
+          "minutes": 7,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-reports/2-design-analytical-report-layout"
+        },
+        {
+          "id": "u-dr-3",
+          "num": 3,
+          "title": "Design visually appealing reports",
+          "minutes": 10,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-reports/3-design-visually-appealing-reports"
+        },
+        {
+          "id": "u-dr-4",
+          "num": 4,
+          "title": "Use report objects",
+          "minutes": 7,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-reports/4-use-report-objects"
+        },
+        {
+          "id": "u-dr-5",
+          "num": 5,
+          "title": "Select report visuals",
+          "minutes": 14,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-reports/5-select-report-visuals"
+        },
+        {
+          "id": "u-dr-6",
+          "num": 6,
+          "title": "Apply filters and slicers to reports",
+          "minutes": 10,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-reports/6-apply-filters-slicers"
+        },
+        {
+          "id": "u-dr-7",
+          "num": 7,
+          "title": "Understand filtering techniques and considerations",
+          "minutes": 10,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-reports/7-understand-filtering-techniques"
+        },
+        {
+          "id": "u-dr-8",
+          "num": 8,
+          "title": "Case study - Configure report filters based on feedback",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-reports/8-case-study-configure-report-filters"
+        },
+        {
+          "id": "u-dr-9",
+          "num": 9,
+          "title": "Exercise - Design Power BI reports",
+          "minutes": 45,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-reports/9-exercise-design-power-bi-reports"
+        },
+        {
+          "id": "u-dr-10",
+          "num": 10,
+          "title": "Check your knowledge",
+          "minutes": 5,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-reports/10-knowledge-check"
+        },
+        {
+          "id": "u-dr-11",
+          "num": 11,
+          "title": "Summary",
+          "minutes": 1,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-reports/11-summary"
+        }
+      ]
+    },
+    "mod-enhance-ux": {
+      "id": "mod-enhance-ux",
+      "title": "Enhance Power BI report designs for the user experience",
+      "durationText": "1 hr 36 min",
+      "minutes": 96,
+      "xp": 1400,
+      "isShared": false,
+      "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/",
+      "units": [
+        {
+          "id": "u-ux-1",
+          "num": 1,
+          "title": "Introduction",
+          "minutes": 1,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/1-introduction"
+        },
+        {
+          "id": "u-ux-2",
+          "num": 2,
+          "title": "Design reports to show details",
+          "minutes": 7,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/2-design-reports-show-details"
+        },
+        {
+          "id": "u-ux-3",
+          "num": 3,
+          "title": "Design reports to highlight values",
+          "minutes": 4,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/3-design-reports-highlight-values"
+        },
+        {
+          "id": "u-ux-4",
+          "num": 4,
+          "title": "Design reports that behave like apps",
+          "minutes": 4,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/4-design-reports-behave-like-apps"
+        },
+        {
+          "id": "u-ux-5",
+          "num": 5,
+          "title": "Work with bookmarks",
+          "minutes": 11,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/5-work-bookmarks"
+        },
+        {
+          "id": "u-ux-6",
+          "num": 6,
+          "title": "Design reports for navigation",
+          "minutes": 5,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/6-design-reports-navigation"
+        },
+        {
+          "id": "u-ux-7",
+          "num": 7,
+          "title": "Work with visual headers",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/7-work-visual-headers"
+        },
+        {
+          "id": "u-ux-8",
+          "num": 8,
+          "title": "Design reports with built-in assistance",
+          "minutes": 2,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/8-design-reports-built-assistance"
+        },
+        {
+          "id": "u-ux-9",
+          "num": 9,
+          "title": "Tune report performance",
+          "minutes": 6,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/9-tune-report-performance"
+        },
+        {
+          "id": "u-ux-10",
+          "num": 10,
+          "title": "Optimize reports for mobile use",
+          "minutes": 4,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/10-optimize-reports-mobile-use"
+        },
+        {
+          "id": "u-ux-11",
+          "num": 11,
+          "title": "Exercise - Enhance Power BI reports",
+          "minutes": 45,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/11-exercise-enhance-power-bi-reports"
+        },
+        {
+          "id": "u-ux-12",
+          "num": 12,
+          "title": "Check your knowledge",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/12-knowledge-check"
+        },
+        {
+          "id": "u-ux-13",
+          "num": 13,
+          "title": "Summary",
+          "minutes": 1,
+          "url": "https://learn.microsoft.com/en-us/training/modules/power-bi-effective-user-experience/13-summary"
+        }
+      ]
+    },
+    "mod-perform-analytics": {
+      "id": "mod-perform-analytics",
+      "title": "Perform analytics in Power BI",
+      "durationText": "1 hr 7 min",
+      "minutes": 67,
+      "xp": 1300,
+      "isShared": false,
+      "url": "https://learn.microsoft.com/en-us/training/modules/perform-analytics-power-bi/",
+      "units": [
+        {
+          "id": "u-pa-1",
+          "num": 1,
+          "title": "Introduction to analytics",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/perform-analytics-power-bi/1-introduction"
+        },
+        {
+          "id": "u-pa-2",
+          "num": 2,
+          "title": "Explore statistical summary",
+          "minutes": 9,
+          "url": "https://learn.microsoft.com/en-us/training/modules/perform-analytics-power-bi/2-explore-statistical-summary"
+        },
+        {
+          "id": "u-pa-3",
+          "num": 3,
+          "title": "Identify outliers with Power BI visuals",
+          "minutes": 4,
+          "url": "https://learn.microsoft.com/en-us/training/modules/perform-analytics-power-bi/3-identify-outliers-power-bi-visuals"
+        },
+        {
+          "id": "u-pa-4",
+          "num": 4,
+          "title": "Group and bin data for analysis",
+          "minutes": 6,
+          "url": "https://learn.microsoft.com/en-us/training/modules/perform-analytics-power-bi/4-group-bin-data-analysis"
+        },
+        {
+          "id": "u-pa-5",
+          "num": 5,
+          "title": "Apply clustering techniques",
+          "minutes": 4,
+          "url": "https://learn.microsoft.com/en-us/training/modules/perform-analytics-power-bi/5-apply-clustering-techniques"
+        },
+        {
+          "id": "u-pa-6",
+          "num": 6,
+          "title": "Conduct time series analysis",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/perform-analytics-power-bi/6-conduct-time-series-analysis"
+        },
+        {
+          "id": "u-pa-7",
+          "num": 7,
+          "title": "Use the Analyze feature",
+          "minutes": 2,
+          "url": "https://learn.microsoft.com/en-us/training/modules/perform-analytics-power-bi/7-use-analyze-feature"
+        },
+        {
+          "id": "u-pa-8",
+          "num": 8,
+          "title": "Create what-if parameters",
+          "minutes": 6,
+          "url": "https://learn.microsoft.com/en-us/training/modules/perform-analytics-power-bi/8-create-what-if-parameters"
+        },
+        {
+          "id": "u-pa-9",
+          "num": 9,
+          "title": "Use specialized visuals",
+          "minutes": 5,
+          "url": "https://learn.microsoft.com/en-us/training/modules/perform-analytics-power-bi/9-use-specialized-visuals"
+        },
+        {
+          "id": "u-pa-10",
+          "num": 10,
+          "title": "Exercise - Perform analytics in Power BI",
+          "minutes": 20,
+          "url": "https://learn.microsoft.com/en-us/training/modules/perform-analytics-power-bi/10-exercise-perform-analytics-power-bi"
+        },
+        {
+          "id": "u-pa-11",
+          "num": 11,
+          "title": "Check your knowledge",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/perform-analytics-power-bi/11-knowledge-check"
+        },
+        {
+          "id": "u-pa-12",
+          "num": 12,
+          "title": "Summary",
+          "minutes": 2,
+          "url": "https://learn.microsoft.com/en-us/training/modules/perform-analytics-power-bi/12-summary"
+        }
+      ]
+    },
+    "mod-manage-workspaces": {
+      "id": "mod-manage-workspaces",
+      "title": "Manage workspaces in Power BI service",
+      "durationText": "20 min",
+      "minutes": 20,
+      "xp": 600,
+      "isShared": false,
+      "url": "https://learn.microsoft.com/en-us/training/modules/manage-workspaces-power-bi-service/",
+      "units": [
+        {
+          "id": "u-mw-1",
+          "num": 1,
+          "title": "Introduction",
+          "minutes": 2,
+          "url": "https://learn.microsoft.com/en-us/training/modules/manage-workspaces-power-bi-service/1-introduction"
+        },
+        {
+          "id": "u-mw-2",
+          "num": 2,
+          "title": "Understand Power BI service",
+          "minutes": 6,
+          "url": "https://learn.microsoft.com/en-us/training/modules/manage-workspaces-power-bi-service/2-understand-power-bi-service"
+        },
+        {
+          "id": "u-mw-3",
+          "num": 3,
+          "title": "Understand workspaces",
+          "minutes": 4,
+          "url": "https://learn.microsoft.com/en-us/training/modules/manage-workspaces-power-bi-service/3-understand-workspaces"
+        },
+        {
+          "id": "u-mw-4",
+          "num": 4,
+          "title": "Publish to Power BI service",
+          "minutes": 4,
+          "url": "https://learn.microsoft.com/en-us/training/modules/manage-workspaces-power-bi-service/4-publish-power-bi-service"
+        },
+        {
+          "id": "u-mw-5",
+          "num": 5,
+          "title": "Check your knowledge",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/manage-workspaces-power-bi-service/5-knowledge-check"
+        },
+        {
+          "id": "u-mw-6",
+          "num": 6,
+          "title": "Summary",
+          "minutes": 1,
+          "url": "https://learn.microsoft.com/en-us/training/modules/manage-workspaces-power-bi-service/6-summary"
+        }
+      ]
+    },
+    "mod-manage-semantic": {
+      "id": "mod-manage-semantic",
+      "title": "Manage semantic models in Power BI",
+      "durationText": "36 min",
+      "minutes": 36,
+      "xp": 1000,
+      "isShared": false,
+      "url": "https://learn.microsoft.com/en-us/training/modules/manage-datasets-power-bi/",
+      "units": [
+        {
+          "id": "u-ms-1",
+          "num": 1,
+          "title": "Introduction",
+          "minutes": 2,
+          "url": "https://learn.microsoft.com/en-us/training/modules/manage-datasets-power-bi/1-introduction"
+        },
+        {
+          "id": "u-ms-2",
+          "num": 2,
+          "title": "Use a Power BI gateway to connect to on-premises data sources",
+          "minutes": 4,
+          "url": "https://learn.microsoft.com/en-us/training/modules/manage-datasets-power-bi/2-gateway-connect-premises-data-sources"
+        },
+        {
+          "id": "u-ms-3",
+          "num": 3,
+          "title": "Configure a semantic model scheduled refresh",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/manage-datasets-power-bi/3-configure-dataset-scheduled-refresh"
+        },
+        {
+          "id": "u-ms-4",
+          "num": 4,
+          "title": "Configure incremental refresh settings",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/manage-datasets-power-bi/4-configure-incremental-refresh-settings"
+        },
+        {
+          "id": "u-ms-5",
+          "num": 5,
+          "title": "Manage and promote semantic models",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/manage-datasets-power-bi/5-manage-promote-datasets"
+        },
+        {
+          "id": "u-ms-6",
+          "num": 6,
+          "title": "Troubleshoot service connectivity",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/manage-datasets-power-bi/6-troubleshoot-service-connectivity"
+        },
+        {
+          "id": "u-ms-7",
+          "num": 7,
+          "title": "Boost performance with query caching",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/manage-datasets-power-bi/7-boost-performance-query-caching"
+        },
+        {
+          "id": "u-ms-8",
+          "num": 8,
+          "title": "Exercise - Configure a semantic model scheduled refresh",
+          "minutes": 10,
+          "url": "https://learn.microsoft.com/en-us/training/modules/manage-datasets-power-bi/8-exercise-configure-dataset-scheduled-refresh"
+        },
+        {
+          "id": "u-ms-9",
+          "num": 9,
+          "title": "Check your knowledge",
+          "minutes": 4,
+          "url": "https://learn.microsoft.com/en-us/training/modules/manage-datasets-power-bi/9-knowledge-check"
+        },
+        {
+          "id": "u-ms-10",
+          "num": 10,
+          "title": "Summary",
+          "minutes": 1,
+          "url": "https://learn.microsoft.com/en-us/training/modules/manage-datasets-power-bi/10-summary"
+        }
+      ]
+    },
+    "mod-distribution": {
+      "id": "mod-distribution",
+      "title": "Choose a content distribution method",
+      "durationText": "31 min",
+      "minutes": 31,
+      "xp": 800,
+      "isShared": false,
+      "url": "https://learn.microsoft.com/en-us/training/modules/choose-content-distribution-method/",
+      "units": [
+        {
+          "id": "u-cdm-1",
+          "num": 1,
+          "title": "Introduction",
+          "minutes": 2,
+          "url": "https://learn.microsoft.com/en-us/training/modules/choose-content-distribution-method/1-introduction"
+        },
+        {
+          "id": "u-cdm-2",
+          "num": 2,
+          "title": "Understand sharing models",
+          "minutes": 6,
+          "url": "https://learn.microsoft.com/en-us/training/modules/choose-content-distribution-method/2-understand-sharing-models"
+        },
+        {
+          "id": "u-cdm-3",
+          "num": 3,
+          "title": "Create a Power BI app",
+          "minutes": 5,
+          "url": "https://learn.microsoft.com/en-us/training/modules/choose-content-distribution-method/3-create-power-bi-app"
+        },
+        {
+          "id": "u-cdm-4",
+          "num": 4,
+          "title": "Create and manage org apps",
+          "minutes": 6,
+          "url": "https://learn.microsoft.com/en-us/training/modules/choose-content-distribution-method/4-create-manage-org-apps"
+        },
+        {
+          "id": "u-cdm-5",
+          "num": 5,
+          "title": "Apply data governance principles",
+          "minutes": 4,
+          "url": "https://learn.microsoft.com/en-us/training/modules/choose-content-distribution-method/5-apply-data-governance-principles"
+        },
+        {
+          "id": "u-cdm-6",
+          "num": 6,
+          "title": "Track report or dashboard usage",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/choose-content-distribution-method/6-track-report-dashboard-usage"
+        },
+        {
+          "id": "u-cdm-7",
+          "num": 7,
+          "title": "Check your knowledge",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/modules/choose-content-distribution-method/7-knowledge-check"
+        },
+        {
+          "id": "u-cdm-8",
+          "num": 8,
+          "title": "Summary",
+          "minutes": 2,
+          "url": "https://learn.microsoft.com/en-us/training/modules/choose-content-distribution-method/8-summary"
+        }
+      ]
+    },
+    "mod-create-dashboards": {
+      "id": "mod-create-dashboards",
+      "title": "Create dashboards in Power BI",
+      "durationText": "40 min",
+      "minutes": 40,
+      "xp": 1100,
+      "isShared": false,
+      "url": "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/",
+      "units": [
+        {
+          "id": "u-db-1",
+          "num": 1,
+          "title": "Introduction",
+          "minutes": 2,
+          "url": "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/"
+        },
+        {
+          "id": "u-db-2",
+          "num": 2,
+          "title": "Configure data alerts",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/"
+        },
+        {
+          "id": "u-db-3",
+          "num": 3,
+          "title": "Explore data by asking questions (Q&A)",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/"
+        },
+        {
+          "id": "u-db-4",
+          "num": 4,
+          "title": "Review Quick insights",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/"
+        },
+        {
+          "id": "u-db-5",
+          "num": 5,
+          "title": "Add a dashboard theme",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/"
+        },
+        {
+          "id": "u-db-6",
+          "num": 6,
+          "title": "Pin a live report page to a dashboard",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/"
+        },
+        {
+          "id": "u-db-7",
+          "num": 7,
+          "title": "Configure a real-time dashboard",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/"
+        },
+        {
+          "id": "u-db-8",
+          "num": 8,
+          "title": "Set mobile view",
+          "minutes": 2,
+          "url": "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/"
+        },
+        {
+          "id": "u-db-9",
+          "num": 9,
+          "title": "Exercise - Create a Power BI dashboard",
+          "minutes": 14,
+          "url": "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/"
+        },
+        {
+          "id": "u-db-10",
+          "num": 10,
+          "title": "Check your knowledge",
+          "minutes": 3,
+          "url": "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/"
+        },
+        {
+          "id": "u-db-11",
+          "num": 11,
+          "title": "Summary",
+          "minutes": 1,
+          "url": "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/"
+        }
+      ]
+    },
+    "mod-secure-data": {
+      "id": "mod-secure-data",
+      "title": "Secure data access in Power BI",
+      "durationText": "47 min",
+      "minutes": 47,
+      "xp": 900,
+      "isShared": false,
+      "url": "https://learn.microsoft.com/en-us/training/modules/row-level-security-power-bi/",
+      "units": [
+        {
+          "id": "u-sd-1",
+          "num": 1,
+          "title": "Introduction",
+          "minutes": 2,
+          "url": "https://learn.microsoft.com/en-us/training/modules/row-level-security-power-bi/1-introduction"
+        },
+        {
+          "id": "u-sd-2",
+          "num": 2,
+          "title": "Configure row-level security with the static method",
+          "minutes": 6,
+          "url": "https://learn.microsoft.com/en-us/training/modules/row-level-security-power-bi/2-configure-row-level-security-static-method"
+        },
+        {
+          "id": "u-sd-3",
+          "num": 3,
+          "title": "Configure row-level security with the dynamic method",
+          "minutes": 6,
+          "url": "https://learn.microsoft.com/en-us/training/modules/row-level-security-power-bi/3-configure-row-level-security-dynamic-method"
+        },
+        {
+          "id": "u-sd-4",
+          "num": 4,
+          "title": "Use single sign-on (SSO) for DirectQuery sources",
+          "minutes": 4,
+          "url": "https://learn.microsoft.com/en-us/training/modules/row-level-security-power-bi/4-use-single-sign-on-directquery-sources"
+        },
+        {
+          "id": "u-sd-5",
+          "num": 5,
+          "title": "Restrict access to Power BI model objects",
+          "minutes": 4,
+          "url": "https://learn.microsoft.com/en-us/training/modules/row-level-security-power-bi/5-restrict-access-power-bi-model-objects"
+        },
+        {
+          "id": "u-sd-6",
+          "num": 6,
+          "title": "Exercise - Enforce row-level security in Power BI",
+          "minutes": 20,
+          "url": "https://learn.microsoft.com/en-us/training/modules/row-level-security-power-bi/6-exercise-enforce-row-level-security"
+        },
+        {
+          "id": "u-sd-7",
+          "num": 7,
+          "title": "Check your knowledge",
+          "minutes": 4,
+          "url": "https://learn.microsoft.com/en-us/training/modules/row-level-security-power-bi/7-knowledge-check"
+        },
+        {
+          "id": "u-sd-8",
+          "num": 8,
+          "title": "Summary",
+          "minutes": 1,
+          "url": "https://learn.microsoft.com/en-us/training/modules/row-level-security-power-bi/8-summary"
+        }
+      ]
+    }
+  },
+  "dp605Path": {
+    "id": "path-dp605",
+    "track": "dp605",
+    "badge": "Beginner Path • DP-605T00",
+    "title": "Prepare and visualize data with Microsoft Power BI",
+    "durationText": "8 hr 12 min",
+    "xp": 6900,
+    "url": "https://learn.microsoft.com/en-us/training/paths/prepare-visualize-data-power-bi/",
+    "moduleIds": [
+      "mod-get-started-pbi",
+      "mod-get-data",
+      "mod-clean-data",
+      "mod-configure-semantic",
+      "mod-design-reports",
+      "mod-copilot-pbi",
+      "mod-intro-fabric"
+    ]
+  },
+  "pl300Paths": [
+    {
+      "id": "path-pl300-1",
+      "track": "pl300",
+      "badge": "PL-300 Path 1",
+      "title": "Get started with Microsoft data analytics",
+      "durationText": "1 hr 28 min",
+      "url": "https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/",
+      "moduleIds": [
+        "mod-analytics-process",
+        "mod-get-started-pbi",
+        "mod-intro-fabric",
+        "mod-copilot-pbi"
+      ]
+    },
+    {
+      "id": "path-pl300-2",
+      "track": "pl300",
+      "badge": "PL-300 Path 2",
+      "title": "Prepare data for analysis with Power BI",
+      "durationText": "4 hr 33 min",
+      "url": "https://learn.microsoft.com/en-us/training/paths/prepare-data-power-bi/",
+      "moduleIds": [
+        "mod-get-data",
+        "mod-clean-data",
+        "mod-model-framework"
+      ]
+    },
+    {
+      "id": "path-pl300-3",
+      "track": "pl300",
+      "badge": "PL-300 Path 3",
+      "title": "Model data with Power BI",
+      "durationText": "5 hr 50 min",
+      "url": "https://learn.microsoft.com/en-us/training/paths/model-data-power-bi/",
+      "moduleIds": [
+        "mod-configure-semantic",
+        "mod-dax-write",
+        "mod-dax-create",
+        "mod-dax-filter",
+        "mod-dax-time",
+        "mod-visual-calcs"
+      ]
+    },
+    {
+      "id": "path-pl300-4",
+      "track": "pl300",
+      "badge": "PL-300 Path 4",
+      "title": "Design effective reports in Power BI",
+      "durationText": "5 hr 7 min",
+      "url": "https://learn.microsoft.com/en-us/training/paths/power-bi-effective/",
+      "moduleIds": [
+        "mod-scope-report",
+        "mod-design-reports",
+        "mod-enhance-ux",
+        "mod-perform-analytics"
+      ]
+    },
+    {
+      "id": "path-pl300-5",
+      "track": "pl300",
+      "badge": "PL-300 Path 5",
+      "title": "Manage and secure Power BI",
+      "durationText": "2 hr 54 min",
+      "url": "https://learn.microsoft.com/en-us/training/paths/manage-secure-power-bi/",
+      "moduleIds": [
+        "mod-manage-workspaces",
+        "mod-manage-semantic",
+        "mod-distribution",
+        "mod-create-dashboards",
+        "mod-secure-data"
+      ]
+    }
+  ]
+}
