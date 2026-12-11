@@ -18,7 +18,7 @@ const {
   closeDatabase
 } = require("./db");
 
-const HOST = process.env.HOST || "127.0.0.1";
+const HOST = process.env.HOST || "0.0.0.0";
 const PORT = Number(process.env.PORT || 3000);
 const SESSION_COOKIE = "pbi_session";
 const SESSION_MAX_AGE_SEC = 30 * 24 * 60 * 60; // 30 days
