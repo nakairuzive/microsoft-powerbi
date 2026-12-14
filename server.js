@@ -173,10 +173,11 @@ async function handleApiRequest(req, res, pathname) {
     const token = getSessionToken(req);
     const user = getUserBySessionToken(token);
     if (!user) {
-      sendJson(res, 200, { user: null });
+      sendJson(res, 200, { backend: "sqlite", user: null });
       return;
     }
     sendJson(res, 200, {
+      backend: "sqlite",
       user,
       progress: getUserProgress(user.id)
     });
@@ -240,7 +241,7 @@ async function handleApiRequest(req, res, pathname) {
       return;
     }
 
-    if (method === "PUT") {
+    if (method === "PUT" || method === "POST") {
       const body = await readJsonBody(req);
       const progress = saveUserProgress(user.id, body);
       sendJson(res, 200, { progress });

@@ -11,6 +11,9 @@ const CURRICULUM_PATH = path.join(__dirname, "curriculum-data.json");
 
 let db = null;
 let activeDbPath = null;
+let cachedAllPathIds = null;
+let cachedValidUnitIds = null;
+let stmts = null;
 
 function isLabUnit(title) {
   const lower = String(title || "").trim().toLowerCase();
@@ -171,6 +174,45 @@ function initDatabase(customPath = DEFAULT_DB_PATH) {
   db.exec(schemaSql);
 
   seedCurriculum();
+  cachedAllPathIds = null;
+  cachedValidUnitIds = null;
+  stmts = {
+    getCompletedUnits: db.prepare(
+      "SELECT unit_id FROM user_unit_progress WHERE user_id = ? ORDER BY completed_at ASC"
+    ),
+    getPrefs: db.prepare("SELECT * FROM user_preferences WHERE user_id = ?"),
+    insertProgressIgnore: db.prepare(
+      "INSERT OR IGNORE INTO user_unit_progress (user_id, unit_id, completed_at) VALUES (?, ?, ?)"
+    ),
+    deleteProgressUnit: db.prepare(
+      "DELETE FROM user_unit_progress WHERE user_id = ? AND unit_id = ?"
+    ),
+    deleteAllProgressForUser: db.prepare(
+      "DELETE FROM user_unit_progress WHERE user_id = ?"
+    ),
+    upsertPrefs: db.prepare(`
+      INSERT INTO user_preferences (user_id, active_tab, expanded_path_ids, expanded_module_keys, header_collapsed, updated_at)
+      VALUES (?, ?, ?, ?, ?, ?)
+      ON CONFLICT(user_id) DO UPDATE SET
+        active_tab = excluded.active_tab,
+        expanded_path_ids = excluded.expanded_path_ids,
+        expanded_module_keys = excluded.expanded_module_keys,
+        header_collapsed = excluded.header_collapsed,
+        updated_at = excluded.updated_at
+    `),
+    touchPrefsUpdatedAt: db.prepare(`
+      INSERT INTO user_preferences (user_id, updated_at)
+      VALUES (?, ?)
+      ON CONFLICT(user_id) DO UPDATE SET updated_at = excluded.updated_at
+    `),
+    getSessionUser: db.prepare(`
+      SELECT u.id, u.email, u.display_name, s.expires_at
+      FROM sessions s
+      JOIN users u ON u.id = s.user_id
+      WHERE s.token = ?
+    `),
+    deleteSession: db.prepare("DELETE FROM sessions WHERE token = ?")
+  };
   return db;
 }
 
@@ -183,20 +225,26 @@ function ensureDb() {
 
 function getAllPathIds() {
   ensureDb();
-  return db
-    .prepare("SELECT id FROM learning_paths ORDER BY sort_order ASC")
-    .all()
-    .map(row => row.id);
+  if (!cachedAllPathIds) {
+    cachedAllPathIds = db
+      .prepare("SELECT id FROM learning_paths ORDER BY sort_order ASC")
+      .all()
+      .map(row => row.id);
+  }
+  return [...cachedAllPathIds];
 }
 
 function getValidUnitIdsSet() {
   ensureDb();
-  return new Set(
-    db
-      .prepare("SELECT id FROM units")
-      .all()
-      .map(row => row.id)
-  );
+  if (!cachedValidUnitIds) {
+    cachedValidUnitIds = new Set(
+      db
+        .prepare("SELECT id FROM units")
+        .all()
+        .map(row => row.id)
+    );
+  }
+  return cachedValidUnitIds;
 }
 
 function getDatabaseStats() {
@@ -293,14 +341,11 @@ function getCurriculum() {
 function getUserProgress(userId) {
   ensureDb();
 
-  const completedUnitIds = db
-    .prepare("SELECT unit_id FROM user_unit_progress WHERE user_id = ? ORDER BY completed_at ASC")
+  const completedUnitIds = stmts.getCompletedUnits
     .all(userId)
     .map(row => row.unit_id);
 
-  const prefs = db
-    .prepare("SELECT * FROM user_preferences WHERE user_id = ?")
-    .get(userId);
+  const prefs = stmts.getPrefs.get(userId);
 
   const defaultPaths = getAllPathIds();
   let expandedPathIds = defaultPaths;
@@ -323,22 +368,26 @@ function getUserProgress(userId) {
     expandedPathIds,
     expandedModuleKeys,
     headerCollapsed: prefs ? Boolean(prefs.header_collapsed) : false,
-    updatedAt: prefs ? prefs.updated_at : new Date().toISOString()
+    updatedAt: prefs ? prefs.updated_at : null
   };
 }
 
 function mergeCompletedUnitsForUser(userId, unitIds) {
   if (!Array.isArray(unitIds) || unitIds.length === 0) return;
   const validUnits = getValidUnitIdsSet();
-  const insertStmt = db.prepare(`
-    INSERT OR IGNORE INTO user_unit_progress (user_id, unit_id)
-    VALUES (?, ?)
-  `);
+  const nowIso = new Date().toISOString();
+  let insertedAny = false;
   runInTransaction(() => {
     for (const unitId of unitIds) {
       if (typeof unitId === "string" && validUnits.has(unitId)) {
-        insertStmt.run(userId, unitId);
+        const res = stmts.insertProgressIgnore.run(userId, unitId, nowIso);
+        if (res && res.changes > 0) {
+          insertedAny = true;
+        }
       }
+    }
+    if (insertedAny) {
+      stmts.touchPrefsUpdatedAt.run(userId, nowIso);
     }
   });
 }
@@ -351,59 +400,55 @@ function saveUserProgress(userId, payload) {
     ? [...new Set(payload.completedUnitIds.filter(id => typeof id === "string" && validUnits.has(id)))]
     : null;
 
-  const current = getUserProgress(userId);
+  const prefs = stmts.getPrefs.get(userId);
+  const defaultPaths = getAllPathIds();
+  let currentExpandedPaths = defaultPaths;
+  let currentExpandedModules = [];
+  if (prefs) {
+    try {
+      const parsedPaths = JSON.parse(prefs.expanded_path_ids);
+      if (Array.isArray(parsedPaths)) currentExpandedPaths = parsedPaths;
+    } catch (_) {}
+    try {
+      const parsedMods = JSON.parse(prefs.expanded_module_keys);
+      if (Array.isArray(parsedMods)) currentExpandedModules = parsedMods;
+    } catch (_) {}
+  }
+
   const activeTab = ["combined", "dp605", "pl300"].includes(payload.activeTab)
     ? payload.activeTab
-    : current.activeTab;
+    : (prefs && ["combined", "dp605", "pl300"].includes(prefs.active_tab) ? prefs.active_tab : "combined");
   const expandedPathIds = Array.isArray(payload.expandedPathIds)
     ? payload.expandedPathIds.filter(id => typeof id === "string")
-    : current.expandedPathIds;
+    : currentExpandedPaths;
   const expandedModuleKeys = Array.isArray(payload.expandedModuleKeys)
     ? payload.expandedModuleKeys.filter(id => typeof id === "string")
-    : current.expandedModuleKeys;
+    : currentExpandedModules;
   const headerCollapsed = typeof payload.headerCollapsed === "boolean"
     ? (payload.headerCollapsed ? 1 : 0)
-    : (current.headerCollapsed ? 1 : 0);
+    : (prefs ? (prefs.header_collapsed ? 1 : 0) : 0);
 
   const nowIso = new Date().toISOString();
 
   runInTransaction(() => {
     if (nextCompleted !== null) {
-      const existingRows = db
-        .prepare("SELECT unit_id FROM user_unit_progress WHERE user_id = ?")
-        .all(userId);
+      const existingRows = stmts.getCompletedUnits.all(userId);
       const existingSet = new Set(existingRows.map(r => r.unit_id));
       const nextSet = new Set(nextCompleted);
 
-      const deleteStmt = db.prepare(
-        "DELETE FROM user_unit_progress WHERE user_id = ? AND unit_id = ?"
-      );
-      const insertStmt = db.prepare(
-        "INSERT OR IGNORE INTO user_unit_progress (user_id, unit_id, completed_at) VALUES (?, ?, ?)"
-      );
-
       for (const oldId of existingSet) {
         if (!nextSet.has(oldId)) {
-          deleteStmt.run(userId, oldId);
+          stmts.deleteProgressUnit.run(userId, oldId);
         }
       }
       for (const newId of nextSet) {
         if (!existingSet.has(newId)) {
-          insertStmt.run(userId, newId, nowIso);
+          stmts.insertProgressIgnore.run(userId, newId, nowIso);
         }
       }
     }
 
-    db.prepare(`
-      INSERT INTO user_preferences (user_id, active_tab, expanded_path_ids, expanded_module_keys, header_collapsed, updated_at)
-      VALUES (?, ?, ?, ?, ?, ?)
-      ON CONFLICT(user_id) DO UPDATE SET
-        active_tab = excluded.active_tab,
-        expanded_path_ids = excluded.expanded_path_ids,
-        expanded_module_keys = excluded.expanded_module_keys,
-        header_collapsed = excluded.header_collapsed,
-        updated_at = excluded.updated_at
-    `).run(
+    stmts.upsertPrefs.run(
       userId,
       activeTab,
       JSON.stringify(expandedPathIds),
@@ -413,19 +458,26 @@ function saveUserProgress(userId, payload) {
     );
   });
 
-  return getUserProgress(userId);
+  const finalCompletedUnitIds = nextCompleted !== null
+    ? nextCompleted
+    : stmts.getCompletedUnits.all(userId).map(row => row.unit_id);
+
+  return {
+    activeTab,
+    completedUnitIds: finalCompletedUnitIds,
+    expandedPathIds,
+    expandedModuleKeys,
+    headerCollapsed: Boolean(headerCollapsed),
+    updatedAt: nowIso
+  };
 }
 
 function resetUserProgress(userId) {
   ensureDb();
   const nowIso = new Date().toISOString();
   runInTransaction(() => {
-    db.prepare("DELETE FROM user_unit_progress WHERE user_id = ?").run(userId);
-    db.prepare(`
-      INSERT INTO user_preferences (user_id, updated_at)
-      VALUES (?, ?)
-      ON CONFLICT(user_id) DO UPDATE SET updated_at = excluded.updated_at
-    `).run(userId, nowIso);
+    stmts.deleteAllProgressForUser.run(userId);
+    stmts.touchPrefsUpdatedAt.run(userId, nowIso);
   });
   return getUserProgress(userId);
 }
@@ -530,18 +582,11 @@ function getUserBySessionToken(token) {
   if (!token || typeof token !== "string") return null;
 
   const nowIso = new Date().toISOString();
-  const row = db
-    .prepare(`
-      SELECT u.id, u.email, u.display_name, s.expires_at
-      FROM sessions s
-      JOIN users u ON u.id = s.user_id
-      WHERE s.token = ?
-    `)
-    .get(token);
+  const row = stmts.getSessionUser.get(token);
 
   if (!row) return null;
   if (row.expires_at <= nowIso) {
-    db.prepare("DELETE FROM sessions WHERE token = ?").run(token);
+    stmts.deleteSession.run(token);
     return null;
   }
 
@@ -555,7 +600,7 @@ function getUserBySessionToken(token) {
 function deleteSession(token) {
   ensureDb();
   if (!token || typeof token !== "string") return;
-  db.prepare("DELETE FROM sessions WHERE token = ?").run(token);
+  stmts.deleteSession.run(token);
 }
 
 function closeDatabase() {
@@ -563,6 +608,9 @@ function closeDatabase() {
     db.close();
     db = null;
     activeDbPath = null;
+    cachedAllPathIds = null;
+    cachedValidUnitIds = null;
+    stmts = null;
   }
 }
 

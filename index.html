@@ -499,22 +499,14 @@
   </footer>
 
   <!-- Email / Password Sign-In & Registration Modal -->
-  <div
-    id="email-auth-modal"
-    class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-pine-950/50 backdrop-blur-xs"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="email-auth-title"
-  >
+  <div id="email-auth-modal"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-pine-950/50 backdrop-blur-xs" role="dialog"
+    aria-modal="true" aria-labelledby="email-auth-title">
     <div class="bg-white border border-surface-border rounded-2xl max-w-md w-full p-6 shadow-2xl">
       <div class="flex items-center justify-between mb-3">
         <h2 id="email-auth-title" class="text-lg font-extrabold text-pine-950">Sign In to Your Account</h2>
-        <button
-          type="button"
-          id="email-auth-close-btn"
-          aria-label="Close modal"
-          class="p-1.5 rounded-lg text-[#767C7A] hover:text-pine-950 hover:bg-surface-pill"
-        >
+        <button type="button" id="email-auth-close-btn" aria-label="Close modal"
+          class="p-1.5 rounded-lg text-[#767C7A] hover:text-pine-950 hover:bg-surface-pill">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
           </svg>
@@ -522,118 +514,71 @@
       </div>
 
       <!-- Auth Mode Switcher -->
-      <div
-        class="grid grid-cols-2 gap-1 bg-surface-pill p-1 rounded-xl border border-surface-border mb-4"
-        role="tablist"
-        aria-label="Authentication mode"
-      >
-        <button
-          type="button"
-          id="auth-tab-signin"
-          role="tab"
-          aria-selected="true"
-          class="py-1.5 rounded-lg text-xs font-semibold bg-pine-800 text-white transition-colors"
-        >
+      <div class="grid grid-cols-2 gap-1 bg-surface-pill p-1 rounded-xl border border-surface-border mb-4"
+        role="tablist" aria-label="Authentication mode">
+        <button type="button" id="auth-tab-signin" role="tab" aria-selected="true"
+          class="py-1.5 rounded-lg text-xs font-semibold bg-pine-800 text-white transition-colors">
           Sign In
         </button>
-        <button
-          type="button"
-          id="auth-tab-register"
-          role="tab"
-          aria-selected="false"
-          class="py-1.5 rounded-lg text-xs font-semibold text-[#3B4440] hover:text-pine-950 hover:bg-white/80 transition-colors"
-        >
+        <button type="button" id="auth-tab-register" role="tab" aria-selected="false"
+          class="py-1.5 rounded-lg text-xs font-semibold text-[#3B4440] hover:text-pine-950 hover:bg-white/80 transition-colors">
           Create Account
         </button>
       </div>
 
       <!-- Mode Context Pill -->
-      <div
-        id="email-auth-mode-banner"
-        class="mb-4 px-3 py-2 rounded-lg bg-pine-50 border border-[#DCE6DF] text-xs text-[#2E3833] flex items-center justify-between gap-2"
-      >
-        <span id="email-auth-mode-text"><strong>Local Account:</strong> Saves per-user progress in this browser immediately.</span>
-        <button
-          type="button"
-          id="email-switch-to-cloud-btn"
-          class="shrink-0 font-semibold text-pine-800 hover:underline"
-        >
+      <div id="email-auth-mode-banner"
+        class="mb-4 px-3 py-2 rounded-lg bg-pine-50 border border-[#DCE6DF] text-xs text-[#2E3833] flex items-center justify-between gap-2">
+        <span id="email-auth-mode-text"><strong>Local Account:</strong> Saves per-user progress in this browser
+          immediately.</span>
+        <button type="button" id="email-switch-to-cloud-btn"
+          class="shrink-0 font-semibold text-pine-800 hover:underline">
           Cloud Setup
         </button>
       </div>
 
-      <div
-        id="email-auth-error"
-        class="hidden mb-3 p-2.5 rounded-lg bg-rosebtn-bg border border-rosebtn-border text-xs font-semibold text-rosebtn-text"
-      ></div>
+      <div id="email-auth-error"
+        class="hidden mb-3 p-2.5 rounded-lg bg-rosebtn-bg border border-rosebtn-border text-xs font-semibold text-rosebtn-text">
+      </div>
 
       <form id="email-auth-form" class="space-y-3">
         <div id="auth-name-group" class="hidden">
-          <label for="auth-name-input" class="block text-xs font-semibold text-pine-950 mb-1">Display Name (optional)</label>
-          <input
-            type="text"
-            id="auth-name-input"
-            autocomplete="name"
-            placeholder="e.g. Alex Rivera"
-            class="w-full rounded-lg border border-[#D8DEDB] px-3 py-2 text-sm text-pine-950 focus:border-pine-800"
-          />
+          <label for="auth-name-input" class="block text-xs font-semibold text-pine-950 mb-1">Display Name
+            (optional)</label>
+          <input type="text" id="auth-name-input" autocomplete="name" placeholder="e.g. Alex Rivera"
+            class="w-full rounded-lg border border-[#D8DEDB] px-3 py-2 text-sm text-pine-950 focus:border-pine-800" />
         </div>
         <div>
           <label for="auth-email-input" class="block text-xs font-semibold text-pine-950 mb-1">Email Address</label>
-          <input
-            type="email"
-            id="auth-email-input"
-            required
-            autocomplete="username"
-            placeholder="you@example.com"
-            class="w-full rounded-lg border border-[#D8DEDB] px-3 py-2 text-sm text-pine-950 focus:border-pine-800"
-          />
+          <input type="email" id="auth-email-input" required autocomplete="username" placeholder="you@example.com"
+            class="w-full rounded-lg border border-[#D8DEDB] px-3 py-2 text-sm text-pine-950 focus:border-pine-800" />
         </div>
         <div>
-          <label for="auth-password-input" class="block text-xs font-semibold text-pine-950 mb-1">Password (min 6 characters)</label>
+          <label for="auth-password-input" class="block text-xs font-semibold text-pine-950 mb-1">Password (min 6
+            characters)</label>
           <div class="relative">
-            <input
-              type="password"
-              id="auth-password-input"
-              required
-              minlength="6"
-              autocomplete="current-password"
+            <input type="password" id="auth-password-input" required minlength="6" autocomplete="current-password"
               placeholder="••••••••"
-              class="w-full rounded-lg border border-[#D8DEDB] px-3 py-2 pr-14 text-sm text-pine-950 focus:border-pine-800"
-            />
-            <button
-              type="button"
-              id="auth-toggle-password-btn"
-              class="absolute inset-y-0 right-0 px-3 text-xs font-semibold text-surface-muted hover:text-pine-950"
-            >
+              class="w-full rounded-lg border border-[#D8DEDB] px-3 py-2 pr-14 text-sm text-pine-950 focus:border-pine-800" />
+            <button type="button" id="auth-toggle-password-btn"
+              class="absolute inset-y-0 right-0 px-3 text-xs font-semibold text-surface-muted hover:text-pine-950">
               Show
             </button>
           </div>
         </div>
         <div id="auth-confirm-group" class="hidden">
-          <label for="auth-confirm-input" class="block text-xs font-semibold text-pine-950 mb-1">Confirm Password</label>
-          <input
-            type="password"
-            id="auth-confirm-input"
-            minlength="6"
-            autocomplete="new-password"
+          <label for="auth-confirm-input" class="block text-xs font-semibold text-pine-950 mb-1">Confirm
+            Password</label>
+          <input type="password" id="auth-confirm-input" minlength="6" autocomplete="new-password"
             placeholder="••••••••"
-            class="w-full rounded-lg border border-[#D8DEDB] px-3 py-2 text-sm text-pine-950 focus:border-pine-800"
-          />
+            class="w-full rounded-lg border border-[#D8DEDB] px-3 py-2 text-sm text-pine-950 focus:border-pine-800" />
         </div>
         <div class="flex items-center justify-between gap-2 pt-2">
-          <button
-            type="button"
-            id="email-mode-toggle-link"
-            class="text-xs font-semibold text-pine-800 hover:underline"
-          >
+          <button type="button" id="email-mode-toggle-link" class="text-xs font-semibold text-pine-800 hover:underline">
             Need an account? Create one
           </button>
-          <button
-            type="submit"
-            id="email-submit-btn"
-            class="px-4 py-2 rounded-lg text-xs font-semibold text-white bg-pine-800 hover:bg-pine-900 transition-colors"
-          >
+          <button type="submit" id="email-submit-btn"
+            class="px-4 py-2 rounded-lg text-xs font-semibold text-white bg-pine-800 hover:bg-pine-900 transition-colors">
             Sign In
           </button>
         </div>
@@ -642,83 +587,67 @@
   </div>
 
   <!-- Optional Firebase Cloud Sync Configuration Modal -->
-  <div
-    id="cloud-config-modal"
-    class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-pine-950/50 backdrop-blur-xs"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="cloud-config-title"
-  >
-    <div class="bg-white border border-surface-border rounded-2xl max-w-lg w-full p-6 shadow-2xl max-h-[90vh] overflow-y-auto">
+  <div id="cloud-config-modal"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-pine-950/50 backdrop-blur-xs" role="dialog"
+    aria-modal="true" aria-labelledby="cloud-config-title">
+    <div
+      class="bg-white border border-surface-border rounded-2xl max-w-lg w-full p-6 shadow-2xl max-h-[90vh] overflow-y-auto">
       <div class="flex items-center justify-between mb-3">
         <h2 id="cloud-config-title" class="text-lg font-extrabold text-pine-950">Firebase Cloud Sync Setup</h2>
-        <button
-          type="button"
-          id="cloud-config-close-btn"
-          aria-label="Close modal"
-          class="p-1.5 rounded-lg text-[#767C7A] hover:text-pine-950 hover:bg-surface-pill"
-        >
+        <button type="button" id="cloud-config-close-btn" aria-label="Close modal"
+          class="p-1.5 rounded-lg text-[#767C7A] hover:text-pine-950 hover:bg-surface-pill">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
           </svg>
         </button>
       </div>
 
-      <div
-        id="cloud-config-notice"
-        class="hidden mb-3 p-2.5 rounded-lg bg-pine-50 border border-[#DCE6DF] text-xs text-pine-900 font-medium"
-      ></div>
-      <div
-        id="cloud-config-error"
-        class="hidden mb-3 p-2.5 rounded-lg bg-rosebtn-bg border border-rosebtn-border text-xs font-semibold text-rosebtn-text"
-      ></div>
+      <div id="cloud-config-notice"
+        class="hidden mb-3 p-2.5 rounded-lg bg-pine-50 border border-[#DCE6DF] text-xs text-pine-900 font-medium"></div>
+      <div id="cloud-config-error"
+        class="hidden mb-3 p-2.5 rounded-lg bg-rosebtn-bg border border-rosebtn-border text-xs font-semibold text-rosebtn-text">
+      </div>
 
       <p class="text-xs text-surface-muted mb-3 leading-relaxed">
-        Connect your own free Firebase project to enable <strong class="text-pine-950">Google Sign-In</strong> and real-time <strong class="text-pine-950">cross-device cloud sync</strong>. You can also sign in immediately with SQLite (when running the local server) or local browser accounts.
+        Connect your own free Firebase project to enable <strong class="text-pine-950">Google Sign-In</strong> and
+        real-time <strong class="text-pine-950">cross-device cloud sync</strong>. You can also sign in immediately with
+        SQLite (when running the local server) or local browser accounts.
       </p>
 
       <div class="mb-3 p-3 rounded-xl bg-surface-page border border-surface-border text-xs text-[#2E3833] space-y-1">
         <p class="font-bold text-pine-950">Quick Setup Steps:</p>
         <ol class="list-decimal list-inside space-y-0.5 text-surface-muted">
-          <li>Create a project at <a href="https://console.firebase.google.com/" target="_blank" rel="noopener noreferrer" class="text-pine-800 font-semibold hover:underline">console.firebase.google.com ↗</a> and register a Web App.</li>
-          <li>Enable <strong class="text-pine-950">Authentication</strong> (Google &amp; Email/Password) and <strong class="text-pine-950">Cloud Firestore</strong>.</li>
-          <li>Paste your <code class="px-1 py-0.5 rounded bg-surface-pill text-pine-950">firebaseConfig</code> JSON or JS snippet below.</li>
+          <li>Create a project at <a href="https://console.firebase.google.com/" target="_blank"
+              rel="noopener noreferrer" class="text-pine-800 font-semibold hover:underline">console.firebase.google.com
+              ↗</a> and register a Web App.</li>
+          <li>Enable <strong class="text-pine-950">Authentication</strong> (Google &amp; Email/Password) and <strong
+              class="text-pine-950">Cloud Firestore</strong>.</li>
+          <li>Paste your <code class="px-1 py-0.5 rounded bg-surface-pill text-pine-950">firebaseConfig</code> JSON or
+            JS snippet below.</li>
         </ol>
       </div>
 
       <form id="cloud-config-form" class="space-y-3">
         <div>
-          <label for="firebase-config-input" class="block text-xs font-semibold text-pine-950 mb-1">Firebase Web Config (JSON or JS snippet)</label>
-          <textarea
-            id="firebase-config-input"
-            rows="6"
+          <label for="firebase-config-input" class="block text-xs font-semibold text-pine-950 mb-1">Firebase Web Config
+            (JSON or JS snippet)</label>
+          <textarea id="firebase-config-input" rows="6"
             placeholder='{&#10;  "apiKey": "AIza...",&#10;  "authDomain": "your-app.firebaseapp.com",&#10;  "projectId": "your-app",&#10;  "appId": "1:123456:web:abcdef"&#10;}'
-            class="w-full rounded-lg border border-[#D8DEDB] px-3 py-2 font-mono text-xs text-pine-950 focus:border-pine-800"
-          ></textarea>
+            class="w-full rounded-lg border border-[#D8DEDB] px-3 py-2 font-mono text-xs text-pine-950 focus:border-pine-800"></textarea>
         </div>
 
         <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
           <div class="flex items-center gap-2">
-            <button
-              type="button"
-              id="cloud-use-local-btn"
-              class="text-xs font-semibold text-pine-800 hover:underline"
-            >
+            <button type="button" id="cloud-use-local-btn" class="text-xs font-semibold text-pine-800 hover:underline">
               Use Email Account Instead
             </button>
-            <button
-              type="button"
-              id="cloud-disconnect-btn"
-              class="hidden px-3 py-1.5 rounded-lg text-xs font-semibold bg-rosebtn-bg hover:bg-rosebtn-hover text-rosebtn-text border border-rosebtn-border transition-colors"
-            >
+            <button type="button" id="cloud-disconnect-btn"
+              class="hidden px-3 py-1.5 rounded-lg text-xs font-semibold bg-rosebtn-bg hover:bg-rosebtn-hover text-rosebtn-text border border-rosebtn-border transition-colors">
               Disconnect Cloud
             </button>
           </div>
-          <button
-            type="submit"
-            id="cloud-connect-btn"
-            class="px-4 py-2 rounded-lg text-xs font-semibold text-white bg-pine-800 hover:bg-pine-900 transition-colors"
-          >
+          <button type="submit" id="cloud-connect-btn"
+            class="px-4 py-2 rounded-lg text-xs font-semibold text-white bg-pine-800 hover:bg-pine-900 transition-colors">
             Connect &amp; Save
           </button>
         </div>
@@ -727,42 +656,35 @@
   </div>
 
   <!-- Custom Reset Confirmation Modal (No browser alert/confirm) -->
-  <div
-    id="reset-modal"
-    class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-pine-950/50 backdrop-blur-xs"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="reset-modal-title"
-    aria-describedby="reset-modal-desc"
-  >
+  <div id="reset-modal"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-pine-950/50 backdrop-blur-xs" role="dialog"
+    aria-modal="true" aria-labelledby="reset-modal-title" aria-describedby="reset-modal-desc">
     <div class="bg-white border border-surface-border rounded-2xl max-w-md w-full p-6 shadow-2xl">
       <div class="flex items-start gap-3.5">
-        <div class="w-10 h-10 rounded-full bg-rosebtn-bg text-rosebtn-text border border-rosebtn-border flex items-center justify-center shrink-0">
+        <div
+          class="w-10 h-10 rounded-full bg-rosebtn-bg text-rosebtn-text border border-rosebtn-border flex items-center justify-center shrink-0">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z" />
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z" />
           </svg>
         </div>
         <div>
           <h2 id="reset-modal-title" class="text-lg font-extrabold text-pine-950">Reset All Curriculum Progress?</h2>
           <p id="reset-modal-desc" class="text-sm text-surface-muted mt-1.5 leading-relaxed">
-            This will uncheck all completed units in your active database / account storage across the Beginner <strong class="text-pine-950">DP-605T00</strong> track and the full <strong class="text-pine-950">PL-300</strong> track.
+            This will uncheck all completed units in your active database / account storage across the Beginner <strong
+              class="text-pine-950">DP-605T00</strong> track and the full <strong class="text-pine-950">PL-300</strong>
+            track.
           </p>
         </div>
       </div>
 
       <div class="flex items-center justify-end gap-2.5 mt-6">
-        <button
-          type="button"
-          id="cancel-reset-btn"
-          class="px-4 py-2 rounded-lg text-sm font-semibold text-pine-950 bg-white hover:bg-surface-pill border border-[#DCE1DE] transition-colors"
-        >
+        <button type="button" id="cancel-reset-btn"
+          class="px-4 py-2 rounded-lg text-sm font-semibold text-pine-950 bg-white hover:bg-surface-pill border border-[#DCE1DE] transition-colors">
           Cancel
         </button>
-        <button
-          type="button"
-          id="confirm-reset-btn"
-          class="px-4 py-2 rounded-lg text-sm font-semibold text-white bg-rosebtn-text hover:bg-[#8C1D38] transition-colors"
-        >
+        <button type="button" id="confirm-reset-btn"
+          class="px-4 py-2 rounded-lg text-sm font-semibold text-white bg-rosebtn-text hover:bg-[#8C1D38] transition-colors">
           Yes, Reset Everything
         </button>
       </div>
@@ -2498,6 +2420,7 @@
 
     // Backend & Auth State (SQLite API -> Optional Firebase Cloud -> Local Browser Accounts)
     let sqliteAvailable = false;
+    let sqliteStaticHost = false;
     let sqliteUser = null;  // { id, email, displayName } when authenticated via SQLite server
     let app = null;
     let auth = null;
@@ -2510,6 +2433,22 @@
     let isApplyingRemoteSnapshot = false;
     let lastSyncedTime = null;
     const appId = typeof __app_id !== "undefined" ? __app_id : "default-app-id";
+
+    // Serialized Sync Queue & Reconciliation State
+    let syncLocalRev = 0;
+    let syncConfirmedRev = 0;
+    let syncDirty = false;
+    let syncHasProgressChanges = false;
+    let syncLastAction = "update"; // 'update' | 'reset'
+    let syncSyncedUnitIds = [];
+    let syncLastServerUpdatedAt = null;
+    let syncDebounceTimer = null;
+    let syncRetryTimer = null;
+    let syncRetryAttempt = 0;
+    let syncInFlightPromise = null;
+    let syncQueuedAgain = false;
+    let syncSessionExpired = false;
+    let isSigningOut = false;
 
     // DOM Elements
     const curriculumRoot = document.getElementById("curriculum-root");
@@ -2578,48 +2517,71 @@
     // =========================================================================
 
     async function apiRequest(url, options = {}) {
-      const response = await fetch(url, {
-        credentials: "same-origin",
-        headers: {
-          "Content-Type": "application/json",
-          ...(options.headers || {})
-        },
-        ...options
-      });
-      const data = await response.json().catch(() => ({}));
-      if (!response.ok) {
-        const err = new Error(data.error || `Request failed (${response.status})`);
-        err.statusCode = response.status;
+      const { timeoutMs = 25000, ...fetchOptions } = options;
+      const controller = typeof AbortController !== "undefined" && timeoutMs > 0 ? new AbortController() : null;
+      const timerId = controller ? setTimeout(() => controller.abort(), timeoutMs) : null;
+      try {
+        const response = await fetch(url, {
+          credentials: "same-origin",
+          headers: {
+            "Content-Type": "application/json",
+            ...(fetchOptions.headers || {})
+          },
+          ...(controller && !fetchOptions.signal ? { signal: controller.signal } : {}),
+          ...fetchOptions
+        });
+        const data = await response.json().catch(() => ({}));
+        if (!response.ok) {
+          const err = new Error(data.error || `Request failed (${response.status})`);
+          err.statusCode = response.status;
+          throw err;
+        }
+        return data;
+      } catch (err) {
+        if (err && err.name === "AbortError") {
+          const timeoutErr = new Error("Sync request timed out. Changes are cached locally.");
+          timeoutErr.isTimeout = true;
+          throw timeoutErr;
+        }
         throw err;
+      } finally {
+        if (timerId) clearTimeout(timerId);
       }
-      return data;
     }
 
-    async function detectSqliteBackend() {
-      if (window.location.protocol === "file:") return false;
-      try {
-        const health = await apiRequest("/api/health", { method: "GET" });
-        if (health && health.ok && health.backend === "sqlite") {
-          sqliteAvailable = true;
-          // Hydrate curriculum catalog from SQLite so UI and DB stay in lockstep
-          try {
-            const dbCurriculum = await apiRequest("/api/curriculum", { method: "GET" });
-            if (dbCurriculum && dbCurriculum.modules && dbCurriculum.dp605Path && Array.isArray(dbCurriculum.pl300Paths)) {
-              MODULES_CATALOG = dbCurriculum.modules;
-              DP605_PATH = dbCurriculum.dp605Path;
-              PL300_PATHS = dbCurriculum.pl300Paths;
-              ALL_PATHS = [DP605_PATH, ...PL300_PATHS];
-            }
-          } catch (_) {
-            // Keep bundled catalog if curriculum hydration fails
+    function hydrateCurriculumInBackground() {
+      if (window.location.protocol === "file:") return;
+      apiRequest("/api/curriculum", { method: "GET", timeoutMs: 15000 })
+        .then(dbCurriculum => {
+          if (dbCurriculum && dbCurriculum.modules && dbCurriculum.dp605Path && Array.isArray(dbCurriculum.pl300Paths)) {
+            MODULES_CATALOG = dbCurriculum.modules;
+            DP605_PATH = dbCurriculum.dp605Path;
+            PL300_PATHS = dbCurriculum.pl300Paths;
+            ALL_PATHS = [DP605_PATH, ...PL300_PATHS];
+            render();
           }
-          return true;
+        })
+        .catch(() => {
+          // Bundled catalog is already active
+        });
+    }
+
+    async function probeSqliteSession(timeoutMs = 30000) {
+      if (window.location.protocol === "file:" || sqliteStaticHost) return null;
+      try {
+        const me = await apiRequest("/api/auth/me", { method: "GET", timeoutMs });
+        if (me && (me.backend === "sqlite" || Object.prototype.hasOwnProperty.call(me, "user"))) {
+          sqliteAvailable = true;
+          return me;
         }
-      } catch (_) {
-        // Standalone static mode without server.js
+        sqliteStaticHost = true;
+      } catch (err) {
+        if (err && err.statusCode === 404) {
+          sqliteStaticHost = true;
+        }
       }
       sqliteAvailable = false;
-      return false;
+      return null;
     }
 
     // =========================================================================
@@ -2670,7 +2632,7 @@
       }
       words[words.length] = (asciiBitLength / maxWord) | 0;
       words[words.length] = asciiBitLength;
-      for (let j = 0; j < words.length; ) {
+      for (let j = 0; j < words.length;) {
         const w = words.slice(j, (j += 16));
         const oldHash = hash.slice(0);
         for (let i = 0; i < 64; i++) {
@@ -2685,10 +2647,10 @@
               i < 16
                 ? w[i]
                 : (w[i - 16] +
-                    (rightRotate(w15, 7) ^ rightRotate(w15, 18) ^ (w15 >>> 3)) +
-                    w[i - 7] +
-                    (rightRotate(w2, 17) ^ rightRotate(w2, 19) ^ (w2 >>> 10))) |
-                  0);
+                  (rightRotate(w15, 7) ^ rightRotate(w15, 18) ^ (w15 >>> 3)) +
+                  w[i - 7] +
+                  (rightRotate(w2, 17) ^ rightRotate(w2, 19) ^ (w2 >>> 10))) |
+                0);
           const temp2 =
             (rightRotate(a, 2) ^ rightRotate(a, 13) ^ rightRotate(a, 22)) +
             ((a & hash[1]) ^ (a & hash[2]) ^ (hash[1] & hash[2]));
@@ -2774,14 +2736,55 @@
       }
     }
 
-    function getActiveStorageKey() {
-      if (sqliteUser && sqliteUser.email) {
-        return `powerbi_progress_sqlite_${normalizeEmail(sqliteUser.email)}`;
+    function getStorageKeyForAccount(kind, id) {
+      if (kind === "firebase" && id) {
+        return `powerbi_progress_firebase_${id}`;
       }
-      if (localUser && localUser.email) {
-        return `powerbi_progress_user_${normalizeEmail(localUser.email)}`;
+      if (kind === "sqlite" && id) {
+        return `powerbi_progress_sqlite_${normalizeEmail(id)}`;
+      }
+      if (kind === "local" && id) {
+        return `powerbi_progress_user_${normalizeEmail(id)}`;
       }
       return STORAGE_KEY;
+    }
+
+    function getActiveStorageKey() {
+      if (currentUser && currentUser.uid) {
+        return getStorageKeyForAccount("firebase", currentUser.uid);
+      }
+      if (sqliteUser && sqliteUser.email) {
+        return getStorageKeyForAccount("sqlite", sqliteUser.email);
+      }
+      if (localUser && localUser.email) {
+        return getStorageKeyForAccount("local", localUser.email);
+      }
+      return STORAGE_KEY;
+    }
+
+    function hasRemoteBackend() {
+      return Boolean((db && currentUser && fbSdk) || (sqliteAvailable && sqliteUser));
+    }
+
+    function resetSyncTracking() {
+      if (syncDebounceTimer) {
+        clearTimeout(syncDebounceTimer);
+        syncDebounceTimer = null;
+      }
+      if (syncRetryTimer) {
+        clearTimeout(syncRetryTimer);
+        syncRetryTimer = null;
+      }
+      syncLocalRev = 0;
+      syncConfirmedRev = 0;
+      syncDirty = false;
+      syncHasProgressChanges = false;
+      syncLastAction = "update";
+      syncSyncedUnitIds = [];
+      syncLastServerUpdatedAt = null;
+      syncRetryAttempt = 0;
+      syncQueuedAgain = false;
+      syncSessionExpired = false;
     }
 
     function formatAuthError(err) {
@@ -2867,7 +2870,7 @@
           if (parsed && parsed.apiKey) {
             return { config: parsed, source: "env" };
           }
-        } catch (_) {}
+        } catch (_) { }
       }
       if (INLINE_FIREBASE_CONFIG && INLINE_FIREBASE_CONFIG.apiKey && INLINE_FIREBASE_CONFIG.projectId) {
         return { config: INLINE_FIREBASE_CONFIG, source: "inline" };
@@ -2875,6 +2878,31 @@
       const stored = getStoredFirebaseConfig();
       if (stored) {
         return { config: stored, source: "stored" };
+      }
+      return { config: null, source: null };
+    }
+
+    async function fetchFirebaseHostingConfig() {
+      if (window.location.protocol === "file:") return { config: null, source: null };
+      try {
+        const controller = typeof AbortController !== "undefined" ? new AbortController() : null;
+        const timerId = controller ? setTimeout(() => controller.abort(), 5000) : null;
+        try {
+          const res = await fetch("/__/firebase/init.json", {
+            method: "GET",
+            cache: "no-cache",
+            ...(controller ? { signal: controller.signal } : {})
+          });
+          if (!res.ok) return { config: null, source: null };
+          const parsed = await res.json();
+          if (parsed && parsed.apiKey && parsed.projectId) {
+            return { config: parsed, source: "hosting" };
+          }
+        } finally {
+          if (timerId) clearTimeout(timerId);
+        }
+      } catch (_) {
+        // Not hosted on Firebase Hosting
       }
       return { config: null, source: null };
     }
@@ -3034,10 +3062,18 @@
           : sqliteUser.email;
         userDisplayLabel.textContent = label;
         googleSignInBtn.classList.add("hidden");
-        emailAuthOpenBtn.classList.add("hidden");
+        emailAuthOpenBtn.classList.toggle("hidden", !syncSessionExpired);
         signOutBtn.classList.remove("hidden");
-        setCloudStatus("sqlite-synced", "SQLite Synced");
-        footerStorageNote.textContent = `Connected to SQLite database (data/powerbi_tracker.db) as ${sqliteUser.email}.`;
+        if (syncSessionExpired) {
+          setCloudStatus("error", "Session Expired — Sign In to Sync");
+          footerStorageNote.textContent = `SQLite session expired. Your changes are cached locally — sign in again as ${sqliteUser.email} to sync.`;
+        } else if (syncDirty || syncInFlightPromise || syncDebounceTimer) {
+          setCloudStatus("syncing", "Saving to SQLite...");
+          footerStorageNote.textContent = `Connected to SQLite database (data/powerbi_tracker.db) as ${sqliteUser.email}.`;
+        } else {
+          setCloudStatus("sqlite-synced", "SQLite Synced");
+          footerStorageNote.textContent = `Connected to SQLite database (data/powerbi_tracker.db) as ${sqliteUser.email}.`;
+        }
         return;
       }
 
@@ -3120,11 +3156,34 @@
     function loadLocalState() {
       const parsed = readStateFromStorageKey(getActiveStorageKey());
       applyParsedState(parsed, true);
+      if (parsed && parsed._syncMeta && typeof parsed._syncMeta === "object") {
+        syncDirty = Boolean(parsed._syncMeta.dirty);
+        syncLastAction = parsed._syncMeta.lastAction === "reset" ? "reset" : "update";
+        syncSyncedUnitIds = Array.isArray(parsed._syncMeta.syncedUnitIds) ? [...parsed._syncMeta.syncedUnitIds] : [];
+        syncLastServerUpdatedAt = typeof parsed._syncMeta.lastServerUpdatedAt === "string"
+          ? parsed._syncMeta.lastServerUpdatedAt
+          : null;
+      }
     }
 
-    function saveLocalState() {
+    function saveLocalState(metaOverrides = null) {
       try {
-        localStorage.setItem(getActiveStorageKey(), JSON.stringify(state));
+        const payload = {
+          activeTab: state.activeTab,
+          completedUnitIds: state.completedUnitIds,
+          expandedPathIds: state.expandedPathIds,
+          expandedModuleKeys: state.expandedModuleKeys,
+          headerCollapsed: state.headerCollapsed,
+          _syncMeta: {
+            dirty: syncDirty,
+            lastAction: syncLastAction,
+            syncedUnitIds: syncSyncedUnitIds,
+            lastServerUpdatedAt: syncLastServerUpdatedAt,
+            updatedAt: new Date().toISOString(),
+            ...(metaOverrides || {})
+          }
+        };
+        localStorage.setItem(getActiveStorageKey(), JSON.stringify(payload));
         if (!currentUser && !sqliteUser) {
           lastSyncedTime = new Date();
           lastSyncedLabel.textContent = `Saved locally ${lastSyncedTime.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" })}`;
@@ -3134,32 +3193,188 @@
       }
     }
 
-    // Save State to Active Backend (Firebase -> SQLite -> LocalStorage)
-    async function saveState(forcePush = false) {
-      saveLocalState();
+    function clearGuestCompletedProgress() {
+      try {
+        const guest = readStateFromStorageKey(STORAGE_KEY);
+        if (guest && Array.isArray(guest.completedUnitIds) && guest.completedUnitIds.length > 0) {
+          guest.completedUnitIds = [];
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(guest));
+        }
+      } catch (err) {
+        console.warn("Unable to clear merged guest progress:", err);
+      }
+    }
 
-      if (isApplyingRemoteSnapshot && !forcePush) return;
+    function parseIsoMs(iso) {
+      if (!iso || typeof iso !== "string") return NaN;
+      const ms = Date.parse(iso);
+      return Number.isFinite(ms) ? ms : NaN;
+    }
+
+    /**
+     * Reconcile remote account state with this account's local cache and any guest progress.
+     * Preserves unsynced local edits (via 3-way merge) and recovers from server DB rollbacks
+     * (e.g., ephemeral hosting restarts) without resurrecting intentional remote deletions.
+     */
+    function reconcileRemoteWithLocalCache(remoteProgress, cachedEntry, guestCompleted = []) {
+      const serverUnits = Array.isArray(remoteProgress && remoteProgress.completedUnitIds)
+        ? [...new Set(remoteProgress.completedUnitIds)]
+        : [];
+      const serverUpdatedAt = remoteProgress && typeof remoteProgress.updatedAt === "string"
+        ? remoteProgress.updatedAt
+        : null;
+      const guestUnits = Array.isArray(guestCompleted) ? [...new Set(guestCompleted)] : [];
+      const meta = cachedEntry && cachedEntry._syncMeta && typeof cachedEntry._syncMeta === "object"
+        ? cachedEntry._syncMeta
+        : null;
+      const cachedUnits = cachedEntry && Array.isArray(cachedEntry.completedUnitIds)
+        ? [...new Set(cachedEntry.completedUnitIds)]
+        : null;
+
+      const serverMs = parseIsoMs(serverUpdatedAt);
+      const lastKnownServerMs = parseIsoMs(meta && meta.lastServerUpdatedAt);
+      const serverRolledBack = Number.isFinite(lastKnownServerMs) &&
+        (!Number.isFinite(serverMs) || serverMs < lastKnownServerMs);
+
+      // Case 1: Unsynced local edits exist for this account
+      if (meta && meta.dirty === true && cachedUnits !== null) {
+        if (meta.lastAction === "reset" && cachedUnits.length === 0) {
+          const finalUnits = [...guestUnits];
+          return {
+            resolvedState: {
+              ...(remoteProgress || {}),
+              ...(cachedEntry || {}),
+              completedUnitIds: finalUnits
+            },
+            needsPush: true,
+            pendingAction: finalUnits.length === 0 ? "reset" : "update",
+            syncedUnitIds: serverUnits,
+            serverUpdatedAt
+          };
+        }
+
+        let mergedUnits;
+        if (serverRolledBack) {
+          mergedUnits = [...new Set([...cachedUnits, ...guestUnits])];
+        } else {
+          const baseSet = new Set(Array.isArray(meta.syncedUnitIds) ? meta.syncedUnitIds : []);
+          const localSet = new Set(cachedUnits);
+          const addedLocally = [...localSet].filter(id => !baseSet.has(id));
+          const removedLocally = new Set([...baseSet].filter(id => !localSet.has(id)));
+          const mergedSet = new Set(serverUnits);
+          removedLocally.forEach(id => mergedSet.delete(id));
+          addedLocally.forEach(id => mergedSet.add(id));
+          guestUnits.forEach(id => mergedSet.add(id));
+          mergedUnits = [...mergedSet];
+        }
+
+        return {
+          resolvedState: {
+            ...(remoteProgress || {}),
+            ...(cachedEntry || {}),
+            completedUnitIds: mergedUnits
+          },
+          needsPush: true,
+          pendingAction: "update",
+          syncedUnitIds: serverUnits,
+          serverUpdatedAt
+        };
+      }
+
+      // Case 2: Server DB rolled back to an older snapshot than what this browser last synced
+      if (meta && serverRolledBack && cachedUnits !== null) {
+        const recoveredUnits = [...new Set([...cachedUnits, ...guestUnits])];
+        return {
+          resolvedState: {
+            ...(remoteProgress || {}),
+            ...(cachedEntry || {}),
+            completedUnitIds: recoveredUnits
+          },
+          needsPush: true,
+          pendingAction: recoveredUnits.length === 0 ? "reset" : "update",
+          syncedUnitIds: serverUnits,
+          serverUpdatedAt: meta.lastServerUpdatedAt || serverUpdatedAt
+        };
+      }
+
+      // Case 3: Normal synced server state (+ any new guest units)
+      const serverSet = new Set(serverUnits);
+      const mergedUnits = [...new Set([...serverUnits, ...guestUnits])];
+      const hasGuestAdditions = mergedUnits.length > serverSet.size;
+      return {
+        resolvedState: {
+          ...(remoteProgress || {}),
+          completedUnitIds: mergedUnits
+        },
+        needsPush: hasGuestAdditions,
+        pendingAction: "update",
+        syncedUnitIds: serverUnits,
+        serverUpdatedAt
+      };
+    }
+
+    function scheduleSyncRetry() {
+      if (syncRetryTimer || !hasRemoteBackend() || syncSessionExpired || isSigningOut) return;
+      if (syncRetryAttempt >= 4) return;
+      const delayMs = Math.min(12000, 1500 * Math.pow(2, syncRetryAttempt));
+      syncRetryAttempt += 1;
+      syncRetryTimer = setTimeout(() => {
+        syncRetryTimer = null;
+        if (syncDirty && hasRemoteBackend() && !syncSessionExpired && !isSigningOut) {
+          runSyncLoop();
+        }
+      }, delayMs);
+    }
+
+    async function executeSingleRemoteSync() {
+      const targetRev = syncLocalRev;
+      const sendProgress = syncHasProgressChanges || syncLastAction === "reset";
+      const action = syncLastAction;
+      const snapshot = {
+        activeTab: state.activeTab,
+        completedUnitIds: [...state.completedUnitIds],
+        expandedPathIds: [...state.expandedPathIds],
+        expandedModuleKeys: [...state.expandedModuleKeys],
+        headerCollapsed: state.headerCollapsed
+      };
 
       // 1. Firebase Cloud Sync
       if (db && currentUser && fbSdk) {
         try {
           setCloudStatus("syncing", "Syncing...");
           const docRef = getUserProgressDocRef(currentUser.uid);
-          await fbSdk.setDoc(
-            docRef,
-            {
-              activeTab: state.activeTab,
-              completedUnitIds: state.completedUnitIds,
-              expandedPathIds: state.expandedPathIds,
-              expandedModuleKeys: state.expandedModuleKeys,
-              updatedAt: fbSdk.serverTimestamp()
-            },
-            { merge: true }
-          );
-          setCloudStatus("synced", "Cloud Synced");
+          const docPayload = {
+            activeTab: snapshot.activeTab,
+            expandedPathIds: snapshot.expandedPathIds,
+            expandedModuleKeys: snapshot.expandedModuleKeys,
+            headerCollapsed: snapshot.headerCollapsed,
+            updatedAt: fbSdk.serverTimestamp()
+          };
+          if (sendProgress) {
+            docPayload.completedUnitIds = snapshot.completedUnitIds;
+          }
+          await fbSdk.setDoc(docRef, docPayload, { merge: true });
+          syncRetryAttempt = 0;
+          syncConfirmedRev = Math.max(syncConfirmedRev, targetRev);
+          if (sendProgress) {
+            syncSyncedUnitIds = [...snapshot.completedUnitIds];
+          }
+          syncLastServerUpdatedAt = new Date().toISOString();
+          if (syncLocalRev === targetRev) {
+            syncDirty = false;
+            syncHasProgressChanges = false;
+            syncLastAction = "update";
+            setCloudStatus("synced", "Cloud Synced");
+          } else {
+            syncQueuedAgain = true;
+          }
+          saveLocalState();
         } catch (err) {
           console.error("Firestore sync error:", err);
+          syncDirty = true;
+          saveLocalState();
           setCloudStatus("error", "Sync Error (Saved Locally)");
+          scheduleSyncRetry();
         }
         return;
       }
@@ -3168,25 +3383,188 @@
       if (sqliteAvailable && sqliteUser) {
         try {
           setCloudStatus("syncing", "Saving to SQLite...");
-          await apiRequest("/api/progress", {
-            method: "PUT",
-            body: JSON.stringify({
-              activeTab: state.activeTab,
-              completedUnitIds: state.completedUnitIds,
-              expandedPathIds: state.expandedPathIds,
-              expandedModuleKeys: state.expandedModuleKeys,
-              headerCollapsed: state.headerCollapsed
-            })
-          });
-          setCloudStatus("sqlite-synced", "SQLite Synced");
+          let res;
+          if (action === "reset" && snapshot.completedUnitIds.length === 0) {
+            res = await apiRequest("/api/progress", { method: "DELETE" });
+          } else {
+            const body = {
+              activeTab: snapshot.activeTab,
+              expandedPathIds: snapshot.expandedPathIds,
+              expandedModuleKeys: snapshot.expandedModuleKeys,
+              headerCollapsed: snapshot.headerCollapsed
+            };
+            if (sendProgress) {
+              body.completedUnitIds = snapshot.completedUnitIds;
+            }
+            res = await apiRequest("/api/progress", {
+              method: "PUT",
+              body: JSON.stringify(body)
+            });
+          }
+
+          syncRetryAttempt = 0;
+          syncSessionExpired = false;
+          syncConfirmedRev = Math.max(syncConfirmedRev, targetRev);
+          if (sendProgress) {
+            syncSyncedUnitIds = [...snapshot.completedUnitIds];
+          }
+          if (res && res.progress && typeof res.progress.updatedAt === "string") {
+            syncLastServerUpdatedAt = res.progress.updatedAt;
+          }
+          if (syncLocalRev === targetRev) {
+            syncDirty = false;
+            syncHasProgressChanges = false;
+            syncLastAction = "update";
+            setCloudStatus("sqlite-synced", "SQLite Synced");
+          } else {
+            syncQueuedAgain = true;
+          }
+          saveLocalState();
         } catch (err) {
           console.error("SQLite save error:", err);
-          setCloudStatus("error", "SQLite Save Error (Cached Locally)");
+          syncDirty = true;
+          if (err && err.statusCode === 401) {
+            syncSessionExpired = true;
+            saveLocalState();
+            updateAuthUI();
+          } else {
+            saveLocalState();
+            setCloudStatus("error", navigator.onLine === false ? "Offline (Saved Locally)" : "Sync Retrying (Saved Locally)");
+            scheduleSyncRetry();
+          }
         }
+      }
+    }
+
+    async function runSyncLoop() {
+      if (!hasRemoteBackend() || syncSessionExpired) return;
+      if (syncInFlightPromise) {
+        syncQueuedAgain = true;
+        return syncInFlightPromise;
+      }
+      syncInFlightPromise = (async () => {
+        do {
+          syncQueuedAgain = false;
+          await executeSingleRemoteSync();
+        } while (syncQueuedAgain && hasRemoteBackend() && !syncSessionExpired);
+      })().finally(() => {
+        syncInFlightPromise = null;
+      });
+      return syncInFlightPromise;
+    }
+
+    async function flushPendingSync() {
+      if (syncDebounceTimer) {
+        clearTimeout(syncDebounceTimer);
+        syncDebounceTimer = null;
+      }
+      if (syncRetryTimer) {
+        clearTimeout(syncRetryTimer);
+        syncRetryTimer = null;
+      }
+      if (hasRemoteBackend() && !syncSessionExpired && (syncDirty || syncInFlightPromise)) {
+        await runSyncLoop();
+      }
+      return !syncDirty;
+    }
+
+    function sendKeepaliveProgressFlush() {
+      if (!sqliteAvailable || !sqliteUser || syncSessionExpired) return;
+      if (!syncDirty && !syncDebounceTimer) return;
+      if (syncDebounceTimer) {
+        clearTimeout(syncDebounceTimer);
+        syncDebounceTimer = null;
+      }
+      saveLocalState();
+      const sendProgress = syncHasProgressChanges || syncLastAction === "reset";
+      const body = {
+        activeTab: state.activeTab,
+        expandedPathIds: state.expandedPathIds,
+        expandedModuleKeys: state.expandedModuleKeys,
+        headerCollapsed: state.headerCollapsed
+      };
+      if (sendProgress) {
+        body.completedUnitIds = state.completedUnitIds;
+      }
+      try {
+        fetch("/api/progress", {
+          method: "PUT",
+          credentials: "same-origin",
+          keepalive: true,
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(body)
+        }).catch(() => { });
+      } catch (_) {
+        // LocalStorage already captured the dirty state for next visit
+      }
+    }
+
+    // Save State to Active Backend (Debounced & Serialized: Firebase -> SQLite -> LocalStorage)
+    async function saveState(options = {}) {
+      const opts = typeof options === "boolean"
+        ? { immediate: options, includeProgress: true }
+        : (options || {});
+      const immediate = Boolean(opts.immediate);
+      const includeProgress = opts.includeProgress !== false;
+      const action = opts.action === "reset" ? "reset" : "update";
+
+      if (isApplyingRemoteSnapshot && !immediate) {
+        saveLocalState();
         return;
       }
 
-      // 3. Browser-Only Local Account / Guest
+      syncLocalRev += 1;
+      if (includeProgress) {
+        syncHasProgressChanges = true;
+      }
+      if (action === "reset") {
+        syncLastAction = "reset";
+      } else if (includeProgress) {
+        syncLastAction = "update";
+      }
+
+      if (hasRemoteBackend()) {
+        syncDirty = true;
+      }
+      saveLocalState();
+
+      // 1. Remote Backend (Firebase or SQLite) — serialized & coalesced
+      if (hasRemoteBackend()) {
+        if (syncRetryTimer) {
+          clearTimeout(syncRetryTimer);
+          syncRetryTimer = null;
+        }
+        syncRetryAttempt = 0;
+
+        if (syncSessionExpired && !immediate) {
+          updateAuthUI();
+          return;
+        }
+        if (immediate) {
+          syncSessionExpired = false;
+          if (syncDebounceTimer) {
+            clearTimeout(syncDebounceTimer);
+            syncDebounceTimer = null;
+          }
+          await runSyncLoop();
+          return;
+        }
+
+        const delayMs = syncHasProgressChanges ? 180 : 450;
+        if (!syncInFlightPromise) {
+          setCloudStatus("syncing", db && currentUser && fbSdk ? "Syncing..." : "Saving to SQLite...");
+        }
+        if (syncDebounceTimer) {
+          clearTimeout(syncDebounceTimer);
+        }
+        syncDebounceTimer = setTimeout(() => {
+          syncDebounceTimer = null;
+          runSyncLoop();
+        }, delayMs);
+        return;
+      }
+
+      // 2. Browser-Only Local Account / Guest
       if (localUser) {
         setCloudStatus("local-account", "Local Account");
       } else if (sqliteAvailable) {
@@ -3217,12 +3595,16 @@
       };
       saveLocalAccounts(accounts);
 
-      const guestCompleted = [...state.completedUnitIds];
+      const guestCompleted = !localUser && !sqliteUser && !currentUser ? [...state.completedUnitIds] : [];
       localUser = { email: normEmail, displayName: cleanName };
       saveLocalSession(localUser);
+      resetSyncTracking();
 
       state.completedUnitIds = [...new Set(guestCompleted)];
       saveLocalState();
+      if (guestCompleted.length > 0) {
+        clearGuestCompletedProgress();
+      }
       updateAuthUI();
       render();
       srLive.textContent = `Created local account and signed in as ${cleanName || normEmail}.`;
@@ -3242,22 +3624,26 @@
         throw new Error("Incorrect password. Please try again.");
       }
 
-      const guestCompleted = [...state.completedUnitIds];
+      const guestCompleted = !localUser && !sqliteUser && !currentUser ? [...state.completedUnitIds] : [];
       localUser = { email: acct.email, displayName: acct.displayName || "" };
       saveLocalSession(localUser);
+      resetSyncTracking();
 
       const savedAccountState = readStateFromStorageKey(getActiveStorageKey());
       applyParsedState(savedAccountState, true);
       state.completedUnitIds = [...new Set([...state.completedUnitIds, ...guestCompleted])];
 
       saveLocalState();
+      if (guestCompleted.length > 0) {
+        clearGuestCompletedProgress();
+      }
       updateAuthUI();
       render();
       srLive.textContent = `Signed in locally as ${localUser.displayName || localUser.email}.`;
     }
 
     // Firebase Firestore real-time sync
-    async function attachCloudSyncForUser(user) {
+    async function attachCloudSyncForUser(user, guestCompleted = []) {
       if (unsubscribeSnapshot) {
         unsubscribeSnapshot();
         unsubscribeSnapshot = null;
@@ -3266,50 +3652,74 @@
       if (!db || !user || !fbSdk) return;
 
       const docRef = getUserProgressDocRef(user.uid);
+      const cachedAccount = readStateFromStorageKey(getStorageKeyForAccount("firebase", user.uid));
       setCloudStatus("syncing", "Merging & Syncing...");
 
       try {
         const initialSnap = await fbSdk.getDoc(docRef);
-        const localCompleted = new Set(state.completedUnitIds);
 
         if (initialSnap.exists()) {
           const cloudData = initialSnap.data();
-          const cloudCompleted = Array.isArray(cloudData.completedUnitIds) ? cloudData.completedUnitIds : [];
-          const mergedSet = new Set([...localCompleted, ...cloudCompleted]);
-          const hasLocalAdditions = mergedSet.size > cloudCompleted.length;
+          const cloudUpdatedAt = cloudData.updatedAt && typeof cloudData.updatedAt.toDate === "function"
+            ? cloudData.updatedAt.toDate().toISOString()
+            : null;
+          const reconciled = reconcileRemoteWithLocalCache(
+            { ...cloudData, updatedAt: cloudUpdatedAt },
+            cachedAccount,
+            guestCompleted
+          );
 
           isApplyingRemoteSnapshot = true;
-          state.completedUnitIds = [...mergedSet];
-          if (["combined", "dp605", "pl300"].includes(cloudData.activeTab)) {
-            state.activeTab = cloudData.activeTab;
-          }
-          if (Array.isArray(cloudData.expandedPathIds) && cloudData.expandedPathIds.length > 0) {
-            state.expandedPathIds = cloudData.expandedPathIds;
-          }
-          if (Array.isArray(cloudData.expandedModuleKeys)) {
-            state.expandedModuleKeys = cloudData.expandedModuleKeys;
-          }
+          applyParsedState(reconciled.resolvedState, true);
+          syncSyncedUnitIds = [...reconciled.syncedUnitIds];
+          syncLastServerUpdatedAt = reconciled.serverUpdatedAt;
+          syncDirty = reconciled.needsPush;
+          syncLastAction = reconciled.pendingAction;
           saveLocalState();
           render();
           isApplyingRemoteSnapshot = false;
 
-          if (hasLocalAdditions) {
-            await saveState(true);
+          if (guestCompleted.length > 0) {
+            clearGuestCompletedProgress();
+          }
+
+          if (reconciled.needsPush) {
+            await saveState({ immediate: true, includeProgress: true, action: reconciled.pendingAction });
           } else {
             setCloudStatus("synced", "Cloud Synced");
           }
         } else {
-          await saveState(true);
+          const initialUnits = [
+            ...new Set([
+              ...((cachedAccount && Array.isArray(cachedAccount.completedUnitIds)) ? cachedAccount.completedUnitIds : []),
+              ...guestCompleted
+            ])
+          ];
+          isApplyingRemoteSnapshot = true;
+          applyParsedState(cachedAccount, true);
+          state.completedUnitIds = initialUnits;
+          syncSyncedUnitIds = [];
+          syncLastServerUpdatedAt = null;
+          saveLocalState();
+          render();
+          isApplyingRemoteSnapshot = false;
+          if (guestCompleted.length > 0) {
+            clearGuestCompletedProgress();
+          }
+          await saveState({ immediate: true, includeProgress: true });
         }
 
         unsubscribeSnapshot = fbSdk.onSnapshot(
           docRef,
           snapshot => {
             if (!snapshot.exists() || snapshot.metadata.hasPendingWrites) return;
+            // Do not let stale remote echoes overwrite pending or in-flight local edits
+            if (syncDirty || syncInFlightPromise || syncDebounceTimer) return;
             const data = snapshot.data();
             isApplyingRemoteSnapshot = true;
             if (Array.isArray(data.completedUnitIds)) {
               state.completedUnitIds = data.completedUnitIds;
+              syncSyncedUnitIds = [...data.completedUnitIds];
             }
             if (["combined", "dp605", "pl300"].includes(data.activeTab)) {
               state.activeTab = data.activeTab;
@@ -3319,6 +3729,12 @@
             }
             if (Array.isArray(data.expandedModuleKeys)) {
               state.expandedModuleKeys = data.expandedModuleKeys;
+            }
+            if (typeof data.headerCollapsed === "boolean") {
+              state.headerCollapsed = data.headerCollapsed;
+            }
+            if (data.updatedAt && typeof data.updatedAt.toDate === "function") {
+              syncLastServerUpdatedAt = data.updatedAt.toDate().toISOString();
             }
             saveLocalState();
             render();
@@ -3348,7 +3764,7 @@
       if (app && fbSdk && typeof fbSdk.deleteApp === "function") {
         try {
           await fbSdk.deleteApp(app);
-        } catch (_) {}
+        } catch (_) { }
       }
       app = null;
       auth = null;
@@ -3372,67 +3788,116 @@
       } else if (source === "env" && !auth.currentUser) {
         try {
           await sdk.signInAnonymously(auth);
-        } catch (_) {}
+        } catch (_) { }
       }
 
       unsubscribeAuth = sdk.onAuthStateChanged(auth, async user => {
+        const wasGuest = !currentUser && !sqliteUser && !localUser;
+        const guestCompleted = wasGuest ? [...state.completedUnitIds] : [];
         currentUser = user;
-        if (user && !user.isAnonymous) {
-          localUser = null;
-          saveLocalSession(null);
-        }
-        updateAuthUI();
         if (user) {
-          await attachCloudSyncForUser(user);
-        } else if (unsubscribeSnapshot) {
-          unsubscribeSnapshot();
-          unsubscribeSnapshot = null;
+          if (!user.isAnonymous) {
+            localUser = null;
+            saveLocalSession(null);
+          }
+          resetSyncTracking();
+          updateAuthUI();
+          await attachCloudSyncForUser(user, guestCompleted);
+        } else {
+          if (unsubscribeSnapshot) {
+            unsubscribeSnapshot();
+            unsubscribeSnapshot = null;
+          }
+          resetSyncTracking();
+          loadLocalState();
+          render();
+          updateAuthUI();
         }
       });
 
       updateAuthUI();
     }
 
-    // Initialize App: Detect SQLite Backend -> Restore Session -> Optional Firebase Cloud
+    // Initialize App: Instant Local Render -> Firebase Auto-Init / Single-Trip SQLite Session Restore
     async function initAuthAndStorage() {
-      await detectSqliteBackend();
-
-      if (sqliteAvailable) {
-        try {
-          const me = await apiRequest("/api/auth/me", { method: "GET" });
-          if (me && me.user) {
-            sqliteUser = me.user;
-            applyParsedState(me.progress, true);
-            saveLocalState();
-          } else {
-            sqliteUser = null;
-            loadLocalState();
-          }
-        } catch (err) {
-          console.warn("Unable to restore SQLite session:", err);
-          sqliteUser = null;
-          loadLocalState();
-        }
-      } else {
-        localUser = loadLocalSession();
-        loadLocalState();
-      }
-
+      // Render cached local state immediately so the UI is never blocked by network latency
+      localUser = loadLocalSession();
+      loadLocalState();
       render();
       updateAuthUI();
 
-      const { config, source } = resolveFirebaseConfig();
-      if (!config) {
+      // 1. Check inline, environment, stored, or Firebase Hosting auto-init config first
+      let fbResolved = resolveFirebaseConfig();
+      const isFirebaseHost = /(?:^|\.)(web\.app|firebaseapp\.com)$/i.test(window.location.hostname || "");
+      if (!fbResolved.config && isFirebaseHost) {
+        fbResolved = await fetchFirebaseHostingConfig();
+      }
+
+      if (fbResolved.config) {
+        sqliteStaticHost = true;
+        try {
+          await connectFirebaseWithConfig(fbResolved.config, fbResolved.source);
+        } catch (err) {
+          console.error("Firebase initialization failed:", err);
+          await teardownFirebase();
+          updateAuthUI();
+          setCloudStatus("error", "Cloud Unavailable (Local Mode)");
+        }
         return;
       }
 
-      try {
-        await connectFirebaseWithConfig(config, source);
-      } catch (err) {
-        console.error("Firebase initialization failed:", err);
-        await teardownFirebase();
+      // 2. For custom domains or local servers, probe Firebase Hosting auto-init and SQLite in parallel
+      const [hostingFb, me] = await Promise.all([
+        fetchFirebaseHostingConfig(),
+        probeSqliteSession()
+      ]);
+
+      if (hostingFb.config) {
+        sqliteAvailable = false;
+        sqliteStaticHost = true;
+        try {
+          await connectFirebaseWithConfig(hostingFb.config, hostingFb.source);
+        } catch (err) {
+          console.error("Firebase initialization failed:", err);
+          await teardownFirebase();
+          updateAuthUI();
+          setCloudStatus("error", "Cloud Unavailable (Local Mode)");
+        }
+        return;
+      }
+
+      if (sqliteAvailable) {
+        hydrateCurriculumInBackground();
+        if (me && me.user) {
+          const cachedAccount = readStateFromStorageKey(getStorageKeyForAccount("sqlite", me.user.email));
+          sqliteUser = me.user;
+          localUser = null;
+          saveLocalSession(null);
+          resetSyncTracking();
+
+          const reconciled = reconcileRemoteWithLocalCache(me.progress, cachedAccount, []);
+          applyParsedState(reconciled.resolvedState, true);
+          syncSyncedUnitIds = [...reconciled.syncedUnitIds];
+          syncLastServerUpdatedAt = reconciled.serverUpdatedAt;
+          syncDirty = reconciled.needsPush;
+          syncLastAction = reconciled.pendingAction;
+          saveLocalState();
+          render();
+          updateAuthUI();
+
+          if (reconciled.needsPush) {
+            await saveState({ immediate: true, includeProgress: true, action: reconciled.pendingAction });
+          }
+        } else {
+          sqliteUser = null;
+          localUser = null;
+          resetSyncTracking();
+          loadLocalState();
+          render();
+          updateAuthUI();
+        }
+      } else {
         updateAuthUI();
-        setCloudStatus("error", "Cloud Unavailable (Local Mode)");
       }
     }
 
@@ -3667,15 +4132,15 @@
                       ${escapeHtml(path.durationText)}
                     </span>
                     ${path.xp
-                      ? `<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-semibold bg-pine-100 text-pine-900">
+          ? `<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-semibold bg-pine-100 text-pine-900">
                           ${path.xp.toLocaleString()} XP
                         </span>`
-                      : ""}
+          : ""}
                     ${isPathComplete
-                      ? `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-xs font-semibold bg-pine-800 text-white">
+          ? `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-xs font-semibold bg-pine-800 text-white">
                           ✓ Path Completed
                         </span>`
-                      : ""}
+          : ""}
                   </div>
                   <h3 id="${path.id}-heading" class="text-base sm:text-lg font-extrabold text-pine-950 leading-snug">
                     <button type="button" data-toggle-path="${path.id}" class="text-left hover:underline">
@@ -3759,20 +4224,20 @@
                         ${escapeHtml(mod.durationText)}
                       </span>
                       ${mod.xp
-                        ? `<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-semibold bg-pine-50 text-pine-900 border border-[#D4E0D9]">
+            ? `<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-semibold bg-pine-50 text-pine-900 border border-[#D4E0D9]">
                             ${mod.xp.toLocaleString()} XP
                           </span>`
-                        : ""}
+            : ""}
                       ${mod.isShared
-                        ? `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[11px] font-semibold bg-pine-100 text-pine-900">
+            ? `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[11px] font-semibold bg-pine-100 text-pine-900">
                             ⇄ Shared Module
                           </span>`
-                        : ""}
+            : ""}
                       ${isModComplete
-                        ? `<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-pine-800 text-white">
+            ? `<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-pine-800 text-white">
                             Completed
                           </span>`
-                        : ""}
+            : ""}
                     </div>
 
                     <h4 class="text-sm sm:text-base font-bold leading-snug ${isModComplete ? "line-through text-surface-muted" : "text-pine-950 group-hover:text-pine-800"} transition-colors">
@@ -3834,15 +4299,15 @@
 
               <div class="flex flex-wrap items-center gap-2 pl-8 sm:pl-0 shrink-0">
                 ${lab
-                  ? `<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-bold uppercase tracking-wide bg-pine-800 text-white">
+              ? `<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-bold uppercase tracking-wide bg-pine-800 text-white">
                       LAB
                     </span>`
-                  : ""}
+              : ""}
                 ${quiz
-                  ? `<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-pine-100 text-pine-900">
+              ? `<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-pine-100 text-pine-900">
                       Quiz
                     </span>`
-                  : ""}
+              : ""}
                 <span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-surface-pill text-[#3B4440] tabular-nums">
                   ${unit.minutes} min
                 </span>
@@ -3951,7 +4416,7 @@
     trackTabs.forEach(tabBtn => {
       tabBtn.addEventListener("click", () => {
         state.activeTab = tabBtn.getAttribute("data-tab");
-        saveState();
+        saveState({ includeProgress: false });
         render();
       });
     });
@@ -3971,7 +4436,7 @@
           srLive.textContent = "Unit marked incomplete across synced tracks.";
         }
         state.completedUnitIds = [...set];
-        saveState();
+        saveState({ includeProgress: true });
         render();
         return;
       }
@@ -3990,7 +4455,7 @@
           srLive.textContent = `Module '${mod.title}' marked incomplete.`;
         }
         state.completedUnitIds = [...set];
-        saveState();
+        saveState({ includeProgress: true });
         render();
       }
     });
@@ -4007,7 +4472,7 @@
           set.add(pathId);
         }
         state.expandedPathIds = [...set];
-        saveState();
+        saveState({ includeProgress: false });
         render();
         return;
       }
@@ -4022,7 +4487,7 @@
           set.add(modKey);
         }
         state.expandedModuleKeys = [...set];
-        saveState();
+        saveState({ includeProgress: false });
         render();
       }
     });
@@ -4074,7 +4539,7 @@
     // Expand All & Collapse All Buttons
     toggleHeaderBtn.addEventListener("click", () => {
       state.headerCollapsed = !state.headerCollapsed;
-      saveState();
+      saveState({ includeProgress: false });
       updateDashboard();
     });
 
@@ -4087,14 +4552,14 @@
         });
       });
       state.expandedModuleKeys = allModuleKeys;
-      saveState();
+      saveState({ includeProgress: false });
       render();
     });
 
     collapseAllBtn.addEventListener("click", () => {
       state.expandedPathIds = [];
       state.expandedModuleKeys = [];
-      saveState();
+      saveState({ includeProgress: false });
       render();
     });
 
@@ -4114,23 +4579,13 @@
       resetModal.classList.add("hidden");
       srLive.textContent = "All progress across DP-605T00 and PL-300 has been reset.";
       render();
-      if (sqliteAvailable && sqliteUser && !isFirebaseReady()) {
-        try {
-          await apiRequest("/api/progress", { method: "DELETE" });
-          saveLocalState();
-          setCloudStatus("sqlite-synced", "SQLite Synced");
-          return;
-        } catch (err) {
-          console.error("SQLite reset error:", err);
-        }
-      }
-      await saveState(true);
+      await saveState({ immediate: true, includeProgress: true, action: "reset" });
     });
 
     // Cloud / SQLite Sync & Auth Button Handlers
     forceSyncBtn.addEventListener("click", async () => {
       if ((isFirebaseReady() && currentUser) || (sqliteAvailable && sqliteUser)) {
-        await saveState(true);
+        await saveState({ immediate: true, includeProgress: true });
         srLive.textContent = "Progress synced with database.";
         return;
       }
@@ -4224,6 +4679,9 @@
       emailSubmitBtn.textContent = emailAuthMode === "register" ? "Creating..." : "Signing in...";
 
       try {
+        if (!isFirebaseReady() && !sqliteAvailable && !sqliteStaticHost) {
+          await probeSqliteSession(15000);
+        }
         if (isFirebaseReady()) {
           // 1. Firebase Cloud Auth
           setCloudStatus("syncing", emailAuthMode === "register" ? "Creating account..." : "Signing in...");
@@ -4239,23 +4697,43 @@
         } else if (sqliteAvailable) {
           // 2. SQLite Backend Auth
           setCloudStatus("syncing", emailAuthMode === "register" ? "Creating SQLite account..." : "Signing in...");
+          const wasGuest = !sqliteUser && !localUser && !currentUser;
+          const guestCompleted = wasGuest ? [...state.completedUnitIds] : [];
+          const cachedAccount = readStateFromStorageKey(getStorageKeyForAccount("sqlite", email));
+
           const endpoint = emailAuthMode === "register" ? "/api/auth/register" : "/api/auth/login";
           const res = await apiRequest(endpoint, {
             method: "POST",
+            timeoutMs: 30000,
             body: JSON.stringify({
               email,
               password,
               displayName,
-              mergeCompletedUnitIds: state.completedUnitIds
+              mergeCompletedUnitIds: guestCompleted
             })
           });
+
           sqliteUser = res.user;
           localUser = null;
           saveLocalSession(null);
-          applyParsedState(res.progress, true);
+          resetSyncTracking();
+
+          const reconciled = reconcileRemoteWithLocalCache(res.progress, cachedAccount, guestCompleted);
+          applyParsedState(reconciled.resolvedState, true);
+          syncSyncedUnitIds = [...reconciled.syncedUnitIds];
+          syncLastServerUpdatedAt = reconciled.serverUpdatedAt;
+          syncDirty = reconciled.needsPush;
+          syncLastAction = reconciled.pendingAction;
           saveLocalState();
+          if (guestCompleted.length > 0) {
+            clearGuestCompletedProgress();
+          }
           updateAuthUI();
           render();
+
+          if (reconciled.needsPush) {
+            await saveState({ immediate: true, includeProgress: true, action: reconciled.pendingAction });
+          }
           srLive.textContent = `Signed in to SQLite database as ${sqliteUser.displayName || sqliteUser.email}.`;
         } else {
           // 3. Browser-Only Local Account Auth
@@ -4338,45 +4816,84 @@
     });
 
     signOutBtn.addEventListener("click", async () => {
-      if (isFirebaseReady() && currentUser) {
-        try {
-          await fbSdk.signOut(auth);
-          if (firebaseConfigSource === "env") {
-            try {
-              await fbSdk.signInAnonymously(auth);
-            } catch (_) {}
+      if (isSigningOut) return;
+      isSigningOut = true;
+      signOutBtn.disabled = true;
+
+      try {
+        if (isFirebaseReady() && currentUser) {
+          try {
+            if (syncDirty || syncDebounceTimer || syncInFlightPromise) {
+              setCloudStatus("syncing", "Saving before sign out...");
+              await flushPendingSync();
+            }
+            if (unsubscribeSnapshot) {
+              unsubscribeSnapshot();
+              unsubscribeSnapshot = null;
+            }
+            await fbSdk.signOut(auth);
+            if (firebaseConfigSource === "env") {
+              try {
+                await fbSdk.signInAnonymously(auth);
+              } catch (_) { }
+            }
+            srLive.textContent = "Signed out of cloud account.";
+          } catch (err) {
+            console.error("Sign out error:", err);
+            setCloudStatus("error", "Sign out failed");
           }
-          srLive.textContent = "Signed out of cloud account.";
-        } catch (err) {
-          console.error("Sign out error:", err);
-          setCloudStatus("error", "Sign out failed");
+          return;
         }
-        return;
-      }
 
-      if (sqliteAvailable && sqliteUser) {
-        try {
-          await apiRequest("/api/auth/logout", { method: "POST" });
-        } catch (err) {
-          console.warn("SQLite logout error:", err);
+        if (sqliteAvailable && sqliteUser) {
+          if (!syncSessionExpired && (syncDirty || syncDebounceTimer || syncInFlightPromise)) {
+            setCloudStatus("syncing", "Saving before sign out...");
+            await flushPendingSync();
+          }
+          try {
+            await apiRequest("/api/auth/logout", { method: "POST" });
+          } catch (err) {
+            console.warn("SQLite logout error:", err);
+          }
+          sqliteUser = null;
+          resetSyncTracking();
+          loadLocalState();
+          render();
+          updateAuthUI();
+          lastSyncedLabel.textContent = "Signed out";
+          srLive.textContent = "Signed out of SQLite account.";
+          return;
         }
-        sqliteUser = null;
-        loadLocalState();
-        render();
-        updateAuthUI();
-        lastSyncedLabel.textContent = "Signed out";
-        srLive.textContent = "Signed out of SQLite account.";
-        return;
-      }
 
-      if (localUser) {
-        localUser = null;
-        saveLocalSession(null);
-        loadLocalState();
-        render();
-        updateAuthUI();
-        lastSyncedLabel.textContent = "Signed out";
-        srLive.textContent = "Signed out of local account.";
+        if (localUser) {
+          localUser = null;
+          saveLocalSession(null);
+          resetSyncTracking();
+          loadLocalState();
+          render();
+          updateAuthUI();
+          lastSyncedLabel.textContent = "Signed out";
+          srLive.textContent = "Signed out of local account.";
+        }
+      } finally {
+        isSigningOut = false;
+        signOutBtn.disabled = false;
+      }
+    });
+
+    // Flush any pending unsynced progress when tab hides/closes or network reconnects
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "hidden") {
+        sendKeepaliveProgressFlush();
+      }
+    });
+    window.addEventListener("pagehide", () => {
+      sendKeepaliveProgressFlush();
+    });
+    window.addEventListener("online", () => {
+      if (syncDirty && hasRemoteBackend() && !syncSessionExpired && !isSigningOut) {
+        syncRetryAttempt = 0;
+        runSyncLoop();
       }
     });
 
@@ -4418,4 +4935,5 @@
     initAuthAndStorage();
   </script>
 </body>
+
 </html>
