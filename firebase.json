@@ -14,13 +14,39 @@
       "schema.sql",
       "curriculum-data.json",
       "data/**",
+      "scripts/**",
+      "tests/**",
       "node_modules/**",
       "**/.*",
       "**/*.md"
     ],
+    "rewrites": [
+      {
+        "source": "/courses/**",
+        "destination": "/index.html"
+      }
+    ],
     "headers": [
       {
         "source": "/index.html",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      },
+      {
+        "source": "/js/**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      },
+      {
+        "source": "/catalog/**",
         "headers": [
           {
             "key": "Cache-Control",

@@ -1,0 +1,31 @@
+{
+  "hubTitle": "Data Analysis & Science Preparation Hub",
+  "hubSubtitle": "Multi-Course Curriculum Tracker & Progress Dashboard",
+  "version": 2,
+  "categories": [
+    "Microsoft Learn",
+    "Coursera",
+    "CodeSignal",
+    "WorldQuant University",
+    "Interview Preparation"
+  ],
+  "courses": [
+    "power-bi",
+    "coursera-power-bi-analyst",
+    "coursera-statistics-ds-essentials",
+    "coursera-first-steps-python-jupyter",
+    "coursera-step-into-sql-jupyter",
+    "codesignal-intro-data-analysis-python",
+    "codesignal-journey-data-science-python",
+    "codesignal-diamonds-data-science",
+    "codesignal-sql-online-shop",
+    "wqu-data-foundations-lab",
+    "wqu-data-science-lab",
+    "wqu-deep-learning-lab",
+    "interview-sql-28-questions",
+    "interview-data-science-30-questions",
+    "interview-technical-guide",
+    "interview-behavioral-cs",
+    "interview-four-week-coding-python"
+  ]
+}

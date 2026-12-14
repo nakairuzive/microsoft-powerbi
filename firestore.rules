@@ -11,6 +11,9 @@ service cloud.firestore {
         && docId == 'powerbi_hub'
         && request.resource.data.keys().hasOnly([
           'activeTab',
+          'courseTabs',
+          'lastCourseId',
+          'dashboardLayout',
           'completedUnitIds',
           'expandedPathIds',
           'expandedModuleKeys',
@@ -18,16 +21,26 @@ service cloud.firestore {
           'updatedAt'
         ])
         && (!('activeTab' in request.resource.data)
-            || request.resource.data.activeTab in ['combined', 'dp605', 'pl300'])
+            || (request.resource.data.activeTab is string
+                && request.resource.data.activeTab.size() <= 64))
+        && (!('courseTabs' in request.resource.data)
+            || (request.resource.data.courseTabs is map
+                && request.resource.data.courseTabs.size() <= 200))
+        && (!('lastCourseId' in request.resource.data)
+            || request.resource.data.lastCourseId == null
+            || (request.resource.data.lastCourseId is string
+                && request.resource.data.lastCourseId.size() <= 100))
+        && (!('dashboardLayout' in request.resource.data)
+            || request.resource.data.dashboardLayout in ['grouped', 'grid'])
         && (!('completedUnitIds' in request.resource.data)
             || (request.resource.data.completedUnitIds is list
-                && request.resource.data.completedUnitIds.size() <= 500))
+                && request.resource.data.completedUnitIds.size() <= 10000))
         && (!('expandedPathIds' in request.resource.data)
             || (request.resource.data.expandedPathIds is list
-                && request.resource.data.expandedPathIds.size() <= 50))
+                && request.resource.data.expandedPathIds.size() <= 500))
         && (!('expandedModuleKeys' in request.resource.data)
             || (request.resource.data.expandedModuleKeys is list
-                && request.resource.data.expandedModuleKeys.size() <= 200))
+                && request.resource.data.expandedModuleKeys.size() <= 2000))
         && (!('headerCollapsed' in request.resource.data)
             || request.resource.data.headerCollapsed is bool);
 

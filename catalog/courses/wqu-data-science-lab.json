@@ -1,0 +1,343 @@
+{
+  "id": "wqu-data-science-lab",
+  "slug": "wqu-data-science-lab",
+  "title": "Applied Data Science Lab",
+  "shortTitle": "WQU Applied Data Science Lab",
+  "subtitle": "WorldQuant University • 8 End-to-End Global Data Science Projects",
+  "description": "Tuition-free project-based program spanning 8 authentic international datasets covering CSV/SQL/NoSQL ETL, linear & logistic regression, decision trees, ensembles, clustering, A/B testing, and GARCH volatility APIs.",
+  "category": "WorldQuant University",
+  "provider": "WorldQuant University",
+  "level": "Intermediate",
+  "badge": "2 Units • 8 Projects",
+  "icon": "sigma",
+  "sortOrder": 11,
+  "features": {
+    "hasTracks": false,
+    "hasXp": false,
+    "hasDurations": false,
+    "hasSharedModules": false
+  },
+  "externalLinks": [
+    {
+      "label": "Open on WorldQuant University",
+      "url": "https://www.wqu.edu/data-science-lab",
+      "primary": true
+    }
+  ],
+  "tracks": [],
+  "syncBanner": null,
+  "paths": [
+    {
+      "id": "p-wqu-data-science-lab-u1",
+      "track": "default",
+      "badge": "Unit 1 • Projects 1–4",
+      "title": "Unit 1: Foundational Data Science Workflow",
+      "durationText": "",
+      "xp": null,
+      "url": "https://www.wqu.edu/data-science-lab",
+      "moduleIds": [
+        "m-wqu-data-science-lab-p1",
+        "m-wqu-data-science-lab-p2",
+        "m-wqu-data-science-lab-p3",
+        "m-wqu-data-science-lab-p4"
+      ]
+    },
+    {
+      "id": "p-wqu-data-science-lab-u2",
+      "track": "default",
+      "badge": "Unit 2 • Projects 5–8",
+      "title": "Unit 2: Applied Machine Learning & Deployment",
+      "durationText": "",
+      "xp": null,
+      "url": "https://www.wqu.edu/data-science-lab",
+      "moduleIds": [
+        "m-wqu-data-science-lab-p5",
+        "m-wqu-data-science-lab-p6",
+        "m-wqu-data-science-lab-p7",
+        "m-wqu-data-science-lab-p8"
+      ]
+    }
+  ],
+  "modules": {
+    "m-wqu-data-science-lab-p1": {
+      "id": "m-wqu-data-science-lab-p1",
+      "title": "Project 1: Housing in Mexico",
+      "durationText": "",
+      "minutes": 0,
+      "xp": null,
+      "isShared": false,
+      "url": "https://www.wqu.edu/data-science-lab",
+      "units": [
+        {
+          "id": "u-wqu-data-science-lab-p1-1",
+          "num": 1,
+          "title": "Importing and cleaning 21,000+ real estate CSV records",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://www.wqu.edu/data-science-lab"
+        },
+        {
+          "id": "u-wqu-data-science-lab-p1-2",
+          "num": 2,
+          "title": "Exploratory visualization, summary statistics & correlation",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://www.wqu.edu/data-science-lab"
+        },
+        {
+          "id": "u-wqu-data-science-lab-p1-3",
+          "num": 3,
+          "title": "Evaluating property size vs. location price drivers (Assignment)",
+          "minutes": 0,
+          "unitType": "project",
+          "url": "https://www.wqu.edu/data-science-lab"
+        }
+      ]
+    },
+    "m-wqu-data-science-lab-p2": {
+      "id": "m-wqu-data-science-lab-p2",
+      "title": "Project 2: Apartment Sales in Buenos Aires",
+      "durationText": "",
+      "minutes": 0,
+      "xp": null,
+      "isShared": false,
+      "url": "https://www.wqu.edu/data-science-lab",
+      "units": [
+        {
+          "id": "u-wqu-data-science-lab-p2-1",
+          "num": 1,
+          "title": "Building preprocessing pipelines (imputation & one-hot encoding)",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://www.wqu.edu/data-science-lab"
+        },
+        {
+          "id": "u-wqu-data-science-lab-p2-2",
+          "num": 2,
+          "title": "Multiple linear regression & Ridge regularization",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://www.wqu.edu/data-science-lab"
+        },
+        {
+          "id": "u-wqu-data-science-lab-p2-3",
+          "num": 3,
+          "title": "Out-of-sample apartment price prediction (Assignment)",
+          "minutes": 0,
+          "unitType": "project",
+          "url": "https://www.wqu.edu/data-science-lab"
+        }
+      ]
+    },
+    "m-wqu-data-science-lab-p3": {
+      "id": "m-wqu-data-science-lab-p3",
+      "title": "Project 3: Air Quality in Nairobi",
+      "durationText": "",
+      "minutes": 0,
+      "xp": null,
+      "isShared": false,
+      "url": "https://www.wqu.edu/data-science-lab",
+      "units": [
+        {
+          "id": "u-wqu-data-science-lab-p3-1",
+          "num": 1,
+          "title": "Extracting sensor records from MongoDB using pymongo",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://www.wqu.edu/data-science-lab"
+        },
+        {
+          "id": "u-wqu-data-science-lab-p3-2",
+          "num": 2,
+          "title": "Time-indexed resampling, lag analysis & ARMA modeling",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://www.wqu.edu/data-science-lab"
+        },
+        {
+          "id": "u-wqu-data-science-lab-p3-3",
+          "num": 3,
+          "title": "Hyperparameter tuning for PM2.5 forecasting (Assignment)",
+          "minutes": 0,
+          "unitType": "project",
+          "url": "https://www.wqu.edu/data-science-lab"
+        }
+      ]
+    },
+    "m-wqu-data-science-lab-p4": {
+      "id": "m-wqu-data-science-lab-p4",
+      "title": "Project 4: Earthquake Damage in Nepal",
+      "durationText": "",
+      "minutes": 0,
+      "xp": null,
+      "isShared": false,
+      "url": "https://www.wqu.edu/data-science-lab",
+      "units": [
+        {
+          "id": "u-wqu-data-science-lab-p4-1",
+          "num": 1,
+          "title": "Querying relational tables from SQLite databases",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://www.wqu.edu/data-science-lab"
+        },
+        {
+          "id": "u-wqu-data-science-lab-p4-2",
+          "num": 2,
+          "title": "Logistic Regression and Decision Tree classification",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://www.wqu.edu/data-science-lab"
+        },
+        {
+          "id": "u-wqu-data-science-lab-p4-3",
+          "num": 3,
+          "title": "Auditing classification models for algorithmic bias (Assignment)",
+          "minutes": 0,
+          "unitType": "project",
+          "url": "https://www.wqu.edu/data-science-lab"
+        }
+      ]
+    },
+    "m-wqu-data-science-lab-p5": {
+      "id": "m-wqu-data-science-lab-p5",
+      "title": "Project 5: Bankruptcy in Poland",
+      "durationText": "",
+      "minutes": 0,
+      "xp": null,
+      "isShared": false,
+      "url": "https://www.wqu.edu/data-science-lab",
+      "units": [
+        {
+          "id": "u-wqu-data-science-lab-p5-1",
+          "num": 1,
+          "title": "Linux CLI navigation & handling imbalanced financial data",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://www.wqu.edu/data-science-lab"
+        },
+        {
+          "id": "u-wqu-data-science-lab-p5-2",
+          "num": 2,
+          "title": "Resampling (SMOTE) with Random Forest & Gradient Boosting",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://www.wqu.edu/data-science-lab"
+        },
+        {
+          "id": "u-wqu-data-science-lab-p5-3",
+          "num": 3,
+          "title": "Evaluating Precision, Recall, and F1-Score (Assignment)",
+          "minutes": 0,
+          "unitType": "project",
+          "url": "https://www.wqu.edu/data-science-lab"
+        }
+      ]
+    },
+    "m-wqu-data-science-lab-p6": {
+      "id": "m-wqu-data-science-lab-p6",
+      "title": "Project 6: Consumer Finances in the US",
+      "durationText": "",
+      "minutes": 0,
+      "xp": null,
+      "isShared": false,
+      "url": "https://www.wqu.edu/data-science-lab",
+      "units": [
+        {
+          "id": "u-wqu-data-science-lab-p6-1",
+          "num": 1,
+          "title": "Standardizing Survey of Consumer Finances (SCF) features",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://www.wqu.edu/data-science-lab"
+        },
+        {
+          "id": "u-wqu-data-science-lab-p6-2",
+          "num": 2,
+          "title": "K-Means clustering, inertia, and silhouette score tuning",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://www.wqu.edu/data-science-lab"
+        },
+        {
+          "id": "u-wqu-data-science-lab-p6-3",
+          "num": 3,
+          "title": "PCA dimensionality reduction & cluster visualization (Assignment)",
+          "minutes": 0,
+          "unitType": "project",
+          "url": "https://www.wqu.edu/data-science-lab"
+        }
+      ]
+    },
+    "m-wqu-data-science-lab-p7": {
+      "id": "m-wqu-data-science-lab-p7",
+      "title": "Project 7: A/B Testing at WorldQuant University",
+      "durationText": "",
+      "minutes": 0,
+      "xp": null,
+      "isShared": false,
+      "url": "https://www.wqu.edu/data-science-lab",
+      "units": [
+        {
+          "id": "u-wqu-data-science-lab-p7-1",
+          "num": 1,
+          "title": "Building custom Python ETL classes and experiment design",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://www.wqu.edu/data-science-lab"
+        },
+        {
+          "id": "u-wqu-data-science-lab-p7-2",
+          "num": 2,
+          "title": "Statistical hypothesis testing (Chi-Square test)",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://www.wqu.edu/data-science-lab"
+        },
+        {
+          "id": "u-wqu-data-science-lab-p7-3",
+          "num": 3,
+          "title": "Multi-layered interactive analytics application (Assignment)",
+          "minutes": 0,
+          "unitType": "project",
+          "url": "https://www.wqu.edu/data-science-lab"
+        }
+      ]
+    },
+    "m-wqu-data-science-lab-p8": {
+      "id": "m-wqu-data-science-lab-p8",
+      "title": "Project 8: Volatility Forecasting in India",
+      "durationText": "",
+      "minutes": 0,
+      "xp": null,
+      "isShared": false,
+      "url": "https://www.wqu.edu/data-science-lab",
+      "units": [
+        {
+          "id": "u-wqu-data-science-lab-p8-1",
+          "num": 1,
+          "title": "Fetching live stock data via APIs and storing in SQLite",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://www.wqu.edu/data-science-lab"
+        },
+        {
+          "id": "u-wqu-data-science-lab-p8-2",
+          "num": 2,
+          "title": "Fitting GARCH econometric volatility models",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://www.wqu.edu/data-science-lab"
+        },
+        {
+          "id": "u-wqu-data-science-lab-p8-3",
+          "num": 3,
+          "title": "Packaging and serving model predictions via web API (Assignment)",
+          "minutes": 0,
+          "unitType": "project",
+          "url": "https://www.wqu.edu/data-science-lab"
+        }
+      ]
+    }
+  }
+}

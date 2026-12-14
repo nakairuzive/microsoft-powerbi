@@ -6,6 +6,7 @@ const path = require("node:path");
 const {
   initDatabase,
   getCurriculum,
+  getCourseBySlug,
   getDatabaseStats,
   registerUser,
   authenticateUser,
@@ -22,11 +23,12 @@ const HOST = process.env.HOST || "0.0.0.0";
 const PORT = Number(process.env.PORT || 3000);
 const SESSION_COOKIE = "pbi_session";
 const SESSION_MAX_AGE_SEC = 30 * 24 * 60 * 60; // 30 days
-const MAX_BODY_BYTES = 512 * 1024; // 512 KB
+const MAX_BODY_BYTES = 1024 * 1024; // 1 MB
 
 const MIME_TYPES = {
   ".html": "text/html; charset=utf-8",
   ".js": "application/javascript; charset=utf-8",
+  ".mjs": "application/javascript; charset=utf-8",
   ".json": "application/json; charset=utf-8",
   ".css": "text/css; charset=utf-8",
   ".svg": "image/svg+xml",
@@ -35,6 +37,20 @@ const MIME_TYPES = {
   ".ico": "image/x-icon",
   ".sql": "text/plain; charset=utf-8"
 };
+
+const BLOCKED_EXACT_FILES = new Set([
+  "db.js",
+  "server.js",
+  "schema.sql",
+  "package.json",
+  "package-lock.json",
+  "render.yaml",
+  "firebase.json",
+  "firestore.rules",
+  "firestore.indexes.json",
+  ".firebaserc",
+  ".gitignore"
+]);
 
 function parseCookies(req) {
   const header = req.headers.cookie || "";
@@ -114,17 +130,27 @@ function readJsonBody(req) {
   });
 }
 
-function serveStaticFile(req, res, pathname) {
-  const relPath = pathname === "/" ? "index.html" : pathname.replace(/^\/+/, "");
+function isSpaRoute(pathname) {
+  if (pathname === "/" || pathname === "/index.html") return true;
+  if (/^\/courses\/[a-zA-Z0-9_-]+\/?$/.test(pathname)) return true;
+  return false;
+}
 
-  // Block direct download of SQLite database files or server source via HTTP
+function serveStaticFile(req, res, pathname) {
+  const relPath = isSpaRoute(pathname)
+    ? "index.html"
+    : pathname.replace(/^\/+/, "");
+
+  // Block direct HTTP access to server code, DB files, scripts, tests, and config
   if (
     relPath.startsWith("data/") ||
+    relPath.startsWith("scripts/") ||
+    relPath.startsWith("tests/") ||
+    relPath.startsWith(".") ||
     relPath.endsWith(".db") ||
     relPath.endsWith(".db-wal") ||
     relPath.endsWith(".db-shm") ||
-    relPath === "db.js" ||
-    relPath === "server.js"
+    BLOCKED_EXACT_FILES.has(relPath)
   ) {
     sendJson(res, 403, { error: "Forbidden" });
     return;
@@ -152,7 +178,8 @@ function serveStaticFile(req, res, pathname) {
   });
 }
 
-async function handleApiRequest(req, res, pathname) {
+async function handleApiRequest(req, res, parsedUrl) {
+  const pathname = parsedUrl.pathname;
   const method = req.method.toUpperCase();
 
   if (method === "GET" && pathname === "/api/health") {
@@ -166,6 +193,17 @@ async function handleApiRequest(req, res, pathname) {
 
   if (method === "GET" && pathname === "/api/curriculum") {
     sendJson(res, 200, getCurriculum());
+    return;
+  }
+
+  if (method === "GET" && pathname.startsWith("/api/courses/")) {
+    const slug = decodeURIComponent(pathname.slice("/api/courses/".length)).replace(/\/+$/, "");
+    const course = getCourseBySlug(slug);
+    if (!course) {
+      sendJson(res, 404, { error: "Course not found." });
+      return;
+    }
+    sendJson(res, 200, { course });
     return;
   }
 
@@ -249,7 +287,8 @@ async function handleApiRequest(req, res, pathname) {
     }
 
     if (method === "DELETE") {
-      const progress = resetUserProgress(user.id);
+      const courseId = parsedUrl.searchParams.get("courseId") || null;
+      const progress = resetUserProgress(user.id, courseId);
       sendJson(res, 200, { progress });
       return;
     }
@@ -258,8 +297,8 @@ async function handleApiRequest(req, res, pathname) {
   sendJson(res, 404, { error: "API route not found." });
 }
 
-function createAppServer() {
-  initDatabase();
+function createAppServer(options = {}) {
+  initDatabase(options.dbPath);
 
   return http.createServer(async (req, res) => {
     try {
@@ -267,7 +306,7 @@ function createAppServer() {
       const pathname = parsedUrl.pathname;
 
       if (pathname.startsWith("/api/")) {
-        await handleApiRequest(req, res, pathname);
+        await handleApiRequest(req, res, parsedUrl);
         return;
       }
 
@@ -291,8 +330,10 @@ if (require.main === module) {
   const server = createAppServer();
   server.listen(PORT, HOST, () => {
     const stats = getDatabaseStats();
-    console.log(`Power BI Curriculum Tracker running at http://${HOST}:${PORT}`);
-    console.log(`SQLite DB: ${stats.dbPath} (${stats.paths} paths, ${stats.modules} modules, ${stats.units} units, ${stats.users} users)`);
+    console.log(`Data Analysis & Science Curriculum Hub running at http://${HOST}:${PORT}`);
+    console.log(
+      `SQLite DB: ${stats.dbPath} (${stats.courses} courses, ${stats.paths} paths, ${stats.modules} modules, ${stats.units} units, ${stats.users} users)`
+    );
   });
 
   const shutdown = () => {

@@ -1,0 +1,212 @@
+{
+  "id": "interview-four-week-coding-python",
+  "slug": "interview-four-week-coding-python",
+  "title": "Four-Week Coding Interview Prep in Python",
+  "shortTitle": "4-Week Coding Prep (Python)",
+  "subtitle": "CodeSignal Learn • 4 Weekly Courses from Strings & Matrices to Graphs & DP",
+  "description": "Structured 4-week Python algorithmic coding interview roadmap progressing from strings and matrices through linked lists, binary trees, recursion, dynamic programming, hash maps, heaps, graphs, and bit manipulation.",
+  "category": "Interview Preparation",
+  "provider": "CodeSignal",
+  "level": "Intermediate",
+  "badge": "4 Weeks • Python DSA",
+  "icon": "code",
+  "sortOrder": 17,
+  "features": {
+    "hasTracks": false,
+    "hasXp": false,
+    "hasDurations": false,
+    "hasSharedModules": false
+  },
+  "externalLinks": [
+    {
+      "label": "Open on CodeSignal",
+      "url": "https://codesignal.com/learn/paths/four-week-coding-interview-prep-in-python",
+      "primary": true
+    }
+  ],
+  "tracks": [],
+  "syncBanner": null,
+  "paths": [
+    {
+      "id": "p-interview-four-week-coding-python-roadmap",
+      "track": "default",
+      "badge": "4-Week Python DSA Plan",
+      "title": "Weekly Coding Interview Progression",
+      "durationText": "",
+      "xp": null,
+      "url": "https://codesignal.com/learn/paths/four-week-coding-interview-prep-in-python",
+      "moduleIds": [
+        "m-interview-four-week-coding-python-w1",
+        "m-interview-four-week-coding-python-w2",
+        "m-interview-four-week-coding-python-w3",
+        "m-interview-four-week-coding-python-w4"
+      ]
+    }
+  ],
+  "modules": {
+    "m-interview-four-week-coding-python-w1": {
+      "id": "m-interview-four-week-coding-python-w1",
+      "title": "Week 1: Easy Interview Coding Practice in Python",
+      "durationText": "",
+      "minutes": 0,
+      "xp": null,
+      "isShared": false,
+      "url": "https://codesignal.com/learn/paths/four-week-coding-interview-prep-in-python",
+      "units": [
+        {
+          "id": "u-interview-four-week-coding-python-w1-1",
+          "num": 1,
+          "title": "String manipulation without built-ins (case transforms, vowels, palindromes)",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/four-week-coding-interview-prep-in-python"
+        },
+        {
+          "id": "u-interview-four-week-coding-python-w1-2",
+          "num": 2,
+          "title": "Core list and array traversal patterns",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/four-week-coding-interview-prep-in-python"
+        },
+        {
+          "id": "u-interview-four-week-coding-python-w1-3",
+          "num": 3,
+          "title": "Standard math algorithms (prime checks & number ops)",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/four-week-coding-interview-prep-in-python"
+        }
+      ]
+    },
+    "m-interview-four-week-coding-python-w2": {
+      "id": "m-interview-four-week-coding-python-w2",
+      "title": "Week 2: Interview Practice with Classic Coding Questions in Python",
+      "durationText": "",
+      "minutes": 0,
+      "xp": null,
+      "isShared": false,
+      "url": "https://codesignal.com/learn/paths/four-week-coding-interview-prep-in-python",
+      "units": [
+        {
+          "id": "u-interview-four-week-coding-python-w2-1",
+          "num": 1,
+          "title": "2D Matrix problems (Toeplitz matrices & sorted matrix search)",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/four-week-coding-interview-prep-in-python"
+        },
+        {
+          "id": "u-interview-four-week-coding-python-w2-2",
+          "num": 2,
+          "title": "Advanced array manipulation and array rotations",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/four-week-coding-interview-prep-in-python"
+        },
+        {
+          "id": "u-interview-four-week-coding-python-w2-3",
+          "num": 3,
+          "title": "Prefix matching & longest common prefix algorithms",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/four-week-coding-interview-prep-in-python"
+        }
+      ]
+    },
+    "m-interview-four-week-coding-python-w3": {
+      "id": "m-interview-four-week-coding-python-w3",
+      "title": "Week 3: Getting Deep into Complex Algorithms for Interviews with Python",
+      "durationText": "",
+      "minutes": 0,
+      "xp": null,
+      "isShared": false,
+      "url": "https://codesignal.com/learn/paths/four-week-coding-interview-prep-in-python",
+      "units": [
+        {
+          "id": "u-interview-four-week-coding-python-w3-1",
+          "num": 1,
+          "title": "Linked lists (palindromes, node swaps, cycle detection, rotations)",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/four-week-coding-interview-prep-in-python"
+        },
+        {
+          "id": "u-interview-four-week-coding-python-w3-2",
+          "num": 2,
+          "title": "Binary tree traversals and tree algorithms",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/four-week-coding-interview-prep-in-python"
+        },
+        {
+          "id": "u-interview-four-week-coding-python-w3-3",
+          "num": 3,
+          "title": "Advanced recursion patterns",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/four-week-coding-interview-prep-in-python"
+        },
+        {
+          "id": "u-interview-four-week-coding-python-w3-4",
+          "num": 4,
+          "title": "Dynamic programming foundations",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/four-week-coding-interview-prep-in-python"
+        }
+      ]
+    },
+    "m-interview-four-week-coding-python-w4": {
+      "id": "m-interview-four-week-coding-python-w4",
+      "title": "Week 4: Interview Prep — The Last Mile in Python",
+      "durationText": "",
+      "minutes": 0,
+      "xp": null,
+      "isShared": false,
+      "url": "https://codesignal.com/learn/paths/four-week-coding-interview-prep-in-python",
+      "units": [
+        {
+          "id": "u-interview-four-week-coding-python-w4-1",
+          "num": 1,
+          "title": "Hash tables and hash maps in interview practice",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/four-week-coding-interview-prep-in-python"
+        },
+        {
+          "id": "u-interview-four-week-coding-python-w4-2",
+          "num": 2,
+          "title": "Heaps and priority queues (heapq)",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/four-week-coding-interview-prep-in-python"
+        },
+        {
+          "id": "u-interview-four-week-coding-python-w4-3",
+          "num": 3,
+          "title": "Graph algorithms & shortest paths (Dijkstra's algorithm)",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/four-week-coding-interview-prep-in-python"
+        },
+        {
+          "id": "u-interview-four-week-coding-python-w4-4",
+          "num": 4,
+          "title": "String-searching algorithms",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/four-week-coding-interview-prep-in-python"
+        },
+        {
+          "id": "u-interview-four-week-coding-python-w4-5",
+          "num": 5,
+          "title": "Bit manipulation (masking, setting/clearing, counting set bits)",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/four-week-coding-interview-prep-in-python"
+        }
+      ]
+    }
+  }
+}

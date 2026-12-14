@@ -1,0 +1,315 @@
+{
+  "id": "codesignal-journey-data-science-python",
+  "slug": "codesignal-journey-data-science-python",
+  "title": "Journey into Data Science with Python",
+  "shortTitle": "Journey into Data Science",
+  "subtitle": "7 Courses • Titanic EDA, Time Series, Hypothesis Testing & Scikit-Learn ML",
+  "description": "Intermediate CodeSignal Learn path (~28 hours, 200+ interactive practices) progressing from NumPy/Pandas and Titanic visualization through Airline time-series analysis, hypothesis testing, and supervised/unsupervised machine learning.",
+  "category": "CodeSignal",
+  "provider": "CodeSignal",
+  "level": "Intermediate",
+  "badge": "7 Courses • ~28h",
+  "icon": "code",
+  "sortOrder": 7,
+  "features": {
+    "hasTracks": false,
+    "hasXp": false,
+    "hasDurations": false,
+    "hasSharedModules": false
+  },
+  "externalLinks": [
+    {
+      "label": "Open on CodeSignal",
+      "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python",
+      "primary": true
+    }
+  ],
+  "tracks": [],
+  "syncBanner": null,
+  "paths": [
+    {
+      "id": "p-codesignal-journey-data-science-python-eda",
+      "track": "default",
+      "badge": "Courses 1–5 • Analytics & Statistics",
+      "title": "Data Wrangling, Visualization, Time Series & Inference",
+      "durationText": "",
+      "xp": null,
+      "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python",
+      "moduleIds": [
+        "m-codesignal-journey-data-science-python-c1",
+        "m-codesignal-journey-data-science-python-c2",
+        "m-codesignal-journey-data-science-python-c3",
+        "m-codesignal-journey-data-science-python-c4",
+        "m-codesignal-journey-data-science-python-c5"
+      ]
+    },
+    {
+      "id": "p-codesignal-journey-data-science-python-ml",
+      "track": "default",
+      "badge": "Courses 6–7 • Machine Learning",
+      "title": "Supervised & Unsupervised Machine Learning",
+      "durationText": "",
+      "xp": null,
+      "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python",
+      "moduleIds": [
+        "m-codesignal-journey-data-science-python-c6",
+        "m-codesignal-journey-data-science-python-c7"
+      ]
+    }
+  ],
+  "modules": {
+    "m-codesignal-journey-data-science-python-c1": {
+      "id": "m-codesignal-journey-data-science-python-c1",
+      "title": "Course 1: Basics of NumPy and Pandas with Titanic Dataset",
+      "durationText": "",
+      "minutes": 0,
+      "xp": null,
+      "isShared": false,
+      "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python",
+      "units": [
+        {
+          "id": "u-codesignal-journey-data-science-python-c1-1",
+          "num": 1,
+          "title": "Python lambda functions and dictionaries refresher",
+          "minutes": 0,
+          "unitType": "lesson",
+          "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python"
+        },
+        {
+          "id": "u-codesignal-journey-data-science-python-c1-2",
+          "num": 2,
+          "title": "NumPy array creation, reshaping, slicing, and math ops",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python"
+        },
+        {
+          "id": "u-codesignal-journey-data-science-python-c1-3",
+          "num": 3,
+          "title": "Titanic DataFrame exploration and conditional filtering",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python"
+        },
+        {
+          "id": "u-codesignal-journey-data-science-python-c1-4",
+          "num": 4,
+          "title": "Descriptive statistics on Titanic passenger data",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python"
+        }
+      ]
+    },
+    "m-codesignal-journey-data-science-python-c2": {
+      "id": "m-codesignal-journey-data-science-python-c2",
+      "title": "Course 2: Intro to Data Visualization with Titanic",
+      "durationText": "",
+      "minutes": 0,
+      "xp": null,
+      "isShared": false,
+      "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python",
+      "units": [
+        {
+          "id": "u-codesignal-journey-data-science-python-c2-1",
+          "num": 1,
+          "title": "Principles of effective data visualization",
+          "minutes": 0,
+          "unitType": "lesson",
+          "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python"
+        },
+        {
+          "id": "u-codesignal-journey-data-science-python-c2-2",
+          "num": 2,
+          "title": "Plotting distributions and categorical survival breakdowns",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python"
+        },
+        {
+          "id": "u-codesignal-journey-data-science-python-c2-3",
+          "num": 3,
+          "title": "Visualizing passenger class, age, and feature correlations",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python"
+        }
+      ]
+    },
+    "m-codesignal-journey-data-science-python-c3": {
+      "id": "m-codesignal-journey-data-science-python-c3",
+      "title": "Course 3: Intro to Time Series Analysis with Airline Data",
+      "durationText": "",
+      "minutes": 0,
+      "xp": null,
+      "isShared": false,
+      "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python",
+      "units": [
+        {
+          "id": "u-codesignal-journey-data-science-python-c3-1",
+          "num": 1,
+          "title": "Handling datetime objects and time-indexed Pandas data",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python"
+        },
+        {
+          "id": "u-codesignal-journey-data-science-python-c3-2",
+          "num": 2,
+          "title": "Analyzing air travel growth trends and seasonality",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python"
+        },
+        {
+          "id": "u-codesignal-journey-data-science-python-c3-3",
+          "num": 3,
+          "title": "Time-series visualization and trajectory forecasting",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python"
+        }
+      ]
+    },
+    "m-codesignal-journey-data-science-python-c4": {
+      "id": "m-codesignal-journey-data-science-python-c4",
+      "title": "Course 4: Advanced Preprocessing and Collecting Techniques",
+      "durationText": "",
+      "minutes": 0,
+      "xp": null,
+      "isShared": false,
+      "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python",
+      "units": [
+        {
+          "id": "u-codesignal-journey-data-science-python-c4-1",
+          "num": 1,
+          "title": "Merging, joining, and concatenating multi-table DataFrames",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python"
+        },
+        {
+          "id": "u-codesignal-journey-data-science-python-c4-2",
+          "num": 2,
+          "title": "Advanced groupby aggregations and missing-value imputation",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python"
+        },
+        {
+          "id": "u-codesignal-journey-data-science-python-c4-3",
+          "num": 3,
+          "title": "Feature transformations for downstream ML modeling",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python"
+        }
+      ]
+    },
+    "m-codesignal-journey-data-science-python-c5": {
+      "id": "m-codesignal-journey-data-science-python-c5",
+      "title": "Course 5: Hypothesis Testing with Python",
+      "durationText": "",
+      "minutes": 0,
+      "xp": null,
+      "isShared": false,
+      "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python",
+      "units": [
+        {
+          "id": "u-codesignal-journey-data-science-python-c5-1",
+          "num": 1,
+          "title": "Executing statistical hypothesis tests in Python",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python"
+        },
+        {
+          "id": "u-codesignal-journey-data-science-python-c5-2",
+          "num": 2,
+          "title": "Evaluating p-values, confidence intervals, and significance",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python"
+        }
+      ]
+    },
+    "m-codesignal-journey-data-science-python-c6": {
+      "id": "m-codesignal-journey-data-science-python-c6",
+      "title": "Course 6: Introduction to Supervised Machine Learning",
+      "durationText": "",
+      "minutes": 0,
+      "xp": null,
+      "isShared": false,
+      "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python",
+      "units": [
+        {
+          "id": "u-codesignal-journey-data-science-python-c6-1",
+          "num": 1,
+          "title": "End-to-end scikit-learn machine learning workflow",
+          "minutes": 0,
+          "unitType": "lesson",
+          "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python"
+        },
+        {
+          "id": "u-codesignal-journey-data-science-python-c6-2",
+          "num": 2,
+          "title": "Linear Regression for continuous target prediction",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python"
+        },
+        {
+          "id": "u-codesignal-journey-data-science-python-c6-3",
+          "num": 3,
+          "title": "Logistic Regression for binary classification",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python"
+        },
+        {
+          "id": "u-codesignal-journey-data-science-python-c6-4",
+          "num": 4,
+          "title": "Model evaluation metrics and feature importance analysis",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python"
+        }
+      ]
+    },
+    "m-codesignal-journey-data-science-python-c7": {
+      "id": "m-codesignal-journey-data-science-python-c7",
+      "title": "Course 7: Intro to Unsupervised Machine Learning",
+      "durationText": "",
+      "minutes": 0,
+      "xp": null,
+      "isShared": false,
+      "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python",
+      "units": [
+        {
+          "id": "u-codesignal-journey-data-science-python-c7-1",
+          "num": 1,
+          "title": "Unsupervised learning paradigms and pattern discovery",
+          "minutes": 0,
+          "unitType": "lesson",
+          "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python"
+        },
+        {
+          "id": "u-codesignal-journey-data-science-python-c7-2",
+          "num": 2,
+          "title": "Clustering methods on unlabeled datasets",
+          "minutes": 0,
+          "unitType": "lab",
+          "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python"
+        },
+        {
+          "id": "u-codesignal-journey-data-science-python-c7-3",
+          "num": 3,
+          "title": "Dimensionality reduction and cluster interpretation (Iris dataset)",
+          "minutes": 0,
+          "unitType": "project",
+          "url": "https://codesignal.com/learn/paths/journey-into-data-science-with-python"
+        }
+      ]
+    }
+  }
+}
