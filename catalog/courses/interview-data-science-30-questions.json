@@ -3,18 +3,18 @@
   "slug": "interview-data-science-30-questions",
   "title": "Data Science Interview Preparation",
   "shortTitle": "Data Science Interview Prep (30 Qs)",
-  "subtitle": "CodeSignal Guide • 30 Questions across Python, SQL, ML, Stats & A/B Testing",
-  "description": "Comprehensive Data Science interview checklist covering basic and senior concepts, Python/Pandas/SQL/Big Data, machine learning & AI, statistics/probability, A/B testing, and non-technical communication.",
+  "subtitle": "CodeSignal Guide • ~2h 30m • 30 Questions across Python, SQL, ML, Stats & A/B Testing",
+  "description": "Comprehensive Data Science interview checklist (~2h 30m active study) covering basic and senior concepts, Python/Pandas/SQL/Big Data, machine learning & AI, statistics/probability, A/B testing, and non-technical communication.",
   "category": "Interview Preparation",
   "provider": "CodeSignal",
   "level": "Basic to Senior",
-  "badge": "30 DS Questions",
+  "badge": "30 Qs • 2h 30m",
   "icon": "briefcase",
   "sortOrder": 14,
   "features": {
     "hasTracks": false,
     "hasXp": false,
-    "hasDurations": false,
+    "hasDurations": true,
     "hasSharedModules": false
   },
   "externalLinks": [
@@ -32,7 +32,7 @@
       "track": "default",
       "badge": "Interview Study Guide • 4 Modules",
       "title": "30 Data Science Interview Questions Breakdown",
-      "durationText": "",
+      "durationText": "2 hr 30 min",
       "xp": null,
       "url": "https://codesignal.com/blog/30-data-science-interview-questions-basic-to-senior-level/",
       "moduleIds": [
@@ -47,8 +47,8 @@
     "m-interview-data-science-30-questions-m1": {
       "id": "m-interview-data-science-30-questions-m1",
       "title": "Core Conceptual Questions (Basic & Advanced)",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "35 min",
+      "minutes": 35,
       "xp": null,
       "isShared": false,
       "url": "https://codesignal.com/blog/30-data-science-interview-questions-basic-to-senior-level/",
@@ -57,7 +57,7 @@
           "id": "u-interview-data-science-30-questions-m1-1",
           "num": 1,
           "title": "Role expectations & interview overview",
-          "minutes": 0,
+          "minutes": 5,
           "unitType": "reading",
           "url": "https://codesignal.com/blog/30-data-science-interview-questions-basic-to-senior-level/"
         },
@@ -65,7 +65,7 @@
           "id": "u-interview-data-science-30-questions-m1-2",
           "num": 2,
           "title": "Basic-level Data Science questions",
-          "minutes": 0,
+          "minutes": 15,
           "unitType": "quiz",
           "url": "https://codesignal.com/blog/30-data-science-interview-questions-basic-to-senior-level/"
         },
@@ -73,7 +73,7 @@
           "id": "u-interview-data-science-30-questions-m1-3",
           "num": 3,
           "title": "Advanced / Senior-level Data Science questions",
-          "minutes": 0,
+          "minutes": 15,
           "unitType": "quiz",
           "url": "https://codesignal.com/blog/30-data-science-interview-questions-basic-to-senior-level/"
         }
@@ -82,8 +82,8 @@
     "m-interview-data-science-30-questions-m2": {
       "id": "m-interview-data-science-30-questions-m2",
       "title": "Technical Tools: Python, Pandas, R, SQL & Big Data",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "45 min",
+      "minutes": 45,
       "xp": null,
       "isShared": false,
       "url": "https://codesignal.com/blog/30-data-science-interview-questions-basic-to-senior-level/",
@@ -92,7 +92,7 @@
           "id": "u-interview-data-science-30-questions-m2-1",
           "num": 1,
           "title": "Python & Pandas data science interview questions",
-          "minutes": 0,
+          "minutes": 15,
           "unitType": "lab",
           "url": "https://codesignal.com/blog/30-data-science-interview-questions-basic-to-senior-level/"
         },
@@ -100,7 +100,7 @@
           "id": "u-interview-data-science-30-questions-m2-2",
           "num": 2,
           "title": "SQL questions tailored for data science interviews",
-          "minutes": 0,
+          "minutes": 15,
           "unitType": "lab",
           "url": "https://codesignal.com/blog/30-data-science-interview-questions-basic-to-senior-level/"
         },
@@ -108,7 +108,7 @@
           "id": "u-interview-data-science-30-questions-m2-3",
           "num": 3,
           "title": "R and Big Data engineering interview questions",
-          "minutes": 0,
+          "minutes": 15,
           "unitType": "quiz",
           "url": "https://codesignal.com/blog/30-data-science-interview-questions-basic-to-senior-level/"
         }
@@ -117,8 +117,8 @@
     "m-interview-data-science-30-questions-m3": {
       "id": "m-interview-data-science-30-questions-m3",
       "title": "Modeling, Statistics & Experimentation",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "55 min",
+      "minutes": 55,
       "xp": null,
       "isShared": false,
       "url": "https://codesignal.com/blog/30-data-science-interview-questions-basic-to-senior-level/",
@@ -127,7 +127,7 @@
           "id": "u-interview-data-science-30-questions-m3-1",
           "num": 1,
           "title": "Machine Learning, AI & automation questions",
-          "minutes": 0,
+          "minutes": 15,
           "unitType": "quiz",
           "url": "https://codesignal.com/blog/30-data-science-interview-questions-basic-to-senior-level/"
         },
@@ -135,7 +135,7 @@
           "id": "u-interview-data-science-30-questions-m3-2",
           "num": 2,
           "title": "Data collection & data processing pipeline questions",
-          "minutes": 0,
+          "minutes": 10,
           "unitType": "quiz",
           "url": "https://codesignal.com/blog/30-data-science-interview-questions-basic-to-senior-level/"
         },
@@ -143,7 +143,7 @@
           "id": "u-interview-data-science-30-questions-m3-3",
           "num": 3,
           "title": "Statistics & probability interview questions",
-          "minutes": 0,
+          "minutes": 15,
           "unitType": "quiz",
           "url": "https://codesignal.com/blog/30-data-science-interview-questions-basic-to-senior-level/"
         },
@@ -151,7 +151,7 @@
           "id": "u-interview-data-science-30-questions-m3-4",
           "num": 4,
           "title": "A/B testing and experimentation questions",
-          "minutes": 0,
+          "minutes": 15,
           "unitType": "quiz",
           "url": "https://codesignal.com/blog/30-data-science-interview-questions-basic-to-senior-level/"
         }
@@ -160,8 +160,8 @@
     "m-interview-data-science-30-questions-m4": {
       "id": "m-interview-data-science-30-questions-m4",
       "title": "Non-Technical & Stakeholder Communication",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "15 min",
+      "minutes": 15,
       "xp": null,
       "isShared": false,
       "url": "https://codesignal.com/blog/30-data-science-interview-questions-basic-to-senior-level/",
@@ -170,7 +170,7 @@
           "id": "u-interview-data-science-30-questions-m4-1",
           "num": 1,
           "title": "Non-technical behavioral & business-impact storytelling",
-          "minutes": 0,
+          "minutes": 15,
           "unitType": "reading",
           "url": "https://codesignal.com/blog/30-data-science-interview-questions-basic-to-senior-level/"
         }

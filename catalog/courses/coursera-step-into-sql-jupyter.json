@@ -3,18 +3,18 @@
   "slug": "coursera-step-into-sql-jupyter",
   "title": "Step Into SQL with Jupyter Notebooks",
   "shortTitle": "SQL with Jupyter Notebooks",
-  "subtitle": "2 Modules • Relational Databases, MySQL Queries & Git Version Control",
-  "description": "Introductory SQL course using MySQL inside Jupyter Notebooks to query relational tables, filter data with logical operators, and version control analytical SQL workflows with Git.",
+  "subtitle": "2 Modules • ~8 Hours • Relational Databases, MySQL Queries & Git Version Control",
+  "description": "Introductory 8-hour SQL course using MySQL inside Jupyter Notebooks to query relational tables, filter data with logical operators, and version control analytical SQL workflows with Git.",
   "category": "Coursera",
   "provider": "Coursera",
   "level": "Beginner",
-  "badge": "2 Modules • SQL & Git",
+  "badge": "2 Modules • 8h",
   "icon": "database",
   "sortOrder": 5,
   "features": {
     "hasTracks": false,
     "hasXp": false,
-    "hasDurations": false,
+    "hasDurations": true,
     "hasSharedModules": false
   },
   "externalLinks": [
@@ -32,7 +32,7 @@
       "track": "default",
       "badge": "Core Syllabus • 2 Modules",
       "title": "SQL Querying & Version Control",
-      "durationText": "",
+      "durationText": "8 hr",
       "xp": null,
       "url": "https://www.coursera.org/learn/step-into-sql-with-jupyter-notebooks",
       "moduleIds": [
@@ -45,8 +45,8 @@
     "m-coursera-step-into-sql-jupyter-m1": {
       "id": "m-coursera-step-into-sql-jupyter-m1",
       "title": "Module 1: Introduction to SQL and Environment Setup",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "4 hr 30 min",
+      "minutes": 270,
       "xp": null,
       "isShared": false,
       "url": "https://www.coursera.org/learn/step-into-sql-with-jupyter-notebooks",
@@ -55,7 +55,7 @@
           "id": "u-coursera-step-into-sql-jupyter-m1-1",
           "num": 1,
           "title": "Relational database concepts: tables, schemas, and relationships",
-          "minutes": 0,
+          "minutes": 45,
           "unitType": "lesson",
           "url": "https://www.coursera.org/learn/step-into-sql-with-jupyter-notebooks"
         },
@@ -63,7 +63,7 @@
           "id": "u-coursera-step-into-sql-jupyter-m1-2",
           "num": 2,
           "title": "Running MySQL queries inside Jupyter Notebooks",
-          "minutes": 0,
+          "minutes": 60,
           "unitType": "lab",
           "url": "https://www.coursera.org/learn/step-into-sql-with-jupyter-notebooks"
         },
@@ -71,7 +71,7 @@
           "id": "u-coursera-step-into-sql-jupyter-m1-3",
           "num": 3,
           "title": "Retrieving records with SELECT statements",
-          "minutes": 0,
+          "minutes": 60,
           "unitType": "lab",
           "url": "https://www.coursera.org/learn/step-into-sql-with-jupyter-notebooks"
         },
@@ -79,7 +79,7 @@
           "id": "u-coursera-step-into-sql-jupyter-m1-4",
           "num": 4,
           "title": "Filtering with WHERE and logical operators (AND, OR, NOT, IN)",
-          "minutes": 0,
+          "minutes": 60,
           "unitType": "lab",
           "url": "https://www.coursera.org/learn/step-into-sql-with-jupyter-notebooks"
         },
@@ -87,7 +87,7 @@
           "id": "u-coursera-step-into-sql-jupyter-m1-5",
           "num": 5,
           "title": "Module 1 Assessment",
-          "minutes": 0,
+          "minutes": 45,
           "unitType": "quiz",
           "url": "https://www.coursera.org/learn/step-into-sql-with-jupyter-notebooks"
         }
@@ -96,8 +96,8 @@
     "m-coursera-step-into-sql-jupyter-m2": {
       "id": "m-coursera-step-into-sql-jupyter-m2",
       "title": "Module 2: Version Control Basics with Git",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "3 hr 30 min",
+      "minutes": 210,
       "xp": null,
       "isShared": false,
       "url": "https://www.coursera.org/learn/step-into-sql-with-jupyter-notebooks",
@@ -106,7 +106,7 @@
           "id": "u-coursera-step-into-sql-jupyter-m2-1",
           "num": 1,
           "title": "Why version control matters for collaborative SQL projects",
-          "minutes": 0,
+          "minutes": 30,
           "unitType": "lesson",
           "url": "https://www.coursera.org/learn/step-into-sql-with-jupyter-notebooks"
         },
@@ -114,7 +114,7 @@
           "id": "u-coursera-step-into-sql-jupyter-m2-2",
           "num": 2,
           "title": "Integrating Git commands: init, stage, commit, and status",
-          "minutes": 0,
+          "minutes": 60,
           "unitType": "lab",
           "url": "https://www.coursera.org/learn/step-into-sql-with-jupyter-notebooks"
         },
@@ -122,7 +122,7 @@
           "id": "u-coursera-step-into-sql-jupyter-m2-3",
           "num": 3,
           "title": "Branching and collaborating via GitHub",
-          "minutes": 0,
+          "minutes": 60,
           "unitType": "lab",
           "url": "https://www.coursera.org/learn/step-into-sql-with-jupyter-notebooks"
         },
@@ -130,7 +130,7 @@
           "id": "u-coursera-step-into-sql-jupyter-m2-4",
           "num": 4,
           "title": "Documentation best practices & Module 2 Assessment",
-          "minutes": 0,
+          "minutes": 60,
           "unitType": "quiz",
           "url": "https://www.coursera.org/learn/step-into-sql-with-jupyter-notebooks"
         }

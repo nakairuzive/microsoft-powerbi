@@ -308,6 +308,7 @@ export function renderDashboardView(container, { onSavePrefs, onOpenResetAll }) 
           <span class="text-surface-muted tabular-nums"><strong class="text-pine-950">${globalStats.coursesCompleted}/${globalStats.totalCourses}</strong> courses</span>
           <span class="text-surface-muted tabular-nums"><strong class="text-pine-950">${globalStats.doneUnits}/${globalStats.totalUnits}</strong> units</span>
           <span class="text-surface-muted tabular-nums hidden sm:inline"><strong class="text-pine-950">${globalStats.doneModules}/${globalStats.totalModules}</strong> modules</span>
+          <span class="text-surface-muted tabular-nums">Remaining: <strong class="text-pine-950">${formatMinutes(globalStats.remainingMinutes)}</strong></span>
         </div>
         <div class="flex items-center gap-2 flex-1 max-w-[160px] min-w-[90px]">
           <div class="w-full h-2 bg-pine-200 rounded-full overflow-hidden">
@@ -352,7 +353,7 @@ export function renderDashboardView(container, { onSavePrefs, onOpenResetAll }) 
           </div>
 
           <div class="col-span-2 lg:col-span-1 bg-white border border-surface-border rounded-xl px-3.5 py-2.5">
-            <div class="text-[11px] font-semibold uppercase tracking-wider text-surface-muted">Timed Remaining</div>
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-surface-muted">Remaining Time</div>
             <div class="text-lg sm:text-xl font-bold text-pine-950 mt-0.5 tabular-nums">
               ${formatMinutes(globalStats.remainingMinutes)}
               <span class="text-surface-muted font-normal text-xs">/ ${formatMinutes(globalStats.totalMinutes)}</span>

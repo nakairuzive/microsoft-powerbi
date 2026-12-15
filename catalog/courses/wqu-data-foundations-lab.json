@@ -3,18 +3,18 @@
   "slug": "wqu-data-foundations-lab",
   "title": "Data Foundations Lab",
   "shortTitle": "WQU Data Foundations Lab",
-  "subtitle": "WorldQuant University • 2 Sequential Units & 8 Hands-On Data Projects",
-  "description": "Tuition-free, self-paced WorldQuant University lab bridging foundational Python/statistics to messy real-world data wrangling, data quality judgment, validation rules, and reproducible pipelines.",
+  "subtitle": "WorldQuant University • ~80 Hours • 2 Sequential Units & 8 Hands-On Data Projects",
+  "description": "Tuition-free, self-paced WorldQuant University lab (10–16 weeks at 6–8h/wk, ~80h total) bridging foundational Python/statistics to messy real-world data wrangling, data quality judgment, validation rules, and reproducible pipelines.",
   "category": "WorldQuant University",
   "provider": "WorldQuant University",
   "level": "Beginner to Intermediate",
-  "badge": "2 Units • 8 Projects",
+  "badge": "8 Projects • 80h",
   "icon": "database",
   "sortOrder": 10,
   "features": {
     "hasTracks": false,
     "hasXp": false,
-    "hasDurations": false,
+    "hasDurations": true,
     "hasSharedModules": false
   },
   "externalLinks": [
@@ -32,7 +32,7 @@
       "track": "default",
       "badge": "Unit 1 • Core Wrangling & Exploration",
       "title": "Unit 1: Core Data Wrangling & Exploration (Projects 1–4)",
-      "durationText": "",
+      "durationText": "40 hr",
       "xp": null,
       "url": "https://www.wqu.edu/data-foundations-lab",
       "moduleIds": [
@@ -47,7 +47,7 @@
       "track": "default",
       "badge": "Unit 2 • Quality & Pipeline Reproducibility",
       "title": "Unit 2: Data Quality Judgment & Reproducible Pipelines (Projects 5–8)",
-      "durationText": "",
+      "durationText": "40 hr",
       "xp": null,
       "url": "https://www.wqu.edu/data-foundations-lab",
       "moduleIds": [
@@ -62,8 +62,8 @@
     "m-wqu-data-foundations-lab-p1": {
       "id": "m-wqu-data-foundations-lab-p1",
       "title": "Project 1: Raw Data Ingestion & File Formatting",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "10 hr",
+      "minutes": 600,
       "xp": null,
       "isShared": false,
       "url": "https://www.wqu.edu/data-foundations-lab",
@@ -72,7 +72,7 @@
           "id": "u-wqu-data-foundations-lab-p1-1",
           "num": 1,
           "title": "Loading raw real-world data files in Jupyter",
-          "minutes": 0,
+          "minutes": 180,
           "unitType": "lab",
           "url": "https://www.wqu.edu/data-foundations-lab"
         },
@@ -80,7 +80,7 @@
           "id": "u-wqu-data-foundations-lab-p1-2",
           "num": 2,
           "title": "Inspecting structural inconsistencies & data types",
-          "minutes": 0,
+          "minutes": 180,
           "unitType": "lab",
           "url": "https://www.wqu.edu/data-foundations-lab"
         },
@@ -88,7 +88,7 @@
           "id": "u-wqu-data-foundations-lab-p1-3",
           "num": 3,
           "title": "Project 1 Graded Assignment",
-          "minutes": 0,
+          "minutes": 240,
           "unitType": "project",
           "url": "https://www.wqu.edu/data-foundations-lab"
         }
@@ -97,8 +97,8 @@
     "m-wqu-data-foundations-lab-p2": {
       "id": "m-wqu-data-foundations-lab-p2",
       "title": "Project 2: Cleaning Missing Values & Corrupt Records",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "10 hr",
+      "minutes": 600,
       "xp": null,
       "isShared": false,
       "url": "https://www.wqu.edu/data-foundations-lab",
@@ -107,7 +107,7 @@
           "id": "u-wqu-data-foundations-lab-p2-1",
           "num": 1,
           "title": "Diagnosing missingness patterns and impossible sensor metrics",
-          "minutes": 0,
+          "minutes": 180,
           "unitType": "lab",
           "url": "https://www.wqu.edu/data-foundations-lab"
         },
@@ -115,7 +115,7 @@
           "id": "u-wqu-data-foundations-lab-p2-2",
           "num": 2,
           "title": "Applying reproducible data cleaning transformations",
-          "minutes": 0,
+          "minutes": 180,
           "unitType": "lab",
           "url": "https://www.wqu.edu/data-foundations-lab"
         },
@@ -123,7 +123,7 @@
           "id": "u-wqu-data-foundations-lab-p2-3",
           "num": 3,
           "title": "Project 2 Graded Assignment",
-          "minutes": 0,
+          "minutes": 240,
           "unitType": "project",
           "url": "https://www.wqu.edu/data-foundations-lab"
         }
@@ -132,8 +132,8 @@
     "m-wqu-data-foundations-lab-p3": {
       "id": "m-wqu-data-foundations-lab-p3",
       "title": "Project 3: Combining Multi-Source Tabular Datasets",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "10 hr",
+      "minutes": 600,
       "xp": null,
       "isShared": false,
       "url": "https://www.wqu.edu/data-foundations-lab",
@@ -142,7 +142,7 @@
           "id": "u-wqu-data-foundations-lab-p3-1",
           "num": 1,
           "title": "Aligning schemas and merging heterogeneous data tables",
-          "minutes": 0,
+          "minutes": 180,
           "unitType": "lab",
           "url": "https://www.wqu.edu/data-foundations-lab"
         },
@@ -150,7 +150,7 @@
           "id": "u-wqu-data-foundations-lab-p3-2",
           "num": 2,
           "title": "Resolving duplicate keys and join integrity issues",
-          "minutes": 0,
+          "minutes": 180,
           "unitType": "lab",
           "url": "https://www.wqu.edu/data-foundations-lab"
         },
@@ -158,7 +158,7 @@
           "id": "u-wqu-data-foundations-lab-p3-3",
           "num": 3,
           "title": "Project 3 Graded Assignment",
-          "minutes": 0,
+          "minutes": 240,
           "unitType": "project",
           "url": "https://www.wqu.edu/data-foundations-lab"
         }
@@ -167,8 +167,8 @@
     "m-wqu-data-foundations-lab-p4": {
       "id": "m-wqu-data-foundations-lab-p4",
       "title": "Project 4: Foundational Exploratory Data Analysis & Visualization",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "10 hr",
+      "minutes": 600,
       "xp": null,
       "isShared": false,
       "url": "https://www.wqu.edu/data-foundations-lab",
@@ -177,7 +177,7 @@
           "id": "u-wqu-data-foundations-lab-p4-1",
           "num": 1,
           "title": "Summary statistics and distribution profiling",
-          "minutes": 0,
+          "minutes": 180,
           "unitType": "lab",
           "url": "https://www.wqu.edu/data-foundations-lab"
         },
@@ -185,7 +185,7 @@
           "id": "u-wqu-data-foundations-lab-p4-2",
           "num": 2,
           "title": "Visualizing cleaned datasets to uncover patterns",
-          "minutes": 0,
+          "minutes": 180,
           "unitType": "lab",
           "url": "https://www.wqu.edu/data-foundations-lab"
         },
@@ -193,7 +193,7 @@
           "id": "u-wqu-data-foundations-lab-p4-3",
           "num": 3,
           "title": "Project 4 Graded Assignment & Unit 1 Credly Badge",
-          "minutes": 0,
+          "minutes": 240,
           "unitType": "project",
           "url": "https://www.wqu.edu/data-foundations-lab"
         }
@@ -202,8 +202,8 @@
     "m-wqu-data-foundations-lab-p5": {
       "id": "m-wqu-data-foundations-lab-p5",
       "title": "Project 5: Automated Data Quality & Validation Rules",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "10 hr",
+      "minutes": 600,
       "xp": null,
       "isShared": false,
       "url": "https://www.wqu.edu/data-foundations-lab",
@@ -212,7 +212,7 @@
           "id": "u-wqu-data-foundations-lab-p5-1",
           "num": 1,
           "title": "Defining schema checks and programmatic assertions",
-          "minutes": 0,
+          "minutes": 180,
           "unitType": "lab",
           "url": "https://www.wqu.edu/data-foundations-lab"
         },
@@ -220,7 +220,7 @@
           "id": "u-wqu-data-foundations-lab-p5-2",
           "num": 2,
           "title": "Flagging anomalies in operational data feeds",
-          "minutes": 0,
+          "minutes": 180,
           "unitType": "lab",
           "url": "https://www.wqu.edu/data-foundations-lab"
         },
@@ -228,7 +228,7 @@
           "id": "u-wqu-data-foundations-lab-p5-3",
           "num": 3,
           "title": "Project 5 Graded Assignment",
-          "minutes": 0,
+          "minutes": 240,
           "unitType": "project",
           "url": "https://www.wqu.edu/data-foundations-lab"
         }
@@ -237,8 +237,8 @@
     "m-wqu-data-foundations-lab-p6": {
       "id": "m-wqu-data-foundations-lab-p6",
       "title": "Project 6: Transforming Messy Inputs into Analysis-Ready Features",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "10 hr",
+      "minutes": 600,
       "xp": null,
       "isShared": false,
       "url": "https://www.wqu.edu/data-foundations-lab",
@@ -247,7 +247,7 @@
           "id": "u-wqu-data-foundations-lab-p6-1",
           "num": 1,
           "title": "Standardizing text, dates, and numeric scales",
-          "minutes": 0,
+          "minutes": 180,
           "unitType": "lab",
           "url": "https://www.wqu.edu/data-foundations-lab"
         },
@@ -255,7 +255,7 @@
           "id": "u-wqu-data-foundations-lab-p6-2",
           "num": 2,
           "title": "Structuring modular feature transformation functions",
-          "minutes": 0,
+          "minutes": 180,
           "unitType": "lab",
           "url": "https://www.wqu.edu/data-foundations-lab"
         },
@@ -263,7 +263,7 @@
           "id": "u-wqu-data-foundations-lab-p6-3",
           "num": 3,
           "title": "Project 6 Graded Assignment",
-          "minutes": 0,
+          "minutes": 240,
           "unitType": "project",
           "url": "https://www.wqu.edu/data-foundations-lab"
         }
@@ -272,8 +272,8 @@
     "m-wqu-data-foundations-lab-p7": {
       "id": "m-wqu-data-foundations-lab-p7",
       "title": "Project 7: Testing & Debugging Data Pipelines",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "10 hr",
+      "minutes": 600,
       "xp": null,
       "isShared": false,
       "url": "https://www.wqu.edu/data-foundations-lab",
@@ -282,7 +282,7 @@
           "id": "u-wqu-data-foundations-lab-p7-1",
           "num": 1,
           "title": "Handling edge cases and verifying pipeline idempotency",
-          "minutes": 0,
+          "minutes": 180,
           "unitType": "lab",
           "url": "https://www.wqu.edu/data-foundations-lab"
         },
@@ -290,7 +290,7 @@
           "id": "u-wqu-data-foundations-lab-p7-2",
           "num": 2,
           "title": "Documenting data lineage and quality assumptions",
-          "minutes": 0,
+          "minutes": 180,
           "unitType": "lab",
           "url": "https://www.wqu.edu/data-foundations-lab"
         },
@@ -298,7 +298,7 @@
           "id": "u-wqu-data-foundations-lab-p7-3",
           "num": 3,
           "title": "Project 7 Graded Assignment",
-          "minutes": 0,
+          "minutes": 240,
           "unitType": "project",
           "url": "https://www.wqu.edu/data-foundations-lab"
         }
@@ -307,8 +307,8 @@
     "m-wqu-data-foundations-lab-p8": {
       "id": "m-wqu-data-foundations-lab-p8",
       "title": "Project 8: End-to-End Reproducible Data Pipeline Capstone",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "10 hr",
+      "minutes": 600,
       "xp": null,
       "isShared": false,
       "url": "https://www.wqu.edu/data-foundations-lab",
@@ -317,7 +317,7 @@
           "id": "u-wqu-data-foundations-lab-p8-1",
           "num": 1,
           "title": "Building a tested, reproducible preparation workflow",
-          "minutes": 0,
+          "minutes": 420,
           "unitType": "project",
           "url": "https://www.wqu.edu/data-foundations-lab"
         },
@@ -325,7 +325,7 @@
           "id": "u-wqu-data-foundations-lab-p8-2",
           "num": 2,
           "title": "Final verification & Data Foundations Lab Certificate",
-          "minutes": 0,
+          "minutes": 180,
           "unitType": "quiz",
           "url": "https://www.wqu.edu/data-foundations-lab"
         }

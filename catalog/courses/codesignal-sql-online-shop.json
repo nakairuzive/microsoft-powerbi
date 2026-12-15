@@ -3,18 +3,18 @@
   "slug": "codesignal-sql-online-shop",
   "title": "Introduction to SQL with an Online Shop",
   "shortTitle": "SQL with an Online Shop",
-  "subtitle": "4 Courses • MySQL Queries, Joins, Aggregations & Conditional Logic",
-  "description": "Interactive MySQL learning path (~91 practices) built around an e-commerce database covering foundational queries, multi-table joins, aggregate functions, and conditional SQL logic.",
+  "subtitle": "4 Courses • 6 Hours • MySQL Queries, Joins, Aggregations & Conditional Logic",
+  "description": "Interactive 6-hour MySQL learning path (91 practices) built around an e-commerce database covering foundational queries, multi-table joins, aggregate functions, and conditional SQL logic.",
   "category": "CodeSignal",
   "provider": "CodeSignal",
   "level": "Beginner",
-  "badge": "4 Courses • MySQL",
+  "badge": "4 Courses • 6h",
   "icon": "database",
   "sortOrder": 9,
   "features": {
     "hasTracks": false,
     "hasXp": false,
-    "hasDurations": false,
+    "hasDurations": true,
     "hasSharedModules": false
   },
   "externalLinks": [
@@ -32,7 +32,7 @@
       "track": "default",
       "badge": "CodeSignal SQL Path • 4 Courses",
       "title": "E-Commerce MySQL Curriculum",
-      "durationText": "",
+      "durationText": "6 hr",
       "xp": null,
       "url": "https://codesignal.com/learn/paths/introduction-to-sql-with-online-shop",
       "moduleIds": [
@@ -47,8 +47,8 @@
     "m-codesignal-sql-online-shop-c1": {
       "id": "m-codesignal-sql-online-shop-c1",
       "title": "Course 1: Getting Started with SQL",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "1 hr 45 min",
+      "minutes": 105,
       "xp": null,
       "isShared": false,
       "url": "https://codesignal.com/learn/paths/introduction-to-sql-with-online-shop",
@@ -57,7 +57,7 @@
           "id": "u-codesignal-sql-online-shop-c1-1",
           "num": 1,
           "title": "Exploring relational schemas (Categories, Products, Orders)",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "lesson",
           "url": "https://codesignal.com/learn/paths/introduction-to-sql-with-online-shop"
         },
@@ -65,7 +65,7 @@
           "id": "u-codesignal-sql-online-shop-c1-2",
           "num": 2,
           "title": "Writing your first SELECT queries",
-          "minutes": 0,
+          "minutes": 25,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/introduction-to-sql-with-online-shop"
         },
@@ -73,7 +73,7 @@
           "id": "u-codesignal-sql-online-shop-c1-3",
           "num": 3,
           "title": "Filtering rows with WHERE and logical operators (AND, OR)",
-          "minutes": 0,
+          "minutes": 35,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/introduction-to-sql-with-online-shop"
         },
@@ -81,7 +81,7 @@
           "id": "u-codesignal-sql-online-shop-c1-4",
           "num": 4,
           "title": "Sorting query outputs with ORDER BY (ASC / DESC)",
-          "minutes": 0,
+          "minutes": 25,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/introduction-to-sql-with-online-shop"
         }
@@ -90,8 +90,8 @@
     "m-codesignal-sql-online-shop-c2": {
       "id": "m-codesignal-sql-online-shop-c2",
       "title": "Course 2: Learning SQL Joins",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "1 hr 15 min",
+      "minutes": 75,
       "xp": null,
       "isShared": false,
       "url": "https://codesignal.com/learn/paths/introduction-to-sql-with-online-shop",
@@ -100,7 +100,7 @@
           "id": "u-codesignal-sql-online-shop-c2-1",
           "num": 1,
           "title": "Primary keys, foreign keys, and table relationships",
-          "minutes": 0,
+          "minutes": 15,
           "unitType": "lesson",
           "url": "https://codesignal.com/learn/paths/introduction-to-sql-with-online-shop"
         },
@@ -108,7 +108,7 @@
           "id": "u-codesignal-sql-online-shop-c2-2",
           "num": 2,
           "title": "Joining customer, product, and order tables",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/introduction-to-sql-with-online-shop"
         },
@@ -116,7 +116,7 @@
           "id": "u-codesignal-sql-online-shop-c2-3",
           "num": 3,
           "title": "Tracking delivered vs. processed orders across joins",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/introduction-to-sql-with-online-shop"
         },
@@ -124,7 +124,7 @@
           "id": "u-codesignal-sql-online-shop-c2-4",
           "num": 4,
           "title": "Debugging join errors and multi-table filter conditions",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/introduction-to-sql-with-online-shop"
         }
@@ -133,8 +133,8 @@
     "m-codesignal-sql-online-shop-c3": {
       "id": "m-codesignal-sql-online-shop-c3",
       "title": "Course 3: Mastering SQL Functions and Clauses",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "1 hr 40 min",
+      "minutes": 100,
       "xp": null,
       "isShared": false,
       "url": "https://codesignal.com/learn/paths/introduction-to-sql-with-online-shop",
@@ -143,7 +143,7 @@
           "id": "u-codesignal-sql-online-shop-c3-1",
           "num": 1,
           "title": "Counting records and conditional counts with COUNT",
-          "minutes": 0,
+          "minutes": 30,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/introduction-to-sql-with-online-shop"
         },
@@ -151,7 +151,7 @@
           "id": "u-codesignal-sql-online-shop-c3-2",
           "num": 2,
           "title": "Summarizing e-commerce metrics with SUM, AVG, MIN, MAX",
-          "minutes": 0,
+          "minutes": 35,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/introduction-to-sql-with-online-shop"
         },
@@ -159,7 +159,7 @@
           "id": "u-codesignal-sql-online-shop-c3-3",
           "num": 3,
           "title": "Grouping and filtering aggregated logs with GROUP BY & HAVING",
-          "minutes": 0,
+          "minutes": 35,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/introduction-to-sql-with-online-shop"
         }
@@ -168,8 +168,8 @@
     "m-codesignal-sql-online-shop-c4": {
       "id": "m-codesignal-sql-online-shop-c4",
       "title": "Course 4: Advanced Query Techniques and Conditional Logic in SQL",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "1 hr 20 min",
+      "minutes": 80,
       "xp": null,
       "isShared": false,
       "url": "https://codesignal.com/learn/paths/introduction-to-sql-with-online-shop",
@@ -178,7 +178,7 @@
           "id": "u-codesignal-sql-online-shop-c4-1",
           "num": 1,
           "title": "Conditional logic with IF and CASE expressions",
-          "minutes": 0,
+          "minutes": 25,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/introduction-to-sql-with-online-shop"
         },
@@ -186,7 +186,7 @@
           "id": "u-codesignal-sql-online-shop-c4-2",
           "num": 2,
           "title": "Cross-referencing prices, categories, and order statuses",
-          "minutes": 0,
+          "minutes": 25,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/introduction-to-sql-with-online-shop"
         },
@@ -194,7 +194,7 @@
           "id": "u-codesignal-sql-online-shop-c4-3",
           "num": 3,
           "title": "Capstone e-commerce analytical SQL challenges",
-          "minutes": 0,
+          "minutes": 30,
           "unitType": "project",
           "url": "https://codesignal.com/learn/paths/introduction-to-sql-with-online-shop"
         }

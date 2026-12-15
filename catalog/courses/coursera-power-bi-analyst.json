@@ -3,18 +3,18 @@
   "slug": "coursera-power-bi-analyst",
   "title": "Microsoft Power BI Data Analyst Professional Certificate",
   "shortTitle": "Power BI Data Analyst (Coursera)",
-  "subtitle": "8-Course Professional Certificate • Excel, Power Query, DAX & PL-300 Prep",
-  "description": "Comprehensive 8-course Coursera certificate by Microsoft guiding learners from Excel data preparation through Power BI ETL, star-schema modeling, DAX, visual storytelling, deployment, capstone, and PL-300 exam preparation.",
+  "subtitle": "8-Course Professional Certificate • ~188 Hours • Excel, Power Query, DAX & PL-300 Prep",
+  "description": "Comprehensive 8-course Coursera certificate by Microsoft (~188 hours / 5 months at 10h/wk) guiding learners from Excel data preparation through Power BI ETL, star-schema modeling, DAX, visual storytelling, deployment, capstone, and PL-300 exam preparation.",
   "category": "Coursera",
   "provider": "Coursera",
   "level": "Beginner to Professional",
-  "badge": "8-Course Certificate",
+  "badge": "8 Courses • 188h",
   "icon": "bar-chart",
   "sortOrder": 2,
   "features": {
     "hasTracks": false,
     "hasXp": false,
-    "hasDurations": false,
+    "hasDurations": true,
     "hasSharedModules": false
   },
   "externalLinks": [
@@ -32,7 +32,7 @@
       "track": "default",
       "badge": "Courses 1–4 • Data Prep & Modeling",
       "title": "Data Preparation, ETL & Semantic Modeling",
-      "durationText": "",
+      "durationText": "78 hr",
       "xp": null,
       "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst",
       "moduleIds": [
@@ -47,7 +47,7 @@
       "track": "default",
       "badge": "Courses 5–8 • DAX, Design, Deployment & PL-300",
       "title": "DAX Analytics, Visual Design, Capstone & Exam Prep",
-      "durationText": "",
+      "durationText": "110 hr",
       "xp": null,
       "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst",
       "moduleIds": [
@@ -62,8 +62,8 @@
     "m-coursera-power-bi-analyst-c1": {
       "id": "m-coursera-power-bi-analyst-c1",
       "title": "Course 1: Preparing Data for Analysis with Microsoft Excel",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "19 hr",
+      "minutes": 1140,
       "xp": null,
       "isShared": false,
       "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst",
@@ -72,7 +72,7 @@
           "id": "u-coursera-power-bi-analyst-c1-1",
           "num": 1,
           "title": "Excel fundamentals for data analysts & data organization",
-          "minutes": 0,
+          "minutes": 240,
           "unitType": "lesson",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         },
@@ -80,7 +80,7 @@
           "id": "u-coursera-power-bi-analyst-c1-2",
           "num": 2,
           "title": "Cleaning, formatting, and structuring raw datasets in Excel",
-          "minutes": 0,
+          "minutes": 360,
           "unitType": "lab",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         },
@@ -88,7 +88,7 @@
           "id": "u-coursera-power-bi-analyst-c1-3",
           "num": 3,
           "title": "Formulas, PivotTables, and exploratory analysis",
-          "minutes": 0,
+          "minutes": 360,
           "unitType": "lab",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         },
@@ -96,7 +96,7 @@
           "id": "u-coursera-power-bi-analyst-c1-4",
           "num": 4,
           "title": "Course 1 Graded Assessment",
-          "minutes": 0,
+          "minutes": 180,
           "unitType": "quiz",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         }
@@ -105,8 +105,8 @@
     "m-coursera-power-bi-analyst-c2": {
       "id": "m-coursera-power-bi-analyst-c2",
       "title": "Course 2: Harnessing the Power of Data with Power BI",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "15 hr",
+      "minutes": 900,
       "xp": null,
       "isShared": false,
       "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst",
@@ -115,7 +115,7 @@
           "id": "u-coursera-power-bi-analyst-c2-1",
           "num": 1,
           "title": "Role of the data analyst & BI ecosystem overview",
-          "minutes": 0,
+          "minutes": 210,
           "unitType": "lesson",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         },
@@ -123,7 +123,7 @@
           "id": "u-coursera-power-bi-analyst-c2-2",
           "num": 2,
           "title": "Power BI Desktop, Service, and Mobile architecture",
-          "minutes": 0,
+          "minutes": 210,
           "unitType": "lesson",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         },
@@ -131,7 +131,7 @@
           "id": "u-coursera-power-bi-analyst-c2-3",
           "num": 3,
           "title": "Connecting to your first dataset and building initial visuals",
-          "minutes": 0,
+          "minutes": 330,
           "unitType": "lab",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         },
@@ -139,7 +139,7 @@
           "id": "u-coursera-power-bi-analyst-c2-4",
           "num": 4,
           "title": "Course 2 Graded Assessment",
-          "minutes": 0,
+          "minutes": 150,
           "unitType": "quiz",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         }
@@ -148,8 +148,8 @@
     "m-coursera-power-bi-analyst-c3": {
       "id": "m-coursera-power-bi-analyst-c3",
       "title": "Course 3: Extract, Transform and Load Data in Power BI",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "20 hr",
+      "minutes": 1200,
       "xp": null,
       "isShared": false,
       "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst",
@@ -158,7 +158,7 @@
           "id": "u-coursera-power-bi-analyst-c3-1",
           "num": 1,
           "title": "Connecting to flat files, relational databases, and web sources",
-          "minutes": 0,
+          "minutes": 240,
           "unitType": "lesson",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         },
@@ -166,7 +166,7 @@
           "id": "u-coursera-power-bi-analyst-c3-2",
           "num": 2,
           "title": "Profiling data quality and resolving column anomalies",
-          "minutes": 0,
+          "minutes": 360,
           "unitType": "lab",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         },
@@ -174,7 +174,7 @@
           "id": "u-coursera-power-bi-analyst-c3-3",
           "num": 3,
           "title": "Shaping, merging, and appending tables in Power Query",
-          "minutes": 0,
+          "minutes": 420,
           "unitType": "lab",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         },
@@ -182,7 +182,7 @@
           "id": "u-coursera-power-bi-analyst-c3-4",
           "num": 4,
           "title": "Course 3 Graded Assessment",
-          "minutes": 0,
+          "minutes": 180,
           "unitType": "quiz",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         }
@@ -191,8 +191,8 @@
     "m-coursera-power-bi-analyst-c4": {
       "id": "m-coursera-power-bi-analyst-c4",
       "title": "Course 4: Data Modeling in Power BI",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "24 hr",
+      "minutes": 1440,
       "xp": null,
       "isShared": false,
       "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst",
@@ -201,7 +201,7 @@
           "id": "u-coursera-power-bi-analyst-c4-1",
           "num": 1,
           "title": "Star schema design, fact tables, and dimension tables",
-          "minutes": 0,
+          "minutes": 300,
           "unitType": "lesson",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         },
@@ -209,7 +209,7 @@
           "id": "u-coursera-power-bi-analyst-c4-2",
           "num": 2,
           "title": "Configuring table relationships, cardinality, and cross-filter direction",
-          "minutes": 0,
+          "minutes": 450,
           "unitType": "lab",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         },
@@ -217,7 +217,7 @@
           "id": "u-coursera-power-bi-analyst-c4-3",
           "num": 3,
           "title": "Optimizing model size and query performance",
-          "minutes": 0,
+          "minutes": 450,
           "unitType": "lab",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         },
@@ -225,7 +225,7 @@
           "id": "u-coursera-power-bi-analyst-c4-4",
           "num": 4,
           "title": "Course 4 Graded Assessment",
-          "minutes": 0,
+          "minutes": 240,
           "unitType": "quiz",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         }
@@ -234,8 +234,8 @@
     "m-coursera-power-bi-analyst-c5": {
       "id": "m-coursera-power-bi-analyst-c5",
       "title": "Course 5: Data Analysis and Visualization with Power BI",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "28 hr",
+      "minutes": 1680,
       "xp": null,
       "isShared": false,
       "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst",
@@ -244,7 +244,7 @@
           "id": "u-coursera-power-bi-analyst-c5-1",
           "num": 1,
           "title": "Writing DAX calculated columns and core aggregation measures",
-          "minutes": 0,
+          "minutes": 480,
           "unitType": "lab",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         },
@@ -252,7 +252,7 @@
           "id": "u-coursera-power-bi-analyst-c5-2",
           "num": 2,
           "title": "Filter context, CALCULATE, and time intelligence functions",
-          "minutes": 0,
+          "minutes": 480,
           "unitType": "lab",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         },
@@ -260,7 +260,7 @@
           "id": "u-coursera-power-bi-analyst-c5-3",
           "num": 3,
           "title": "Building interactive analytical reports and drill-through views",
-          "minutes": 0,
+          "minutes": 480,
           "unitType": "lab",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         },
@@ -268,7 +268,7 @@
           "id": "u-coursera-power-bi-analyst-c5-4",
           "num": 4,
           "title": "Course 5 Graded Assessment",
-          "minutes": 0,
+          "minutes": 240,
           "unitType": "quiz",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         }
@@ -277,8 +277,8 @@
     "m-coursera-power-bi-analyst-c6": {
       "id": "m-coursera-power-bi-analyst-c6",
       "title": "Course 6: Creative Designing in Power BI",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "20 hr",
+      "minutes": 1200,
       "xp": null,
       "isShared": false,
       "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst",
@@ -287,7 +287,7 @@
           "id": "u-coursera-power-bi-analyst-c6-1",
           "num": 1,
           "title": "Report layout hierarchy, visual selection, and UI/UX best practices",
-          "minutes": 0,
+          "minutes": 270,
           "unitType": "lesson",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         },
@@ -295,7 +295,7 @@
           "id": "u-coursera-power-bi-analyst-c6-2",
           "num": 2,
           "title": "Accessibility standards, color contrast, and keyboard navigation",
-          "minutes": 0,
+          "minutes": 360,
           "unitType": "lab",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         },
@@ -303,7 +303,7 @@
           "id": "u-coursera-power-bi-analyst-c6-3",
           "num": 3,
           "title": "Data storytelling with bookmarks, tooltips, and navigation",
-          "minutes": 0,
+          "minutes": 390,
           "unitType": "lab",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         },
@@ -311,7 +311,7 @@
           "id": "u-coursera-power-bi-analyst-c6-4",
           "num": 4,
           "title": "Course 6 Graded Assessment",
-          "minutes": 0,
+          "minutes": 180,
           "unitType": "quiz",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         }
@@ -320,8 +320,8 @@
     "m-coursera-power-bi-analyst-c7": {
       "id": "m-coursera-power-bi-analyst-c7",
       "title": "Course 7: Deploy and Maintain Power BI Assets and Capstone Project",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "24 hr",
+      "minutes": 1440,
       "xp": null,
       "isShared": false,
       "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst",
@@ -330,7 +330,7 @@
           "id": "u-coursera-power-bi-analyst-c7-1",
           "num": 1,
           "title": "Managing workspaces, apps, and scheduled dataset refreshes",
-          "minutes": 0,
+          "minutes": 270,
           "unitType": "lesson",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         },
@@ -338,7 +338,7 @@
           "id": "u-coursera-power-bi-analyst-c7-2",
           "num": 2,
           "title": "Configuring Row-Level Security (RLS) and asset governance",
-          "minutes": 0,
+          "minutes": 330,
           "unitType": "lab",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         },
@@ -346,7 +346,7 @@
           "id": "u-coursera-power-bi-analyst-c7-3",
           "num": 3,
           "title": "End-to-End Power BI Capstone Project",
-          "minutes": 0,
+          "minutes": 600,
           "unitType": "project",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         },
@@ -354,7 +354,7 @@
           "id": "u-coursera-power-bi-analyst-c7-4",
           "num": 4,
           "title": "Course 7 Graded Assessment",
-          "minutes": 0,
+          "minutes": 240,
           "unitType": "quiz",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         }
@@ -363,8 +363,8 @@
     "m-coursera-power-bi-analyst-c8": {
       "id": "m-coursera-power-bi-analyst-c8",
       "title": "Course 8: Microsoft PL-300 Exam Preparation and Practice",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "38 hr",
+      "minutes": 2280,
       "xp": null,
       "isShared": false,
       "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst",
@@ -373,7 +373,7 @@
           "id": "u-coursera-power-bi-analyst-c8-1",
           "num": 1,
           "title": "Reviewing PL-300 exam domains and skill weights",
-          "minutes": 0,
+          "minutes": 480,
           "unitType": "reading",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         },
@@ -381,7 +381,7 @@
           "id": "u-coursera-power-bi-analyst-c8-2",
           "num": 2,
           "title": "Practice exam simulation & weak-area review",
-          "minutes": 0,
+          "minutes": 1080,
           "unitType": "quiz",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         },
@@ -389,7 +389,7 @@
           "id": "u-coursera-power-bi-analyst-c8-3",
           "num": 3,
           "title": "Final PL-300 readiness assessment",
-          "minutes": 0,
+          "minutes": 720,
           "unitType": "quiz",
           "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
         }

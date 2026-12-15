@@ -3,18 +3,18 @@
   "slug": "interview-technical-guide",
   "title": "Technical Interview Preparation",
   "shortTitle": "Technical Interviews Guide",
-  "subtitle": "CodeSignal Guide • Stages, Formats, Tips & Handling Tricky Scenarios",
-  "description": "Complete candidate & interviewer playbook breaking down technical interview stages, formats (live coding, take-home, system design), communication strategies, do's & don'ts, and recovery tactics.",
+  "subtitle": "CodeSignal Guide • ~45 Min • Stages, Formats, Tips & Handling Tricky Scenarios",
+  "description": "Complete candidate & interviewer playbook (~45 min active review & checklist prep) breaking down technical interview stages, formats (live coding, take-home, system design), communication strategies, do's & don'ts, and recovery tactics.",
   "category": "Interview Preparation",
   "provider": "CodeSignal",
   "level": "All Levels",
-  "badge": "Complete Guide",
+  "badge": "Guide • 45m",
   "icon": "briefcase",
   "sortOrder": 15,
   "features": {
     "hasTracks": false,
     "hasXp": false,
-    "hasDurations": false,
+    "hasDurations": true,
     "hasSharedModules": false
   },
   "externalLinks": [
@@ -32,7 +32,7 @@
       "track": "default",
       "badge": "Interview Playbook • 2 Modules",
       "title": "Navigating Technical Interviews End-to-End",
-      "durationText": "",
+      "durationText": "45 min",
       "xp": null,
       "url": "https://codesignal.com/blog/technical-interviews-a-guide-for-interviewers-candidates/",
       "moduleIds": [
@@ -45,8 +45,8 @@
     "m-interview-technical-guide-m1": {
       "id": "m-interview-technical-guide-m1",
       "title": "Understanding Technical Interview Stages & Formats",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "20 min",
+      "minutes": 20,
       "xp": null,
       "isShared": false,
       "url": "https://codesignal.com/blog/technical-interviews-a-guide-for-interviewers-candidates/",
@@ -55,7 +55,7 @@
           "id": "u-interview-technical-guide-m1-1",
           "num": 1,
           "title": "What is a technical interview & what hiring teams evaluate",
-          "minutes": 0,
+          "minutes": 5,
           "unitType": "reading",
           "url": "https://codesignal.com/blog/technical-interviews-a-guide-for-interviewers-candidates/"
         },
@@ -63,7 +63,7 @@
           "id": "u-interview-technical-guide-m1-2",
           "num": 2,
           "title": "Stages of the funnel (recruiter screen, assessment, phone, onsite)",
-          "minutes": 0,
+          "minutes": 5,
           "unitType": "reading",
           "url": "https://codesignal.com/blog/technical-interviews-a-guide-for-interviewers-candidates/"
         },
@@ -71,7 +71,7 @@
           "id": "u-interview-technical-guide-m1-3",
           "num": 3,
           "title": "Interview formats: live coding, take-home projects & system design",
-          "minutes": 0,
+          "minutes": 5,
           "unitType": "reading",
           "url": "https://codesignal.com/blog/technical-interviews-a-guide-for-interviewers-candidates/"
         },
@@ -79,7 +79,7 @@
           "id": "u-interview-technical-guide-m1-4",
           "num": 4,
           "title": "Perspectives: candidate vs. interviewer mindset",
-          "minutes": 0,
+          "minutes": 5,
           "unitType": "reading",
           "url": "https://codesignal.com/blog/technical-interviews-a-guide-for-interviewers-candidates/"
         }
@@ -88,8 +88,8 @@
     "m-interview-technical-guide-m2": {
       "id": "m-interview-technical-guide-m2",
       "title": "Candidate Strategy, Do's/Don'ts & Common Scenarios",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "25 min",
+      "minutes": 25,
       "xp": null,
       "isShared": false,
       "url": "https://codesignal.com/blog/technical-interviews-a-guide-for-interviewers-candidates/",
@@ -98,7 +98,7 @@
           "id": "u-interview-technical-guide-m2-1",
           "num": 1,
           "title": "How interviewers design rubrics & structured evaluations",
-          "minutes": 0,
+          "minutes": 5,
           "unitType": "reading",
           "url": "https://codesignal.com/blog/technical-interviews-a-guide-for-interviewers-candidates/"
         },
@@ -106,7 +106,7 @@
           "id": "u-interview-technical-guide-m2-2",
           "num": 2,
           "title": "Actionable tips for communicating thought process while coding",
-          "minutes": 0,
+          "minutes": 5,
           "unitType": "reading",
           "url": "https://codesignal.com/blog/technical-interviews-a-guide-for-interviewers-candidates/"
         },
@@ -114,7 +114,7 @@
           "id": "u-interview-technical-guide-m2-3",
           "num": 3,
           "title": "Technical interview do's and don'ts checklist",
-          "minutes": 0,
+          "minutes": 5,
           "unitType": "quiz",
           "url": "https://codesignal.com/blog/technical-interviews-a-guide-for-interviewers-candidates/"
         },
@@ -122,7 +122,7 @@
           "id": "u-interview-technical-guide-m2-4",
           "num": 4,
           "title": "Handling tricky scenarios (getting stuck, time pressure, knowledge gaps)",
-          "minutes": 0,
+          "minutes": 10,
           "unitType": "lab",
           "url": "https://codesignal.com/blog/technical-interviews-a-guide-for-interviewers-candidates/"
         }

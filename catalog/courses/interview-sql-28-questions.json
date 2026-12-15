@@ -3,18 +3,18 @@
   "slug": "interview-sql-28-questions",
   "title": "SQL Interview Preparation",
   "shortTitle": "SQL Interview Prep (28 Qs)",
-  "subtitle": "CodeSignal Guide • 28 SQL Questions from Beginner to Senior Level",
-  "description": "Structured walkthrough of CodeSignal's 28 SQL interview questions spanning beginner fundamentals, intermediate joins/aggregations, advanced window functions, performance tuning, role-based queries, and scenario challenges.",
+  "subtitle": "CodeSignal Guide • ~2 Hours • 28 SQL Questions from Beginner to Senior Level",
+  "description": "Structured walkthrough (~2 hours active study & query practice) of CodeSignal's 28 SQL interview questions spanning beginner fundamentals, intermediate joins/aggregations, advanced window functions, performance tuning, role-based queries, and scenario challenges.",
   "category": "Interview Preparation",
   "provider": "CodeSignal",
   "level": "Beginner to Senior",
-  "badge": "28 SQL Questions",
+  "badge": "28 Qs • 2h",
   "icon": "database",
   "sortOrder": 13,
   "features": {
     "hasTracks": false,
     "hasXp": false,
-    "hasDurations": false,
+    "hasDurations": true,
     "hasSharedModules": false
   },
   "externalLinks": [
@@ -30,9 +30,9 @@
     {
       "id": "p-interview-sql-28-questions-guide",
       "track": "default",
-      "badge": "Interview Study Guide • 7 Sections",
+      "badge": "Interview Study Guide • 3 Modules",
       "title": "28 SQL Interview Questions & Practice Topics",
-      "durationText": "",
+      "durationText": "2 hr",
       "xp": null,
       "url": "https://codesignal.com/blog/28-sql-interview-questions-and-answers-from-beginner-to-senior-level/",
       "moduleIds": [
@@ -46,8 +46,8 @@
     "m-interview-sql-28-questions-m1": {
       "id": "m-interview-sql-28-questions-m1",
       "title": "Basic & Intermediate SQL Questions (0–5 Years)",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "35 min",
+      "minutes": 35,
       "xp": null,
       "isShared": false,
       "url": "https://codesignal.com/blog/28-sql-interview-questions-and-answers-from-beginner-to-senior-level/",
@@ -56,7 +56,7 @@
           "id": "u-interview-sql-28-questions-m1-1",
           "num": 1,
           "title": "Overview: What to expect in an SQL technical screen",
-          "minutes": 0,
+          "minutes": 5,
           "unitType": "reading",
           "url": "https://codesignal.com/blog/28-sql-interview-questions-and-answers-from-beginner-to-senior-level/"
         },
@@ -64,7 +64,7 @@
           "id": "u-interview-sql-28-questions-m1-2",
           "num": 2,
           "title": "Basic SQL Interview Questions (0–2 years level)",
-          "minutes": 0,
+          "minutes": 15,
           "unitType": "quiz",
           "url": "https://codesignal.com/blog/28-sql-interview-questions-and-answers-from-beginner-to-senior-level/"
         },
@@ -72,7 +72,7 @@
           "id": "u-interview-sql-28-questions-m1-3",
           "num": 3,
           "title": "Intermediate SQL Interview Questions (2–5 years level)",
-          "minutes": 0,
+          "minutes": 15,
           "unitType": "quiz",
           "url": "https://codesignal.com/blog/28-sql-interview-questions-and-answers-from-beginner-to-senior-level/"
         }
@@ -81,8 +81,8 @@
     "m-interview-sql-28-questions-m2": {
       "id": "m-interview-sql-28-questions-m2",
       "title": "Advanced & Senior SQL Server Questions (5+ Years)",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "40 min",
+      "minutes": 40,
       "xp": null,
       "isShared": false,
       "url": "https://codesignal.com/blog/28-sql-interview-questions-and-answers-from-beginner-to-senior-level/",
@@ -91,7 +91,7 @@
           "id": "u-interview-sql-28-questions-m2-1",
           "num": 1,
           "title": "Advanced SQL Interview Questions (5+ years level)",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "quiz",
           "url": "https://codesignal.com/blog/28-sql-interview-questions-and-answers-from-beginner-to-senior-level/"
         },
@@ -99,7 +99,7 @@
           "id": "u-interview-sql-28-questions-m2-2",
           "num": 2,
           "title": "Hard SQL Server Interview Questions (10+ years level)",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "quiz",
           "url": "https://codesignal.com/blog/28-sql-interview-questions-and-answers-from-beginner-to-senior-level/"
         }
@@ -108,8 +108,8 @@
     "m-interview-sql-28-questions-m3": {
       "id": "m-interview-sql-28-questions-m3",
       "title": "Performance Tuning, Role-Based & Scenario Questions",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "45 min",
+      "minutes": 45,
       "xp": null,
       "isShared": false,
       "url": "https://codesignal.com/blog/28-sql-interview-questions-and-answers-from-beginner-to-senior-level/",
@@ -118,7 +118,7 @@
           "id": "u-interview-sql-28-questions-m3-1",
           "num": 1,
           "title": "SQL Performance Tuning, query plans & indexing strategies",
-          "minutes": 0,
+          "minutes": 15,
           "unitType": "lab",
           "url": "https://codesignal.com/blog/28-sql-interview-questions-and-answers-from-beginner-to-senior-level/"
         },
@@ -126,7 +126,7 @@
           "id": "u-interview-sql-28-questions-m3-2",
           "num": 2,
           "title": "Role-Based SQL Interview Questions (Data Analyst vs. Backend)",
-          "minutes": 0,
+          "minutes": 15,
           "unitType": "quiz",
           "url": "https://codesignal.com/blog/28-sql-interview-questions-and-answers-from-beginner-to-senior-level/"
         },
@@ -134,7 +134,7 @@
           "id": "u-interview-sql-28-questions-m3-3",
           "num": 3,
           "title": "Scenario-Based Database Design & Problem-Solving Tasks",
-          "minutes": 0,
+          "minutes": 15,
           "unitType": "lab",
           "url": "https://codesignal.com/blog/28-sql-interview-questions-and-answers-from-beginner-to-senior-level/"
         }

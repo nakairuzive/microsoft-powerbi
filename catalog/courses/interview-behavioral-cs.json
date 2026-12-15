@@ -3,18 +3,18 @@
   "slug": "interview-behavioral-cs",
   "title": "Behavioural Interview Practice for Computer Science Students",
   "shortTitle": "Behavioural Interview Practice",
-  "subtitle": "CodeSignal Learn • 4 Courses covering Recruiter Screens, Panels & STAR Stories",
-  "description": "Interactive CodeSignal Learn path helping technical candidates ace recruiter screens, panel interviews, STAR-method storytelling, and high-stakes behavioral scenarios with AI role-play.",
+  "subtitle": "CodeSignal Learn • 4 Hours • Recruiter Screens, Panels & STAR Stories",
+  "description": "Interactive 4-hour CodeSignal Learn path (12 lessons, 36 practices) helping technical candidates ace recruiter screens, panel interviews, STAR-method storytelling, and high-stakes behavioral scenarios with AI role-play.",
   "category": "Interview Preparation",
   "provider": "CodeSignal",
   "level": "All Levels",
-  "badge": "4 Courses • STAR Method",
+  "badge": "4 Modules • 4h",
   "icon": "briefcase",
   "sortOrder": 16,
   "features": {
     "hasTracks": false,
     "hasXp": false,
-    "hasDurations": false,
+    "hasDurations": true,
     "hasSharedModules": false
   },
   "externalLinks": [
@@ -30,9 +30,9 @@
     {
       "id": "p-interview-behavioral-cs-path",
       "track": "default",
-      "badge": "CodeSignal Learn Path • 4 Courses",
+      "badge": "CodeSignal Learn Path • 4 Modules",
       "title": "Behavioral Communication & Storytelling",
-      "durationText": "",
+      "durationText": "4 hr",
       "xp": null,
       "url": "https://codesignal.com/learn/paths/behavioral-interview-practice-for-computer-science-students",
       "moduleIds": [
@@ -47,8 +47,8 @@
     "m-interview-behavioral-cs-c1": {
       "id": "m-interview-behavioral-cs-c1",
       "title": "Course 1: Recruiter Screens in Practice",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "1 hr",
+      "minutes": 60,
       "xp": null,
       "isShared": false,
       "url": "https://codesignal.com/learn/paths/behavioral-interview-practice-for-computer-science-students",
@@ -57,7 +57,7 @@
           "id": "u-interview-behavioral-cs-c1-1",
           "num": 1,
           "title": "Understanding job qualifications and role alignment",
-          "minutes": 0,
+          "minutes": 15,
           "unitType": "lesson",
           "url": "https://codesignal.com/learn/paths/behavioral-interview-practice-for-computer-science-students"
         },
@@ -65,7 +65,7 @@
           "id": "u-interview-behavioral-cs-c1-2",
           "num": 2,
           "title": "Presenting your background and technical projects clearly",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/behavioral-interview-practice-for-computer-science-students"
         },
@@ -73,7 +73,7 @@
           "id": "u-interview-behavioral-cs-c1-3",
           "num": 3,
           "title": "Phone & video recruiter screen practice",
-          "minutes": 0,
+          "minutes": 25,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/behavioral-interview-practice-for-computer-science-students"
         }
@@ -82,8 +82,8 @@
     "m-interview-behavioral-cs-c2": {
       "id": "m-interview-behavioral-cs-c2",
       "title": "Course 2: Interview Panels and Behavioral Questions",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "1 hr",
+      "minutes": 60,
       "xp": null,
       "isShared": false,
       "url": "https://codesignal.com/learn/paths/behavioral-interview-practice-for-computer-science-students",
@@ -92,7 +92,7 @@
           "id": "u-interview-behavioral-cs-c2-1",
           "num": 1,
           "title": "Understanding the structure and dynamics of panel interviews",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "lesson",
           "url": "https://codesignal.com/learn/paths/behavioral-interview-practice-for-computer-science-students"
         },
@@ -100,7 +100,7 @@
           "id": "u-interview-behavioral-cs-c2-2",
           "num": 2,
           "title": "Answering standard technical-field behavioral questions",
-          "minutes": 0,
+          "minutes": 25,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/behavioral-interview-practice-for-computer-science-students"
         },
@@ -108,7 +108,7 @@
           "id": "u-interview-behavioral-cs-c2-3",
           "num": 3,
           "title": "Managing interview stress and maintaining composure",
-          "minutes": 0,
+          "minutes": 15,
           "unitType": "lesson",
           "url": "https://codesignal.com/learn/paths/behavioral-interview-practice-for-computer-science-students"
         }
@@ -117,8 +117,8 @@
     "m-interview-behavioral-cs-c3": {
       "id": "m-interview-behavioral-cs-c3",
       "title": "Course 3: Effective Storytelling in Interviews",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "1 hr",
+      "minutes": 60,
       "xp": null,
       "isShared": false,
       "url": "https://codesignal.com/learn/paths/behavioral-interview-practice-for-computer-science-students",
@@ -127,7 +127,7 @@
           "id": "u-interview-behavioral-cs-c3-1",
           "num": 1,
           "title": "Mastering the STAR method (Situation, Task, Action, Result)",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "lesson",
           "url": "https://codesignal.com/learn/paths/behavioral-interview-practice-for-computer-science-students"
         },
@@ -135,7 +135,7 @@
           "id": "u-interview-behavioral-cs-c3-2",
           "num": 2,
           "title": "Crafting concise stories about projects, roadblocks, and wins",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/behavioral-interview-practice-for-computer-science-students"
         },
@@ -143,7 +143,7 @@
           "id": "u-interview-behavioral-cs-c3-3",
           "num": 3,
           "title": "Translating technical achievements for cross-functional audiences",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/behavioral-interview-practice-for-computer-science-students"
         }
@@ -152,8 +152,8 @@
     "m-interview-behavioral-cs-c4": {
       "id": "m-interview-behavioral-cs-c4",
       "title": "Course 4: Advanced Behavioral Scenarios & AI Role-Play",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "1 hr",
+      "minutes": 60,
       "xp": null,
       "isShared": false,
       "url": "https://codesignal.com/learn/paths/behavioral-interview-practice-for-computer-science-students",
@@ -162,7 +162,7 @@
           "id": "u-interview-behavioral-cs-c4-1",
           "num": 1,
           "title": "Handling conflict resolution, feedback, and missed deadlines",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/behavioral-interview-practice-for-computer-science-students"
         },
@@ -170,7 +170,7 @@
           "id": "u-interview-behavioral-cs-c4-2",
           "num": 2,
           "title": "Aligning personal values with engineering culture",
-          "minutes": 0,
+          "minutes": 15,
           "unitType": "lesson",
           "url": "https://codesignal.com/learn/paths/behavioral-interview-practice-for-computer-science-students"
         },
@@ -178,7 +178,7 @@
           "id": "u-interview-behavioral-cs-c4-3",
           "num": 3,
           "title": "Live AI role-play mock behavioral interview",
-          "minutes": 0,
+          "minutes": 25,
           "unitType": "project",
           "url": "https://codesignal.com/learn/paths/behavioral-interview-practice-for-computer-science-students"
         }

@@ -3,18 +3,18 @@
   "slug": "wqu-deep-learning-lab",
   "title": "Deep Learning Lab",
   "shortTitle": "WQU Deep Learning Lab",
-  "subtitle": "WorldQuant University • PyTorch Neural Networks, CNNs & Applied Computer Vision",
-  "description": "Hands-on PyTorch deep learning curriculum covering neural network fundamentals, backpropagation, CNNs, transfer learning, sequence/generative models, and 6 real-world computer vision & generative AI deployments.",
+  "subtitle": "WorldQuant University • ~120 Hours • PyTorch Neural Networks, CNNs & Computer Vision",
+  "description": "Hands-on PyTorch deep learning curriculum (10–16 weeks at 10–15h/wk, ~120h total) covering neural network fundamentals, backpropagation, CNNs, transfer learning, sequence/generative models, and 6 real-world computer vision & generative AI deployments.",
   "category": "WorldQuant University",
   "provider": "WorldQuant University",
   "level": "Intermediate to Advanced",
-  "badge": "PyTorch • Applied AI",
+  "badge": "PyTorch • 120h",
   "icon": "cpu",
   "sortOrder": 12,
   "features": {
     "hasTracks": false,
     "hasXp": false,
-    "hasDurations": false,
+    "hasDurations": true,
     "hasSharedModules": false
   },
   "externalLinks": [
@@ -32,7 +32,7 @@
       "track": "default",
       "badge": "Part 1 • Deep Learning Foundations",
       "title": "Core Neural Networks & PyTorch Architectures",
-      "durationText": "",
+      "durationText": "40 hr",
       "xp": null,
       "url": "https://www.wqu.edu/deep-learning-lab",
       "moduleIds": [
@@ -45,7 +45,7 @@
       "track": "default",
       "badge": "Part 2 • Applied Computer Vision & GenAI Projects",
       "title": "6 Real-World PyTorch Vision & Deployment Projects",
-      "durationText": "",
+      "durationText": "80 hr",
       "xp": null,
       "url": "https://www.wqu.edu/deep-learning-lab",
       "moduleIds": [
@@ -62,8 +62,8 @@
     "m-wqu-deep-learning-lab-nn": {
       "id": "m-wqu-deep-learning-lab-nn",
       "title": "Neural Network Fundamentals & PyTorch",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "20 hr",
+      "minutes": 1200,
       "xp": null,
       "isShared": false,
       "url": "https://www.wqu.edu/deep-learning-lab",
@@ -72,7 +72,7 @@
           "id": "u-wqu-deep-learning-lab-nn-1",
           "num": 1,
           "title": "Tensors, autograd, backpropagation, and gradient descent",
-          "minutes": 0,
+          "minutes": 360,
           "unitType": "lab",
           "url": "https://www.wqu.edu/deep-learning-lab"
         },
@@ -80,7 +80,7 @@
           "id": "u-wqu-deep-learning-lab-nn-2",
           "num": 2,
           "title": "Tabular neural network projects (heart disease & concrete strength)",
-          "minutes": 0,
+          "minutes": 480,
           "unitType": "project",
           "url": "https://www.wqu.edu/deep-learning-lab"
         },
@@ -88,7 +88,7 @@
           "id": "u-wqu-deep-learning-lab-nn-3",
           "num": 3,
           "title": "Convolutional Neural Networks (CNNs) & foundational image classification",
-          "minutes": 0,
+          "minutes": 360,
           "unitType": "lab",
           "url": "https://www.wqu.edu/deep-learning-lab"
         }
@@ -97,8 +97,8 @@
     "m-wqu-deep-learning-lab-adv": {
       "id": "m-wqu-deep-learning-lab-adv",
       "title": "Sequence Models, Generative Architectures & Responsible AI",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "20 hr",
+      "minutes": 1200,
       "xp": null,
       "isShared": false,
       "url": "https://www.wqu.edu/deep-learning-lab",
@@ -107,7 +107,7 @@
           "id": "u-wqu-deep-learning-lab-adv-1",
           "num": 1,
           "title": "Recurrent Neural Networks (RNNs) and LSTMs",
-          "minutes": 0,
+          "minutes": 420,
           "unitType": "lab",
           "url": "https://www.wqu.edu/deep-learning-lab"
         },
@@ -115,7 +115,7 @@
           "id": "u-wqu-deep-learning-lab-adv-2",
           "num": 2,
           "title": "Autoencoders, GANs, and Transfer Learning",
-          "minutes": 0,
+          "minutes": 480,
           "unitType": "lab",
           "url": "https://www.wqu.edu/deep-learning-lab"
         },
@@ -123,7 +123,7 @@
           "id": "u-wqu-deep-learning-lab-adv-3",
           "num": 3,
           "title": "Responsible & ethical AI evaluation practices",
-          "minutes": 0,
+          "minutes": 300,
           "unitType": "reading",
           "url": "https://www.wqu.edu/deep-learning-lab"
         }
@@ -132,8 +132,8 @@
     "m-wqu-deep-learning-lab-cv1": {
       "id": "m-wqu-deep-learning-lab-cv1",
       "title": "Project 1: Wildlife Conservation in Côte d'Ivoire",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "14 hr",
+      "minutes": 840,
       "xp": null,
       "isShared": false,
       "url": "https://www.wqu.edu/deep-learning-lab",
@@ -142,7 +142,7 @@
           "id": "u-wqu-deep-learning-lab-cv1-1",
           "num": 1,
           "title": "Processing camera-trap image datasets with torchvision",
-          "minutes": 0,
+          "minutes": 360,
           "unitType": "lab",
           "url": "https://www.wqu.edu/deep-learning-lab"
         },
@@ -150,7 +150,7 @@
           "id": "u-wqu-deep-learning-lab-cv1-2",
           "num": 2,
           "title": "Multi-class transfer learning (ResNet / EfficientNet)",
-          "minutes": 0,
+          "minutes": 480,
           "unitType": "project",
           "url": "https://www.wqu.edu/deep-learning-lab"
         }
@@ -159,8 +159,8 @@
     "m-wqu-deep-learning-lab-cv2": {
       "id": "m-wqu-deep-learning-lab-cv2",
       "title": "Project 2: Crop Disease Classification in Uganda",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "14 hr",
+      "minutes": 840,
       "xp": null,
       "isShared": false,
       "url": "https://www.wqu.edu/deep-learning-lab",
@@ -169,7 +169,7 @@
           "id": "u-wqu-deep-learning-lab-cv2-1",
           "num": 1,
           "title": "Data augmentation and custom CNN fine-tuning (MobileNetV2)",
-          "minutes": 0,
+          "minutes": 360,
           "unitType": "lab",
           "url": "https://www.wqu.edu/deep-learning-lab"
         },
@@ -177,7 +177,7 @@
           "id": "u-wqu-deep-learning-lab-cv2-2",
           "num": 2,
           "title": "Cassava leaf disease classifier with EarlyStopping",
-          "minutes": 0,
+          "minutes": 480,
           "unitType": "project",
           "url": "https://www.wqu.edu/deep-learning-lab"
         }
@@ -186,8 +186,8 @@
     "m-wqu-deep-learning-lab-cv3": {
       "id": "m-wqu-deep-learning-lab-cv3",
       "title": "Project 3: Traffic Flow Monitoring in Dhaka",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "14 hr",
+      "minutes": 840,
       "xp": null,
       "isShared": false,
       "url": "https://www.wqu.edu/deep-learning-lab",
@@ -196,7 +196,7 @@
           "id": "u-wqu-deep-learning-lab-cv3-1",
           "num": 1,
           "title": "Object detection pipelines on urban traffic imagery",
-          "minutes": 0,
+          "minutes": 840,
           "unitType": "project",
           "url": "https://www.wqu.edu/deep-learning-lab"
         }
@@ -205,8 +205,8 @@
     "m-wqu-deep-learning-lab-cv4": {
       "id": "m-wqu-deep-learning-lab-cv4",
       "title": "Project 4: Face Detection and Recognition",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "14 hr",
+      "minutes": 840,
       "xp": null,
       "isShared": false,
       "url": "https://www.wqu.edu/deep-learning-lab",
@@ -215,7 +215,7 @@
           "id": "u-wqu-deep-learning-lab-cv4-1",
           "num": 1,
           "title": "Bounding-box localization and recognition on video frames",
-          "minutes": 0,
+          "minutes": 840,
           "unitType": "project",
           "url": "https://www.wqu.edu/deep-learning-lab"
         }
@@ -224,8 +224,8 @@
     "m-wqu-deep-learning-lab-cv5": {
       "id": "m-wqu-deep-learning-lab-cv5",
       "title": "Project 5: Medical Image Generation",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "12 hr",
+      "minutes": 720,
       "xp": null,
       "isShared": false,
       "url": "https://www.wqu.edu/deep-learning-lab",
@@ -234,7 +234,7 @@
           "id": "u-wqu-deep-learning-lab-cv5-1",
           "num": 1,
           "title": "Synthesizing and enhancing medical imagery with generative models",
-          "minutes": 0,
+          "minutes": 720,
           "unitType": "project",
           "url": "https://www.wqu.edu/deep-learning-lab"
         }
@@ -243,8 +243,8 @@
     "m-wqu-deep-learning-lab-cv6": {
       "id": "m-wqu-deep-learning-lab-cv6",
       "title": "Project 6: AI-Powered Meme Generator (Diffusion + Streamlit)",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "12 hr",
+      "minutes": 720,
       "xp": null,
       "isShared": false,
       "url": "https://www.wqu.edu/deep-learning-lab",
@@ -253,7 +253,7 @@
           "id": "u-wqu-deep-learning-lab-cv6-1",
           "num": 1,
           "title": "Integrating a diffusion model into an interactive Streamlit web app",
-          "minutes": 0,
+          "minutes": 720,
           "unitType": "project",
           "url": "https://www.wqu.edu/deep-learning-lab"
         }

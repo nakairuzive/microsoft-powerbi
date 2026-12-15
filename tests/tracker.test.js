@@ -250,4 +250,49 @@ Sample SQL Path:
     assert.equal(run2.created.length, 0);
     assert.equal(run2.skipped.length, 2);
   });
+
+  it("includes exact, self-consistent time requirements for every course, path, module, and unit", () => {
+    const catalogDir = path.resolve(__dirname, "..", "catalog");
+    const indexData = JSON.parse(fs.readFileSync(path.join(catalogDir, "index.json"), "utf8"));
+    assert.equal(indexData.courses.length, 17);
+
+    let grandTotalMinutes = 0;
+
+    for (const courseId of indexData.courses) {
+      const course = JSON.parse(
+        fs.readFileSync(path.join(catalogDir, "courses", `${courseId}.json`), "utf8")
+      );
+      assert.equal(course.features.hasDurations, true, `Course ${courseId} must have hasDurations=true`);
+      assert.ok(course.paths.length > 0, `Course ${courseId} must have paths`);
+
+      for (const lp of course.paths) {
+        assert.ok(lp.durationText && lp.durationText.trim().length > 0, `Path ${lp.id} missing durationText`);
+      }
+
+      const modules = Object.values(course.modules);
+      assert.ok(modules.length > 0, `Course ${courseId} must have modules`);
+
+      let courseMinutes = 0;
+      for (const mod of modules) {
+        assert.ok(mod.minutes > 0, `Module ${mod.id} must have minutes > 0`);
+        assert.ok(mod.durationText && mod.durationText.trim().length > 0, `Module ${mod.id} missing durationText`);
+        const unitSum = mod.units.reduce((acc, u) => {
+          assert.ok(u.minutes > 0, `Unit ${u.id} in ${courseId} must have minutes > 0`);
+          return acc + u.minutes;
+        }, 0);
+        assert.equal(
+          mod.minutes,
+          unitSum,
+          `Module ${mod.id} minutes (${mod.minutes}) must equal sum of unit minutes (${unitSum})`
+        );
+        courseMinutes += mod.minutes;
+      }
+
+      assert.ok(courseMinutes > 0, `Course ${courseId} total minutes must be > 0`);
+      grandTotalMinutes += courseMinutes;
+    }
+
+    // 19h 52m (Power BI) + 652h 15m (16 added courses: 220h + 51h + 360h + 21h 15m) = 672h 7m = 40,327 min
+    assert.equal(grandTotalMinutes, 40327);
+  });
 });

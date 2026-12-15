@@ -241,7 +241,7 @@ function renderPathCard(course, lp, completedSet, expandedPathsSet, expandedModu
               ? `<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold bg-surface-pill text-[#3B4440]">Guide</span>`
               : ""}
             ${unit.minutes > 0
-              ? `<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-surface-pill text-[#3B4440] tabular-nums">${unit.minutes} min</span>`
+              ? `<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-surface-pill text-[#3B4440] tabular-nums">${formatMinutes(unit.minutes)}</span>`
               : ""}
             ${unit.url
               ? `<a href="${escapeHtml(unit.url)}" target="_blank" rel="noopener noreferrer"

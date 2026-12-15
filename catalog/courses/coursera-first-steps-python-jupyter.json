@@ -3,18 +3,18 @@
   "slug": "coursera-first-steps-python-jupyter",
   "title": "First Steps in Python with Jupyter Notebooks",
   "shortTitle": "Python with Jupyter Notebooks",
-  "subtitle": "Python for Real-World Data Analysis • Setup, Syntax & Git Workflows",
-  "description": "Hands-on introduction to Python inside Jupyter Notebooks, covering core programming syntax, interactive data notebooks, and foundational Git/GitHub version control workflows.",
+  "subtitle": "Python for Real-World Data Analysis • ~4 Hours • Setup, Syntax & Git Workflows",
+  "description": "Hands-on 4-hour introduction to Python inside Jupyter Notebooks, covering core programming syntax, interactive data notebooks, and foundational Git/GitHub version control workflows.",
   "category": "Coursera",
   "provider": "Coursera",
   "level": "Beginner",
-  "badge": "Python & Jupyter",
+  "badge": "Python & Jupyter • 4h",
   "icon": "code",
   "sortOrder": 4,
   "features": {
     "hasTracks": false,
     "hasXp": false,
-    "hasDurations": false,
+    "hasDurations": true,
     "hasSharedModules": false
   },
   "externalLinks": [
@@ -32,7 +32,7 @@
       "track": "default",
       "badge": "Core Module • Foundations",
       "title": "Python Environment, Syntax & Git",
-      "durationText": "",
+      "durationText": "4 hr",
       "xp": null,
       "url": "https://www.coursera.org/learn/first-steps-in-python-with-jupyter-notebooks",
       "moduleIds": [
@@ -44,8 +44,8 @@
     "m-coursera-first-steps-python-jupyter-m1": {
       "id": "m-coursera-first-steps-python-jupyter-m1",
       "title": "Module 1: Introduction to Python and Environment Setup",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "4 hr",
+      "minutes": 240,
       "xp": null,
       "isShared": false,
       "url": "https://www.coursera.org/learn/first-steps-in-python-with-jupyter-notebooks",
@@ -54,7 +54,7 @@
           "id": "u-coursera-first-steps-python-jupyter-m1-1",
           "num": 1,
           "title": "Python's role in modern data science workflows",
-          "minutes": 0,
+          "minutes": 30,
           "unitType": "lesson",
           "url": "https://www.coursera.org/learn/first-steps-in-python-with-jupyter-notebooks"
         },
@@ -62,7 +62,7 @@
           "id": "u-coursera-first-steps-python-jupyter-m1-2",
           "num": 2,
           "title": "Setting up and navigating Jupyter Notebooks",
-          "minutes": 0,
+          "minutes": 45,
           "unitType": "lab",
           "url": "https://www.coursera.org/learn/first-steps-in-python-with-jupyter-notebooks"
         },
@@ -70,7 +70,7 @@
           "id": "u-coursera-first-steps-python-jupyter-m1-3",
           "num": 3,
           "title": "Essential Python syntax: data types, control structures, and functions",
-          "minutes": 0,
+          "minutes": 60,
           "unitType": "lab",
           "url": "https://www.coursera.org/learn/first-steps-in-python-with-jupyter-notebooks"
         },
@@ -78,7 +78,7 @@
           "id": "u-coursera-first-steps-python-jupyter-m1-4",
           "num": 4,
           "title": "Version control basics with Git & GitHub (commits, branches, collaboration)",
-          "minutes": 0,
+          "minutes": 45,
           "unitType": "lab",
           "url": "https://www.coursera.org/learn/first-steps-in-python-with-jupyter-notebooks"
         },
@@ -86,7 +86,7 @@
           "id": "u-coursera-first-steps-python-jupyter-m1-5",
           "num": 5,
           "title": "Hands-On Practice & Challenge Lab",
-          "minutes": 0,
+          "minutes": 60,
           "unitType": "project",
           "url": "https://www.coursera.org/learn/first-steps-in-python-with-jupyter-notebooks"
         }

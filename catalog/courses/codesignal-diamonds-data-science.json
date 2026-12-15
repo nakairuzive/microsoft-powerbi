@@ -3,18 +3,18 @@
   "slug": "codesignal-diamonds-data-science",
   "title": "Practice Essential Data Science Skills With Diamonds Dataset",
   "shortTitle": "Data Science with Diamonds Dataset",
-  "subtitle": "5 Courses • 25 Hands-On Topics from EDA to Random Forest Regression",
-  "description": "Project-focused CodeSignal Learn path (~125 practices) building complete EDA, cleaning, visualization, feature engineering, correlation analysis, and price regression models on the classic Diamonds dataset.",
+  "subtitle": "5 Courses • 8 Hours • 25 Hands-On Topics from EDA to Random Forest Regression",
+  "description": "Project-focused 8-hour CodeSignal Learn path (125 practices) building complete EDA, cleaning, visualization, feature engineering, correlation analysis, and price regression models on the classic Diamonds dataset.",
   "category": "CodeSignal",
   "provider": "CodeSignal",
   "level": "Beginner to Intermediate",
-  "badge": "5 Courses • Project Path",
+  "badge": "5 Courses • 8h",
   "icon": "code",
   "sortOrder": 8,
   "features": {
     "hasTracks": false,
     "hasXp": false,
-    "hasDurations": false,
+    "hasDurations": true,
     "hasSharedModules": false
   },
   "externalLinks": [
@@ -32,7 +32,7 @@
       "track": "default",
       "badge": "CodeSignal Project Path • 5 Courses",
       "title": "End-to-End Diamonds Dataset Workflow",
-      "durationText": "",
+      "durationText": "8 hr",
       "xp": null,
       "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset",
       "moduleIds": [
@@ -48,8 +48,8 @@
     "m-codesignal-diamonds-data-science-c1": {
       "id": "m-codesignal-diamonds-data-science-c1",
       "title": "Course 1: Basic Exploratory Data Analysis with Diamonds",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "1 hr 30 min",
+      "minutes": 90,
       "xp": null,
       "isShared": false,
       "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset",
@@ -58,7 +58,7 @@
           "id": "u-codesignal-diamonds-data-science-c1-1",
           "num": 1,
           "title": "Basic data loading with Seaborn & Pandas",
-          "minutes": 0,
+          "minutes": 15,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset"
         },
@@ -66,7 +66,7 @@
           "id": "u-codesignal-diamonds-data-science-c1-2",
           "num": 2,
           "title": "Inspecting dataset structure with head(), info(), and describe()",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset"
         },
@@ -74,7 +74,7 @@
           "id": "u-codesignal-diamonds-data-science-c1-3",
           "num": 3,
           "title": "Efficient column inspection and subsetting",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset"
         },
@@ -82,7 +82,7 @@
           "id": "u-codesignal-diamonds-data-science-c1-4",
           "num": 4,
           "title": "Debugging data loading issues",
-          "minutes": 0,
+          "minutes": 15,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset"
         },
@@ -90,7 +90,7 @@
           "id": "u-codesignal-diamonds-data-science-c1-5",
           "num": 5,
           "title": "Identifying missing or null values across columns",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset"
         }
@@ -99,8 +99,8 @@
     "m-codesignal-diamonds-data-science-c2": {
       "id": "m-codesignal-diamonds-data-science-c2",
       "title": "Course 2: Intro to Data Cleaning and Preprocessing with Diamonds",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "1 hr 30 min",
+      "minutes": 90,
       "xp": null,
       "isShared": false,
       "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset",
@@ -109,7 +109,7 @@
           "id": "u-codesignal-diamonds-data-science-c2-1",
           "num": 1,
           "title": "Fixing structural inconsistencies and missing records",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset"
         },
@@ -117,7 +117,7 @@
           "id": "u-codesignal-diamonds-data-science-c2-2",
           "num": 2,
           "title": "Handling categorical features (cut, color, clarity)",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset"
         },
@@ -125,7 +125,7 @@
           "id": "u-codesignal-diamonds-data-science-c2-3",
           "num": 3,
           "title": "Visualizing feature distributions to spot anomalies",
-          "minutes": 0,
+          "minutes": 15,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset"
         },
@@ -133,7 +133,7 @@
           "id": "u-codesignal-diamonds-data-science-c2-4",
           "num": 4,
           "title": "Outlier detection and removal",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset"
         },
@@ -141,7 +141,7 @@
           "id": "u-codesignal-diamonds-data-science-c2-5",
           "num": 5,
           "title": "Data scaling and preparation for modeling",
-          "minutes": 0,
+          "minutes": 15,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset"
         }
@@ -150,8 +150,8 @@
     "m-codesignal-diamonds-data-science-c3": {
       "id": "m-codesignal-diamonds-data-science-c3",
       "title": "Course 3: Go Deeper into Exploratory Data Analysis (EDA)",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "1 hr 30 min",
+      "minutes": 90,
       "xp": null,
       "isShared": false,
       "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset",
@@ -160,7 +160,7 @@
           "id": "u-codesignal-diamonds-data-science-c3-1",
           "num": 1,
           "title": "Analyzing diamond prices with box plots",
-          "minutes": 0,
+          "minutes": 15,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset"
         },
@@ -168,7 +168,7 @@
           "id": "u-codesignal-diamonds-data-science-c3-2",
           "num": 2,
           "title": "Customizing box plots across multi-variable categories",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset"
         },
@@ -176,7 +176,7 @@
           "id": "u-codesignal-diamonds-data-science-c3-3",
           "num": 3,
           "title": "Uncovering intricate multi-variable patterns",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset"
         },
@@ -184,7 +184,7 @@
           "id": "u-codesignal-diamonds-data-science-c3-4",
           "num": 4,
           "title": "Debugging Matplotlib and Seaborn visualization code",
-          "minutes": 0,
+          "minutes": 15,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset"
         },
@@ -192,7 +192,7 @@
           "id": "u-codesignal-diamonds-data-science-c3-5",
           "num": 5,
           "title": "Building custom visualizations from scratch",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "project",
           "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset"
         }
@@ -201,8 +201,8 @@
     "m-codesignal-diamonds-data-science-c4": {
       "id": "m-codesignal-diamonds-data-science-c4",
       "title": "Course 4: Feature Engineering and Correlation Analysis in Pandas",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "1 hr 45 min",
+      "minutes": 105,
       "xp": null,
       "isShared": false,
       "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset",
@@ -211,7 +211,7 @@
           "id": "u-codesignal-diamonds-data-science-c4-1",
           "num": 1,
           "title": "Engineering physical features (volume and density)",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset"
         },
@@ -219,7 +219,7 @@
           "id": "u-codesignal-diamonds-data-science-c4-2",
           "num": 2,
           "title": "Custom Pandas feature transformations from scratch",
-          "minutes": 0,
+          "minutes": 25,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset"
         },
@@ -227,7 +227,7 @@
           "id": "u-codesignal-diamonds-data-science-c4-3",
           "num": 3,
           "title": "Computing numerical correlation matrices (diamonds.corr())",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset"
         },
@@ -235,7 +235,7 @@
           "id": "u-codesignal-diamonds-data-science-c4-4",
           "num": 4,
           "title": "Visualizing correlation heatmaps with Seaborn",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset"
         },
@@ -243,7 +243,7 @@
           "id": "u-codesignal-diamonds-data-science-c4-5",
           "num": 5,
           "title": "Advanced scatter plot customization with hue",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset"
         }
@@ -252,8 +252,8 @@
     "m-codesignal-diamonds-data-science-c5": {
       "id": "m-codesignal-diamonds-data-science-c5",
       "title": "Course 5: Regression Analysis to Model Diamond Prices",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "1 hr 45 min",
+      "minutes": 105,
       "xp": null,
       "isShared": false,
       "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset",
@@ -262,7 +262,7 @@
           "id": "u-codesignal-diamonds-data-science-c5-1",
           "num": 1,
           "title": "Preparing X/y features and train_test_split in scikit-learn",
-          "minutes": 0,
+          "minutes": 15,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset"
         },
@@ -270,7 +270,7 @@
           "id": "u-codesignal-diamonds-data-science-c5-2",
           "num": 2,
           "title": "Training a baseline Linear Regression model",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset"
         },
@@ -278,7 +278,7 @@
           "id": "u-codesignal-diamonds-data-science-c5-3",
           "num": 3,
           "title": "Advanced regression with Random Forest Regressor",
-          "minutes": 0,
+          "minutes": 25,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset"
         },
@@ -286,7 +286,7 @@
           "id": "u-codesignal-diamonds-data-science-c5-4",
           "num": 4,
           "title": "Evaluating models with MAE, MSE, and R² score",
-          "minutes": 0,
+          "minutes": 25,
           "unitType": "lab",
           "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset"
         },
@@ -294,7 +294,7 @@
           "id": "u-codesignal-diamonds-data-science-c5-5",
           "num": 5,
           "title": "Visualizing Actual vs. Predicted diamond prices",
-          "minutes": 0,
+          "minutes": 20,
           "unitType": "project",
           "url": "https://codesignal.com/learn/paths/practice-essential-data-science-skills-with-diamonds-dataset"
         }

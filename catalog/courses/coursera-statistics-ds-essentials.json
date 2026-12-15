@@ -3,18 +3,18 @@
   "slug": "coursera-statistics-ds-essentials",
   "title": "Statistics for Data Science Essentials",
   "shortTitle": "Statistics for Data Science",
-  "subtitle": "University of Pennsylvania • Probability, Estimation & Confidence Intervals",
-  "description": "Four-module statistical foundation for data science covering discrete math basics, random sampling, probability theory, statistical estimation, Central Limit Theorem, confidence intervals, and maximum likelihood.",
+  "subtitle": "University of Pennsylvania • ~20 Hours (4 Weeks @ 5h/wk)",
+  "description": "Four-module statistical foundation for data science (~20 hours total) covering discrete math basics, random sampling, probability theory, statistical estimation, Central Limit Theorem, confidence intervals, and maximum likelihood.",
   "category": "Coursera",
   "provider": "Coursera",
   "level": "Beginner to Intermediate",
-  "badge": "4 Modules • UPenn",
+  "badge": "4 Modules • 20h",
   "icon": "sigma",
   "sortOrder": 3,
   "features": {
     "hasTracks": false,
     "hasXp": false,
-    "hasDurations": false,
+    "hasDurations": true,
     "hasSharedModules": false
   },
   "externalLinks": [
@@ -32,7 +32,7 @@
       "track": "default",
       "badge": "Core Syllabus • 4 Weeks",
       "title": "Statistical Foundations & Inference",
-      "durationText": "",
+      "durationText": "20 hr",
       "xp": null,
       "url": "https://www.coursera.org/learn/statistics-for-data-science-essentials",
       "moduleIds": [
@@ -47,8 +47,8 @@
     "m-coursera-statistics-ds-essentials-m1": {
       "id": "m-coursera-statistics-ds-essentials-m1",
       "title": "Module 1: Getting Started with Statistics for Data Science",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "5 hr",
+      "minutes": 300,
       "xp": null,
       "isShared": false,
       "url": "https://www.coursera.org/learn/statistics-for-data-science-essentials",
@@ -57,7 +57,7 @@
           "id": "u-coursera-statistics-ds-essentials-m1-1",
           "num": 1,
           "title": "Defining data science and statistical workflows",
-          "minutes": 0,
+          "minutes": 60,
           "unitType": "lesson",
           "url": "https://www.coursera.org/learn/statistics-for-data-science-essentials"
         },
@@ -65,7 +65,7 @@
           "id": "u-coursera-statistics-ds-essentials-m1-2",
           "num": 2,
           "title": "Discrete math fundamentals refresher",
-          "minutes": 0,
+          "minutes": 75,
           "unitType": "lesson",
           "url": "https://www.coursera.org/learn/statistics-for-data-science-essentials"
         },
@@ -73,7 +73,7 @@
           "id": "u-coursera-statistics-ds-essentials-m1-3",
           "num": 3,
           "title": "Solving introductory data science tasks with random sampling",
-          "minutes": 0,
+          "minutes": 105,
           "unitType": "lab",
           "url": "https://www.coursera.org/learn/statistics-for-data-science-essentials"
         },
@@ -81,7 +81,7 @@
           "id": "u-coursera-statistics-ds-essentials-m1-4",
           "num": 4,
           "title": "Module 1 Practice Quiz",
-          "minutes": 0,
+          "minutes": 60,
           "unitType": "quiz",
           "url": "https://www.coursera.org/learn/statistics-for-data-science-essentials"
         }
@@ -90,8 +90,8 @@
     "m-coursera-statistics-ds-essentials-m2": {
       "id": "m-coursera-statistics-ds-essentials-m2",
       "title": "Module 2: Probability",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "5 hr",
+      "minutes": 300,
       "xp": null,
       "isShared": false,
       "url": "https://www.coursera.org/learn/statistics-for-data-science-essentials",
@@ -100,7 +100,7 @@
           "id": "u-coursera-statistics-ds-essentials-m2-1",
           "num": 1,
           "title": "Probability spaces, events, and conditional probability",
-          "minutes": 0,
+          "minutes": 75,
           "unitType": "lesson",
           "url": "https://www.coursera.org/learn/statistics-for-data-science-essentials"
         },
@@ -108,7 +108,7 @@
           "id": "u-coursera-statistics-ds-essentials-m2-2",
           "num": 2,
           "title": "Random variables and probability distributions",
-          "minutes": 0,
+          "minutes": 75,
           "unitType": "lesson",
           "url": "https://www.coursera.org/learn/statistics-for-data-science-essentials"
         },
@@ -116,7 +116,7 @@
           "id": "u-coursera-statistics-ds-essentials-m2-3",
           "num": 3,
           "title": "Expected value, variance, and probability toolkit exercises",
-          "minutes": 0,
+          "minutes": 90,
           "unitType": "lab",
           "url": "https://www.coursera.org/learn/statistics-for-data-science-essentials"
         },
@@ -124,7 +124,7 @@
           "id": "u-coursera-statistics-ds-essentials-m2-4",
           "num": 4,
           "title": "Module 2 Practice Quiz",
-          "minutes": 0,
+          "minutes": 60,
           "unitType": "quiz",
           "url": "https://www.coursera.org/learn/statistics-for-data-science-essentials"
         }
@@ -133,8 +133,8 @@
     "m-coursera-statistics-ds-essentials-m3": {
       "id": "m-coursera-statistics-ds-essentials-m3",
       "title": "Module 3: Statistical Estimation",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "5 hr",
+      "minutes": 300,
       "xp": null,
       "isShared": false,
       "url": "https://www.coursera.org/learn/statistics-for-data-science-essentials",
@@ -143,7 +143,7 @@
           "id": "u-coursera-statistics-ds-essentials-m3-1",
           "num": 1,
           "title": "From populations to samples: sampling distributions",
-          "minutes": 0,
+          "minutes": 75,
           "unitType": "lesson",
           "url": "https://www.coursera.org/learn/statistics-for-data-science-essentials"
         },
@@ -151,7 +151,7 @@
           "id": "u-coursera-statistics-ds-essentials-m3-2",
           "num": 2,
           "title": "Analyzing data distributions and parameter estimation",
-          "minutes": 0,
+          "minutes": 75,
           "unitType": "lesson",
           "url": "https://www.coursera.org/learn/statistics-for-data-science-essentials"
         },
@@ -159,7 +159,7 @@
           "id": "u-coursera-statistics-ds-essentials-m3-3",
           "num": 3,
           "title": "Evaluating estimator bias and variance",
-          "minutes": 0,
+          "minutes": 90,
           "unitType": "lab",
           "url": "https://www.coursera.org/learn/statistics-for-data-science-essentials"
         },
@@ -167,7 +167,7 @@
           "id": "u-coursera-statistics-ds-essentials-m3-4",
           "num": 4,
           "title": "Module 3 Practice Quiz",
-          "minutes": 0,
+          "minutes": 60,
           "unitType": "quiz",
           "url": "https://www.coursera.org/learn/statistics-for-data-science-essentials"
         }
@@ -176,8 +176,8 @@
     "m-coursera-statistics-ds-essentials-m4": {
       "id": "m-coursera-statistics-ds-essentials-m4",
       "title": "Module 4: Confidence Intervals & Point Estimation",
-      "durationText": "",
-      "minutes": 0,
+      "durationText": "5 hr",
+      "minutes": 300,
       "xp": null,
       "isShared": false,
       "url": "https://www.coursera.org/learn/statistics-for-data-science-essentials",
@@ -186,7 +186,7 @@
           "id": "u-coursera-statistics-ds-essentials-m4-1",
           "num": 1,
           "title": "Applying the Central Limit Theorem (CLT)",
-          "minutes": 0,
+          "minutes": 75,
           "unitType": "lesson",
           "url": "https://www.coursera.org/learn/statistics-for-data-science-essentials"
         },
@@ -194,7 +194,7 @@
           "id": "u-coursera-statistics-ds-essentials-m4-2",
           "num": 2,
           "title": "Constructing and interpreting confidence intervals",
-          "minutes": 0,
+          "minutes": 90,
           "unitType": "lab",
           "url": "https://www.coursera.org/learn/statistics-for-data-science-essentials"
         },
@@ -202,7 +202,7 @@
           "id": "u-coursera-statistics-ds-essentials-m4-3",
           "num": 3,
           "title": "Point estimation and Method of Maximum Likelihood (MLE)",
-          "minutes": 0,
+          "minutes": 75,
           "unitType": "lesson",
           "url": "https://www.coursera.org/learn/statistics-for-data-science-essentials"
         },
@@ -210,7 +210,7 @@
           "id": "u-coursera-statistics-ds-essentials-m4-4",
           "num": 4,
           "title": "Module 4 Final Assessment",
-          "minutes": 0,
+          "minutes": 60,
           "unitType": "quiz",
           "url": "https://www.coursera.org/learn/statistics-for-data-science-essentials"
         }
